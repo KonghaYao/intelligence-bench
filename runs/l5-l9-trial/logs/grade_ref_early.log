@@ -1,0 +1,56 @@
+grading 50 ready references
+L5-001 PASS None 
+L5-004 PASS None 
+L5-002 PASS None 
+L5-003 PASS None 
+L5-005 PASS None 
+L5-006 PASS None 
+L5-007 PASS None 
+L5-008 PASS None 
+L5-009 FAIL test_failure base_audit_aggregation_task: audit depends_on is ['verify-exception:billing', 'verify:analytics', 'verify:crm']; audit earliest_day is 8 | base_summary_and_excl
+L5-010 PASS None 
+L5-012 PASS None 
+L5-015 PASS None 
+L5-017 PASS None 
+L5-013 FAIL test_failure multidim_matrix_env_execution: missing x_1.txt; missing x_2.txt; missing y_1.txt; missing y_2.txt
+L5-016 PASS None 
+L5-018 PASS None 
+L5-011 PASS None 
+L5-019 PASS None 
+L5-021 FAIL test_failure pytest_tests: pytest -q tests failed with exit code 1: 
+/root/.local/bin/python3.11: No module named pytest
+
+L5-024 FAIL test_failure cli_reference_dispatch_structure: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_lg7l5vkr/workspace/data/tools.json' | cli_determinism_an
+L5-025 FAIL test_failure baseline_cli_json_and_determinism: CLI exited 2; stderr=error: [Errno 2] No such file or directory: 'data/datasets.json'
+ | project_pytest_suite: pytest failed:
+L5-020 PASS None 
+L5-026 FAIL test_failure cli_real_data_and_byte_determinism: data/workflow.json is missing | quota_failed_and_successful_attempts: quota-exhausted initial step must not invoke runner | 
+L5-023 FAIL test_failure base_cli_valid_json_schema: AssertionError: base CLI exited 2: error: [Errno 2] No such file or directory: 'data/services.json'\n | repeat_run_byte_identical: A
+L5-028 FAIL test_failure cli_basic_and_repeat_determinism: AssertionError: CLI exited 2; stderr="error: [Errno 2] No such file or directory: 'data/repos.json'\n" | api_input_immutabilit
+L5-030 FAIL test_failure provided_cli_plan_and_structure: AssertionError: data/nodes.json missing | cumulative_storage_capacity: AssertionError: c4 should fail with storage_capacity_exh
+L5-027 FAIL test_failure provided_pytest_suite: AssertionError: pytest -q tests failed with exit code 1: /root/.local/bin/python3.11: No module named pytest
+L5-022 FAIL test_failure workspace_fixture_cli_and_semantics: AssertionError: fixtures/runners.json is missing | pytest_suite_passes: AssertionError: pytest failed with rc=1; stdout=; s
+L5-032 PASS None 
+L5-033 PASS None 
+L5-034 FAIL test_failure project_unittest_suite: returncode=1, tests_run=8, output='\ntest_disjoint_stale_edits_are_auto_rebased (test_doc_merge.MergeEditsTests.test_disjoint_stale_edit
+L5-029 FAIL test_failure sample_cli_structure_budget_and_determinism: AssertionError: missing sample input /tmp/l5l9_ws_8cw5wovy/workspace/data/annotators.json | qa_trigger_requires_dom
+L5-037 FAIL test_failure claim_conflict_winner_and_idempotency: AssertionError: claim by competing agent: response status incorrectly reports success ('assigned') | failure_authorizatio
+L5-038 FAIL test_failure value_conflicts_auto_resolved_max_and_tie: AssertionError: AssertionError()
+L5-031 FAIL test_failure basic_retry_and_determinism: 'str' object has no attribute 'exists' | permanent_dead_letter_partial: 'str' object has no attribute 'exists' | ack_lost_idempoten
+L5-035 FAIL test_failure project_unittests: project unittest suite failed with exit code 1: scape (test_saga.SagaCoordinatorTests.test_exceptions_are_retried_and_never_escape) ... FAIL
+
+L5-039 FAIL test_failure 
+L5-036 PASS None 
+L5-042 FAIL test_failure legacy_files_present: missing legacy file: legacy_users.py | import_shopcore_api: No module named 'legacy_users' | legacy_behavior_unmodified: legacy classes un
+L5-040 PASS None 
+L5-041 PASS None 
+L5-046 FAIL test_failure positive_full_contract: TypeError: 'PosixPath' object is not subscriptable (after 0.00s) | report_byte_determinism: TypeError: 'PosixPath' object is not subscri
+L5-044 FAIL test_failure positive_three_repo_bundle: AssertionError: shared_paths_used: expected ['shared/a.txt', 'shared/z.txt'], got ['shared/z.txt']
+L5-047 FAIL test_failure markdown.exit_code: expected exit code 0, got 1; stderr='' | markdown.page_exists: missing /tmp/tmphe0pn7p3/site/md-doc.html | markdown.h1_slug: h1 slug not gen
+L5-045 PASS None 
+L5-049 PASS None 
+L6-001 FAIL test_failure README.md [json]: Extra data: line 1 column 34 (char 33); README.md [json]: Extra data: line 1 column 9 (char 8)
+L5-050 PASS None 
+L5-048 PASS None 
+L5-043 PASS None 
+== early reference: 27/50 passed

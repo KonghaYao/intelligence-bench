@@ -1,0 +1,16 @@
+grading qwen: 12 tasks with 3 workers
+[qwen 1/12] L5-037 FAIL test_failure claim_version_conflict_retries_latest: AssertionError: version mismatch conflict must be recorded in
+[qwen 2/12] L6-004 FAIL test_failure architecture_coordinator_concrete_store_rejected: coordinator or store module not found | gc_command
+[qwen 3/12] L6-003 FAIL test_failure check_layers_rejects_cross_layer_cycle: expected nonzero, got 0, out='Module Dependency Graph:\n  mo
+[qwen 4/12] L6-005 FAIL test_failure architecture_check_baseline: rc=1 stderr=ERROR: Core file telemetry/core.py imports plugins directly
+[qwen 5/12] L6-006 FAIL test_failure architecture_reject_evaluator_sqlite_driver: check-architecture accepted evaluator importing sqlite3
+[qwen 6/12] L6-019 FAIL test_failure health_failure_rollback_and_quarantine: unhealthy package apply unexpectedly returned 0 | fault_afte
+[qwen 7/12] L6-020 FAIL test_failure acceptance_2_after_write_before_ack: CheckFailure: task did not become done: {'id': 1, 'handler': 'w
+[qwen 8/12] L6-022 FAIL test_failure cond1.list_first_verified_count_1: verified=[] quarantined=[] | cond2.baseline_list_ok | cond3.stale
+[qwen 9/12] L6-024 FAIL test_failure repair.rebuild_projection_checkpoint: verify returned 0 with missing checkpoint and corrupt projecti
+[qwen 10/12] L6-028 FAIL test_failure build_search_cli_discovery: could not discover working build/search invocation: usage: segmentd [-h]
+[qwen 11/12] L6-023 FAIL test_failure s1_forbidden_table_absent | s2_rejected_after_mark_table_removed | s3_apply_refuses_checksum_drift: 
+[qwen 12/12] L6-001 FAIL test_failure package_importable: Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File
+== qwen: 5/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/qwen_results.json

@@ -1,0 +1,17 @@
+grading deepseek: 12 tasks with 3 workers
+[deepseek 1/12] L5-037 FAIL test_failure claim_conflict_winner_and_idempotency: AssertionError: losing claim must not alter ticket or agent s
+[deepseek 2/12] L6-003 FAIL test_failure cli_init_supported: could not discover a successful init invocation | init_and_apply_three_operation
+[deepseek 3/12] L6-005 FAIL missing_solution solution workspace missing
+[deepseek 4/12] L6-006 FAIL test_failure architecture_baseline: check-architecture returned 1: /root/.local/bin/python3.11: No module named p
+[deepseek 5/12] L6-019 FAIL test_failure health_failure_rollback_and_quarantine: expected exactly one new incident after first failure, befor
+[deepseek 6/12] L6-020 FAIL test_failure acceptance_2_after_write_before_ack: CheckFailure: after_write_before_ack did not materialize effect
+[deepseek 7/12] L6-022 FAIL test_failure cond45.repair_quarantines_3: quarantined=[] | cond45.prune_keeps_quarantine_status: quarantined=[]
+[deepseek 8/12] L6-023 FAIL test_failure s1_post_rejection_check_exit_zero: rc=1 stderr= | s2_after_sql_recover_zero: rc=1 stderr= | s6_fixtu
+[deepseek 9/12] L6-024 FAIL test_failure batch1.counts_verify_outbox: status JSON lacks count 'overpaid': {"actions": 4, "anomalies": 0, "che
+[deepseek 10/12] L6-028 FAIL test_failure build_search_cli_discovery: could not discover working build/search invocation: usage: segmentd [-h]
+[deepseek 11/12] L6-004 FAIL test_failure architecture_coordinator_concrete_store_rejected: {
+  "dependencies": {
+    "adapters": [
+      "mig
+[deepseek 12/12] L6-001 FAIL test_failure architecture_detects_mutual_import_cycle: synccore.contracts.errors <-> synccore.contracts.models, r
+== deepseek: 38/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/deepseek_results.json

@@ -1,0 +1,85 @@
+grading qwen: 80 tasks with 4 workers
+[qwen 1/80] L5-001 FAIL test_failure package_importable: import failed rc=1, stderr=Traceback (most recent call last):   File "<string>",
+[qwen 2/80] L5-002 FAIL test_failure r1: exit code 0: code=1, stderr='Traceback (most recent call last):\n  File "<frozen runpy>", line 1
+[qwen 3/80] L5-004 FAIL test_failure spec_error_max_parallel_boolean: rc=0, stderr='', output_exists=True | selective_recovery_only_targe
+[qwen 4/80] L5-005 FAIL test_failure base_moves_contract: move:a moves is not object; move:c moves is not object | validate_valid_plan: r
+[qwen 5/80] L5-006 FAIL test_failure plan_single_key_windows: prepare:jwt 缺少 maintenance_window 对象 | check_accepts_valid_plan: check 对合法计
+[qwen 6/80] L5-003 FAIL test_failure rollback_hints: AssertionError: mock:tests/test_a.py rollback_hint does not express restoration/roll
+[qwen 7/80] L5-007 FAIL test_failure sample_repair_generated_tasks_and_summary: review:R1 acceptance must require checking criterion R1/b
+[qwen 8/80] L5-008 FAIL test_failure duplicate_team.stderr_code_prefix: expected prefix 'DUPLICATE_ITEM:' stderr='INVALID_INPUT: duplicat
+[qwen 9/80] L5-010 FAIL test_failure primary_exit_zero: rc=2, stderr='Usage: python -m upgrade_train_planner plan --spec <spec.json> --ou
+[qwen 10/80] L5-009 PASS None 
+[qwen 11/80] L5-012 FAIL test_failure initial.asset_copy: 缺少 /tmp/site_builder_accept_36manaeb/dist/assets/logo.txt | initial.report_chang
+[qwen 12/80] L5-014 FAIL test_failure valid_check: AssertionError: report must contain exactly four stages | missing_service_gate: Asserti
+[qwen 13/80] L5-015 FAIL test_failure verify_valid_case1: AssertionError: verify case1 valid exit code: expected 0, got 2 | verify_valid_c
+[qwen 14/80] L5-016 FAIL test_failure basic_plan_and_apply: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c
+[qwen 15/80] L5-013 FAIL test_failure acceptance5_fail_fast_skips_unstarted: b={'exit_code': 0, 'status': 'success'}; summary={'failed': 1
+[qwen 16/80] L5-017 FAIL test_failure dedupe_valid_records_counted_once: valid_records=2, expected 1
+[qwen 17/80] L5-018 FAIL test_failure missing_config_exit_code_2_and_no_output: rc=1, stdout='', stderr='Traceback (most recent call last)
+[qwen 18/80] L5-020 FAIL test_failure positive.plan.exit0: exit=2, stdout='', stderr='' | verify_setup.plan_success: exit=2, stderr='' | u
+[qwen 19/80] L5-019 FAIL test_failure duplicate_name_no_execution: WorkflowError: Duplicate task name: a
+[qwen 20/80] L5-021 PASS None 
+[qwen 21/80] L5-011 FAIL test_failure schema_tasks_missing_validate_rejected: rc=0, stdout='{"valid": true, "waves": [], "order": []}\n', 
+[qwen 22/80] L5-025 FAIL test_failure hidden_C_dependency_cycle: unknown dep | project_pytest_suite: pytest failed:  {f}")
+               
+[qwen 23/80] L5-024 FAIL test_failure tool_retries_zero_prevents_retry: AssertionError: tool retries=0 must prevent retries | failed_calls
+[qwen 24/80] L5-023 FAIL test_failure api_export_assign_incidents: AssertionError: assign_incidents mutated its inputs | input_immutabilit
+[qwen 25/80] L5-026 FAIL test_failure timing_dependency_and_peak: expected all steps to succeed | priority_and_global_concurrency: expecte
+[qwen 26/80] L5-028 FAIL test_failure tool_candidate_preference_and_cost: AssertionError: empty needs_lock must be emitted as null | globa
+[qwen 27/80] L5-030 FAIL test_failure provided_cli_plan_and_structure: AssertionError: cost breakdown values must be int for j2 | runtime_
+[qwen 28/80] L5-031 FAIL test_failure higher_version_auto_resolution: 未找到高版本自动解决记录 | round_robin_and_lexicographic_reassign: committed 未按 
+[qwen 29/80] L5-029 FAIL test_failure eligibility_load_quality_cost_id_selection: AssertionError: assignment[0] task_id mismatch: t6 != t1
+[qwen 30/80] L5-032 FAIL test_failure permanent_failure_skip_propagation: AssertionError: permanent failure must not retry or call downstr
+[qwen 31/80] L5-033 FAIL test_failure conflict_without_third_reviewer: AssertionError: conflict entry missing from conflicts | conflict_ar
+[qwen 32/80] L5-022 FAIL test_failure sharding_balance_cost_and_makespan_optimum: AssertionError: expected minimum makespan 3 at minimum c
+[qwen 33/80] L5-034 FAIL test_failure api_auto_rebase_boundary: resolver calls for disjoint adjacent edits: expected 0, got 1 | api_auto_r
+[qwen 34/80] L5-037 FAIL test_failure claim_version_conflict_retries_latest: AssertionError: version mismatch conflict must be recorded in
+[qwen 35/80] L5-038 FAIL test_failure three_sources_consistent: AssertionError: ledger called 2 times | retryable_then_success_no_fallback
+[qwen 36/80] L5-035 FAIL test_failure unknown_exhausted: unknown retries exhausted must go to manual_review | comp_failure_continue: manua
+[qwen 37/80] L5-036 FAIL test_failure basic_dispatch_complete: AssertionError: dispatches must be a list | lease_expiry_reassignment_stale
+[qwen 38/80] L5-039 FAIL test_failure basic_dependency:run: TypeError('list indices must be integers or slices, not str')
+Traceback (most 
+[qwen 39/80] L5-042 PASS None 
+[qwen 40/80] L5-040 FAIL test_failure no_contention_default_rounds: CheckError: expected 2 rounds, got 3 | same_lock_priority_order: Check
+[qwen 41/80] L5-041 FAIL test_failure positive.tamper_removes_stale_delivery_manifest: DELIVERY_MANIFEST.json still exists after failed re
+[qwen 42/80] L5-044 PASS None 
+[qwen 43/80] L5-045 FAIL test_failure positive_three_layer_merge: expected exit code 0, got 1; stderr='Traceback (most recent call last):\
+[qwen 44/80] L5-047 FAIL test_failure basic.doc_a_exists: missing /tmp/tmp9iu28rr5/site/doc-a.html | basic.doc_b_exists: missing /tmp/tmp9
+[qwen 45/80] L5-046 FAIL test_failure invalid_unreadable_sql: AssertionError: expected exit 2, got 1; stderr='' (after 0.05s)
+[qwen 46/80] L5-048 PASS None 
+[qwen 47/80] L5-027 FAIL test_failure http_endpoints_statuses_and_shutdown: AssertionError: HTTP server thread must exit after shutdown | 
+[qwen 48/80] L6-001 FAIL grader_unparseable rc=1 stderr=  File "/mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/te
+[qwen 49/80] L6-002 FAIL missing_solution solution workspace missing
+[qwen 50/80] L5-049 FAIL test_failure corrupt_result_json: AssertionError: expected exit code 2, got 1; stdout=''; stderr=''
+[qwen 51/80] L5-050 FAIL test_failure valid_build_exit_code_0: AssertionError: exit=1, stderr='' | valid_output_csv_order_lf_and_values: A
+[qwen 52/80] L6-005 FAIL test_failure architecture_check_baseline: rc=1 stderr=ERROR: Core file telemetry/core.py imports plugins directly
+[qwen 53/80] L5-043 FAIL test_failure compat_response_field_removed.exit_code: rc=0 stderr='' | compat_response_field_removed.no_integrate
+[qwen 54/80] L6-007 FAIL test_failure plan_success_exit_0: rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\n' | plan_output_cr
+[qwen 55/80] L6-008 FAIL test_failure plan_semantics: 版本 2 在移除前没有经过至少一个安静窗口 | validate_invalid_edge: 非法计划 illegal_edge 未被 validate 拒绝，rc=0
+[qwen 56/80] L6-006 FAIL test_failure architecture_reject_evaluator_sqlite_driver: check-architecture accepted evaluator importing sqlite3
+[qwen 57/80] L6-009 FAIL test_failure plan_positive_exit_zero: rc=2 stderr=INFEASIBLE_ROADMAP:cannot assign group to any release  stdout= 
+[qwen 58/80] L6-010 FAIL test_failure apply_sequential_Q1_to_Q4_events_versions_status: apply 2026Q1 failed rc=1, stderr='' | apply_Q4_sta
+[qwen 59/80] L6-011 FAIL test_failure run_q2_orders_columns: orders columns=['amount', 'id', 'legacy_code'] | run_q4_orders_final: orders 
+[qwen 60/80] L6-012 FAIL test_failure plan_positive_exit_zero_and_output: rc=1 stderr='Traceback (most recent call last):\n  File "<frozen
+[qwen 61/80] L6-004 FAIL test_failure architecture_coordinator_concrete_store_rejected: coordinator or store module not found | gc_command
+[qwen 62/80] L6-003 FAIL test_failure check_layers_rejects_cross_layer_cycle: expected nonzero, got 0, out='Module Dependency Graph:\n  mo
+[qwen 63/80] L6-015 FAIL test_failure phase1.first_tick.windows: got=[] | phase1.first_tick.late: got=8 | phase1.2024-05-01T00.exists: mis
+[qwen 64/80] L6-013 FAIL test_failure phase1_first_run_exit0: rc=1 stderr='Traceback (most recent call last):\n  File "<frozen runpy>", li
+[qwen 65/80] L6-017 FAIL test_failure phase1.start_exit0: rc=1 stderr='Traceback (most recent call last):\n  File "<frozen runpy>", line 1
+[qwen 66/80] L6-019 FAIL test_failure health_failure_rollback_and_quarantine: unhealthy package apply unexpectedly returned 0 | fault_afte
+[qwen 67/80] L6-016 FAIL test_failure stage3_crash_after_schema_recovery_and_audit: AssertionError: after_schema: v1->v2 success audit cou
+[qwen 68/80] L6-018 FAIL test_failure s1.after120.events_schema: invalid event object(s): [{'seq': 1, 'type': 'incident_opened', 'service'
+[qwen 69/80] L6-020 FAIL test_failure acceptance_2_after_write_before_ack: CheckFailure: task did not become done: {'id': 1, 'handler': 'w
+[qwen 70/80] L6-022 FAIL test_failure cond1.list_first_verified_count_1: verified=[] quarantined=[] | cond2.baseline_list_ok | cond3.stale
+[qwen 71/80] L6-024 FAIL test_failure repair.rebuild_projection_checkpoint: verify returned 0 with missing checkpoint and corrupt projecti
+[qwen 72/80] L6-023 FAIL test_failure s1_forbidden_table_absent | s2_rejected_after_mark_table_removed | s3_apply_refuses_checksum_drift: 
+[qwen 73/80] L6-025 FAIL test_failure migration_v2_schema: missing v2 tables: attempts,leases,sink_receipts | v1_backup_exists: no read-on
+[qwen 74/80] L6-026 FAIL test_failure module_cli_available: rc=1 stderr=Traceback (most recent call last):
+  File "<frozen runpy>", line 1
+[qwen 75/80] L6-028 FAIL test_failure build_search_cli_discovery: could not discover working build/search invocation: usage: segmentd [-h]
+[qwen 76/80] L6-014 FAIL test_failure 阶段2：重试与成功: AssertionError: flaky result must be only attempts=2 object: {'id': 1, 'type': 'flaky', '
+[qwen 77/80] L6-030 FAIL missing_solution solution workspace missing
+[qwen 78/80] L6-029 FAIL test_failure migrate_idempotent_and_error: migrate --to 2 未找到可成功且幂等的 v1 注册表格式: candidate 0 rc=1 stderr=_ws_vipdar
+[qwen 79/80] L6-021 FAIL test_failure 1_index_delete_repair_200: master setup failed: CheckFailure: stats active_segment is missing or doe
+[qwen 80/80] L6-027 FAIL test_failure outage_all_alarms_delivered: delivered=0 unique=0 expected=8 | raw_receiver_records_observable: out_
+== qwen: 5/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/qwen_results.json

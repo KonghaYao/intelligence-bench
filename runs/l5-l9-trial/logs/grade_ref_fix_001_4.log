@@ -1,0 +1,3 @@
+grading reference: 1 tasks with 1 workers
+[reference 1/1] L6-001 FAIL test_failure new_plugin_without_core_changes: 无法生成新增测试插件 | concurrent_tasks_failure_isolation: 前置插件或富配置不可用
+== reference: 54/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/reference_results.json

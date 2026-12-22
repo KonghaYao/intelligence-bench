@@ -1,0 +1,20 @@
+{
+  "id": "L6-005",
+  "level": "L6",
+  "model": "deepseek",
+  "started_at": "2026-12-22T21:16:02+08:00",
+  "effort": "high",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "prompt_tokens": 781,
+    "completion_tokens": 65536,
+    "thinking_tokens": 58793,
+    "total_tokens": 66317
+  },
+  "response_id": "7f6bf4b2-b958-4855-9cc4-4084d4a34f0d",
+  "response_chars": 21380,
+  "elapsed_ms": 319020,
+  "status": "parse_error",
+  "error": "json parse error: Unterminated string starting at: line 20 column 28 (char 17840)",
+  "finished_at": "2026-12-22T21:21:21+08:00"
+}

@@ -1,0 +1,225 @@
+{
+  "generated_at": "2026-12-22T21:27:50+08:00",
+  "results": {
+    "L5-009": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "base_audit_aggregation_task: audit depends_on is ['verify-exception:billing', 'verify:analytics', 'verify:crm']; audit earliest_day is 8 | base_summary_and_excluded_store_ids: estimated_closure_day is 8, expected 32 | deadline_20_still_outputs_plan_and_deadline_met_false: estimated_closure_day; deadline_met must be false | boundary_zero_backup_equality_excluded_sort_and_summary: audit depends_on",
+      "checks_total": 33,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 964,
+      "raw_tail": "_bool\", \"pass\": true}, {\"name\": \"invalid_non_integer_retention\", \"pass\": true}], \"failures\": [\"base_audit_aggregation_task: audit depends_on is ['verify-exception:billing', 'verify:analytics', 'verify:crm']; audit earliest_day is 8\", \"base_summary_and_excluded_store_ids: estimated_closure_day is 8, expected 32\", \"deadline_20_still_outputs_plan_and_deadline_met_false: estimated_closure_day; deadline_met must be false\", \"boundary_zero_backup_equality_excluded_sort_and_summary: audit depends_on\"]}\n"
+    },
+    "L5-013": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic_run_exit0_and_report_written: exit=1, report_exists=True, stderr='/bin/sh: 1: cannot create /tmp/ci_runner_check__sql4_y3/test_basic_plan_run_and_reproducibility/basic/envs/env_/3.10.txt: Directory nonexistent\\n/bin/sh: 1: cannot create /tmp/ci_runner_check__sql4_y3/test_basic_plan_run_and_reproducibility/basic/envs/env_/3.11.txt: Directory nonexistent\\n' | basic_report_contract_and_sorting: job test[py=3.11] not success/0: {'exit_code': 2, 'status': 'failed'}; job package not success/0: {'exit_code': None, 'status': 'skipped'}; job test[py=3.10] not success/0: {'exit_code': 2, 'status': 'failed'}; status='failed'; summary={'failed': 2, 'skipped': 1, 'succeeded': 2} | acceptance2_matrix_env_and_ci_job_id: files=[] | repeated_run_report_and_plan_bytes_identical: run2_exit=1, report2_exists=True, report_equal=True, plan_stdout_equal=True",
+      "checks_total": 29,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 2829,
+      "raw_tail": "\\n'\", \"basic_report_contract_and_sorting: job test[py=3.11] not success/0: {'exit_code': 2, 'status': 'failed'}; job package not success/0: {'exit_code': None, 'status': 'skipped'}; job test[py=3.10] not success/0: {'exit_code': 2, 'status': 'failed'}; status='failed'; summary={'failed': 2, 'skipped': 1, 'succeeded': 2}\", \"acceptance2_matrix_env_and_ci_job_id: files=[]\", \"repeated_run_report_and_plan_bytes_identical: run2_exit=1, report2_exists=True, report_equal=True, plan_stdout_equal=True\"]}\n"
+    },
+    "L5-021": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 17,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 760,
+      "raw_tail": "\":\"inclusive_cost_latency_boundaries_and_subset_matching\",\"pass\":true},{\"name\":\"repeatability_and_deep_input_immutability\",\"pass\":true},{\"name\":\"cli_plan_workspace_data\",\"pass\":true},{\"name\":\"cli_repeated_output_byte_identical\",\"pass\":true},{\"name\":\"cli_custom_fixture_and_exit_zero\",\"pass\":true},{\"name\":\"cli_missing_arguments_exit_2\",\"pass\":true},{\"name\":\"cli_nonexistent_file_exit_2\",\"pass\":true},{\"name\":\"cli_non_json_file_exit_2\",\"pass\":true},{\"name\":\"pytest_tests\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    "L5-022": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 3018,
+      "raw_tail": "\": \"shift_window_feasibility\", \"pass\": true}, {\"name\": \"cost_objective_precedes_makespan\", \"pass\": true}, {\"name\": \"runner_resource_label_gpu_offline_max_slots\", \"pass\": true}, {\"name\": \"dependencies_cycles_and_dependency_failure\", \"pass\": true}, {\"name\": \"repeated_cli_runs_byte_identical\", \"pass\": true}, {\"name\": \"api_plan_repeatable_and_nonmutating\", \"pass\": true}, {\"name\": \"invalid_json_and_args_exit_2_no_output\", \"pass\": true}, {\"name\": \"pytest_suite_passes\", \"pass\": true}], \"failures\": []}\n"
+    },
+    "L5-023": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 22,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1461,
+      "raw_tail": "t_occupancy_cost_id\",\"pass\":true},{\"name\":\"processing_order_assignments\",\"pass\":true},{\"name\":\"processing_order_unassigned\",\"pass\":true},{\"name\":\"manager_stage_skill_waiver_and_constraints\",\"pass\":true},{\"name\":\"team_stage_filters_and_escalation_order\",\"pass\":true},{\"name\":\"input_immutability_and_determinism\",\"pass\":true},{\"name\":\"malformed_time_valueerror_and_exit2\",\"pass\":true},{\"name\":\"missing_config_field_valueerror_and_exit2\",\"pass\":true},{\"name\":\"pytest_suite\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    "L5-024": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']",
+      "checks_total": 30,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 683,
+      "raw_tail": "t_cheap_selection_and_exhaustion\", \"pass\": true}, {\"name\": \"api_invalid_tool_raises_value_error\", \"pass\": true}, {\"name\": \"cli_invalid_negative_cost_exit_2\", \"pass\": true}, {\"name\": \"cli_invalid_health_exit_2\", \"pass\": true}, {\"name\": \"cli_missing_tool_field_exit_2\", \"pass\": true}, {\"name\": \"cli_missing_request_field_exit_2\", \"pass\": true}, {\"name\": \"pytest_suite\", \"pass\": true}], \"failures\": [\"fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']\"]}\n"
+    },
+    "L5-025": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 25,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 609,
+      "raw_tail": "reason_no_matching_storage\", \"pass\": true}, {\"name\": \"hidden_D_reason_storage_capacity_exhausted\", \"pass\": true}, {\"name\": \"hidden_D_reason_cost_or_sla_exceeded\", \"pass\": true}, {\"name\": \"hidden_D_reason_priority_order\", \"pass\": true}, {\"name\": \"plan_deterministic_and_does_not_mutate_inputs\", \"pass\": true}, {\"name\": \"invalid_config_raises_value_error\", \"pass\": true}, {\"name\": \"cli_invalid_exit_code_2_and_no_output\", \"pass\": true}, {\"name\": \"project_pytest_suite\", \"pass\": true}], \"failures\": []}\n"
+    },
+    "L5-026": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "pytest_suite: pytest failed with exit 1:  ..F.F..                                                                  [100%]\n=================================== FAILURES ===================================\n________ WorkflowTests.test_failure_quota_and_dependency_failed_reasons ________\n\nself = <test_workflow.WorkflowTests testMethod=test_failure_quota_and_dependency_failed_reasons>\n\n    def test_failure_quota_and_dependency_failed_reasons(self):\n        providers = [\n            make_provider(\"p1\", [\"ocr\"], quota=1, retries=0, fallback=[])\n        ]\n        workflow = make_workflow(\n            [\n                {\n                    \"id\": \"s1\",\n                    \"document\": \"d1\",\n                    \"capability\": \"ocr\",\n                    \"priority\": 1,\n                    \"depends_on\": [],\n                },\n                {\n                    \"id\": \"s2\",\n                    \"document\": \"d1\",\n                    \"capability\": \"ocr\",\n                    \"priority\": 2,\n                    \"depends_on\": [\"s1\"],\n                },\n            ],\n            max_parallel=1,\n        )\n    \n        def failing_runner(provider_id, request):\n            return {\"ok\": False, \"output_key\"",
+      "checks_total": 18,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 607,
+      "raw_tail": ">       self.assertEqual(by_id[\\\"c1\\\"], \\\"dependency_cycle\\\")\\nE       AssertionError: {'step_id': 'c1', 'reason': 'dependency_cycle'} != 'dependency_cycle'\\n\\ntests/test_workflow.py:310: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_workflow.py::WorkflowTests::test_failure_quota_and_dependency_failed_reasons\\nFAILED tests/test_workflow.py::WorkflowTests::test_no_capable_quota_and_cycle_reasons\\n2 failed, 5 passed in 0.04s\"]}\n"
+    },
+    "L5-027": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1007,
+      "raw_tail": "ement\", \"pass\": true}, {\"name\": \"tenant_rpm_window_boundary\", \"pass\": true}, {\"name\": \"model_rpm_counts_failures_and_expiry\", \"pass\": true}, {\"name\": \"fallback_and_attempt_logging\", \"pass\": true}, {\"name\": \"circuit_breaker_open_and_recovery\", \"pass\": true}, {\"name\": \"http_endpoints_statuses_and_shutdown\", \"pass\": true}, {\"name\": \"invalid_requests_and_determinism\", \"pass\": true}, {\"name\": \"cli_module_server_health\", \"pass\": true}, {\"name\": \"provided_pytest_suite\", \"pass\": true}], \"failures\": []}\n"
+    },
+    "L5-028": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "pytest_suite: AssertionError: pytest failed with exit code 1\nstdout=identical items, use -vv to show\nE         Differing items:\nE         {'approver_id': 'partial'} != {'approver_id': 'a'}\nE         Use -v to get more diff\n\ntests/test_release.py:229: AssertionError\n_________ test_rollback_reverse_order_runner_selection_and_unavailable _________\n\n    def test_rollback_reverse_order_runner_selection_and_unavailable():\n        repos = make_repos()\n        cheap_rollback = make_runner(\n            \"cheap-rollback\",\n            tools=[\"seed\", \"deploy\", \"rollback\"],\n            cost_cents_per_min=1,\n        )\n        expensive_rollback = make_runner(\n            \"expensive-rollback\",\n            tools=[\"seed\", \"deploy\", \"rollback\"],\n            cost_cents_per_min=99,\n            max_parallel=2,\n        )\n        steps = [\n            make_step(\"first\", estimated_minutes=3),\n            make_step(\"second\", estimated_minutes=2),\n            make_step(\n                \"no-rollback\",\n                estimated_minutes=1,\n                rollback_tool_candidates=[],\n            ),\n        ]\n    \n        result = plan_release(\n            repos,\n            [cheap_rollback, expensive_rollback],",
+      "checks_total": 23,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 491,
+      "raw_tail": " 'first' != 'no-rollback'\\nE         Use -v to get more diff\\n\\ntests/test_release.py:276: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_release.py::test_runner_parallel_limit_and_locks_and_dependencies\\nFAILED tests/test_release.py::test_freeze_window_unknown_repo_cycle_and_approval_selection\\nFAILED tests/test_release.py::test_rollback_reverse_order_runner_selection_and_unavailable\\n3 failed, 3 passed in 0.06s\\n\\nstderr=\"]}\n"
+    },
+    "L5-029": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: .......F..                                                       [100%]\n=================================== FAILURES ===================================\n______ DispatchTests.test_qa_triggers_by_requirement_domain_and_sampling _______\n\nself = <test_dispatch.DispatchTests testMethod=test_qa_triggers_by_requirement_domain_and_sampling>\n\n    def test_qa_triggers_by_requirement_domain_and_sampling(self):\n        tasks = [\n            make_task(\"t1\"),\n            make_task(\"t2\", requires_qa=True),\n            make_task(\"t3\", domain=\"special\"),\n            make_task(\"t4\"),\n            make_task(\"t5\"),\n        ]\n        reviewers = [make_reviewer(\"q1\", max_reviews=20)]\n    \n        result = dispatch(\n            [make_annotator(max_tasks=20)],\n            reviewers,\n            tasks,\n            make_policy(\n                budget_cents=1000,\n                qa_budget_cents=100,\n                fairness_max_share=1.0,\n                qa_sample_rate=0.25,\n                qa_required_domains=[\"special\"],\n                qa_min_per_batch=0,\n            ),\n        )\n    \n        required = [\n            item[\"qa\"][\"r",
+      "checks_total": 19,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1464,
+      "raw_tail": "lse\\nE       True\\nE       \\nE       Second list contains 1 additional elements.\\nE       First extra element 4:\\nE       False\\nE       \\nE       - [False, True, False, True]\\nE       + [False, True, True, True, False]\\n\\ntests/test_dispatch.py:206: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_dispatch.py::DispatchTests::test_qa_triggers_by_requirement_domain_and_sampling\\n1 failed, 9 passed, 8 subtests passed in 0.05s\\n\"]}\n"
+    },
+    "L5-030": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 251,
+      "raw_tail": "ion_matching\", \"pass\": true}, {\"name\": \"runtime_timing_and_concurrency\", \"pass\": true}, {\"name\": \"priority_and_input_order\", \"pass\": true}, {\"name\": \"cumulative_storage_capacity\", \"pass\": true}, {\"name\": \"cost_optimum_ties_and_boundary\", \"pass\": true}, {\"name\": \"unassigned_reason_priority\", \"pass\": true}, {\"name\": \"api_immutability_and_determinism\", \"pass\": true}, {\"name\": \"invalid_configuration_api\", \"pass\": true}, {\"name\": \"invalid_cli_exit_code_and_no_output\", \"pass\": true}], \"failures\": []}\n"
+    },
+    "L5-031": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic_retry_and_determinism: 'str' object has no attribute 'read_bytes' | permanent_dead_letter_partial: 'str' object has no attribute 'read_bytes' | ack_lost_idempotent: 'str' object has no attribute 'read_bytes' | timeout_exhaustion_and_stale: 'str' object has no attribute 'read_bytes' | same_version_conflict: 'str' object has no attribute 'read_bytes' | higher_version_auto_resolution: 'str' object has no attribute 'read_bytes' | round_robin_and_lexicographic_reassign: 'str' object has no attribute 'read_bytes' | same_value_dedup: 'str' object has no attribute 'read_bytes'",
+      "checks_total": 14,
+      "checks_failed": 10,
+      "exit_code": 1,
+      "elapsed_ms": 1140,
+      "raw_tail": "xhaustion_and_stale: 'str' object has no attribute 'read_bytes'\", \"same_version_conflict: 'str' object has no attribute 'read_bytes'\", \"higher_version_auto_resolution: 'str' object has no attribute 'read_bytes'\", \"round_robin_and_lexicographic_reassign: 'str' object has no attribute 'read_bytes'\", \"same_value_dedup: 'str' object has no attribute 'read_bytes'\", \"single_worker_retry: 'str' object has no attribute 'read_bytes'\", \"fault_triple_matching: 'str' object has no attribute 'read_bytes'\"]}\n"
+    },
+    "L5-034": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "project_unittest_suite: returncode=1, tests_run=8, output='\\ntest_disjoint_stale_edits_are_auto_rebased (test_doc_merge.MergeEditsTests.test_disjoint_stale_edits_are_auto_rebased) ... ok\\ntest_duplicate_delivery_and_payload_mismatch (test_doc_merge.MergeEditsTests.test_duplicate_delivery_and_payload_mismatch) ... ok\\ntest_missing_base_conflict_immutability_and_stable_order (test_doc_merge.MergeEditsTests.test_missing_base_conflict_immutability_and_stable_order) ... ok\\ntest_overlap_accept_candidate (test_doc_merge.MergeEditsTests.test_overlap_accept_candidate) ... ok\\ntest_overlap_accept_current (test_doc_merge.MergeEditsTests.test_overlap_accept_current) ... ok\\ntest_overlap_merge_lines (test_doc_merge.MergeEditsTests.test_overlap_merge_lines) ... ok\\ntest_resolver_retry_after_failure_and_exception (test_doc_merge.MergeEditsTests.test_resolver_retry_after_failure_and_exception) ... ok\\ntest_two_resolver_failures_do_not_block_later_edits (test_doc_merge.MergeEditsTests.test_two_resolver_failures_do_not_block_later_edits) ... FAIL\\n\\n======================================================================\\nFAIL: test_two_resolver_failures_do_not_block_later_edits (test_doc_merge.Merge",
+      "checks_total": 15,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 418,
+      "raw_tail": "lock_later_edits)\\\\n----------------------------------------------------------------------\\\\nTraceback (most recent call last):\\\\n  File \\\"/tmp/l5l9_ws_ohafu7p3/workspace/tests/test_doc_merge.py\\\", line 249, in test_two_resolver_failures_do_not_block_later_edits\\\\n    self.assertEqual(block[\\\"lines\\\"][3], \\\"d\\\")\\\\nAssertionError: \\\\'l3\\\\' != \\\\'d\\\\'\\\\n- l3\\\\n+ d\\\\n\\\\n\\\\n----------------------------------------------------------------------\\\\nRan 8 tests in 0.002s\\\\n\\\\nFAILED (failures=1)\\\\n'\"]}\n"
+    },
+    "L5-035": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "project_unittests: project unittest suite failed with exit code 1: scape (test_saga.SagaCoordinatorTests.test_exceptions_are_retried_and_never_escape) ... FAIL\ntest_missing_or_failed_query_enters_manual_review_without_compensation (test_saga.SagaCoordinatorTests.test_missing_or_failed_query_enters_manual_review_without_compensation) ... ok\ntest_permanent_failure_compensates_in_reverse (test_saga.SagaCoordinatorTests.test_permanent_failure_compensates_in_reverse) ... ok\ntest_transient_then_success (test_saga.SagaCoordinatorTests.test_transient_then_success) ... ok\ntest_unknown_committed_false_then_action_succeeds (test_saga.SagaCoordinatorTests.test_unknown_committed_false_then_action_succeeds) ... ok\ntest_unknown_committed_true_does_not_repeat_action (test_saga.SagaCoordinatorTests.test_unknown_committed_true_does_not_repeat_action) ... ok\n\n======================================================================\nFAIL: test_exceptions_are_retried_and_never_escape (test_saga.SagaCoordinatorTests.test_exceptions_are_retried_and_never_escape)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/l5l9_ws_u4zplb1h/workspace/t",
+      "checks_total": 19,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 819,
+      "raw_tail": "--------------------------------\\nTraceback (most recent call last):\\n  File \\\"/tmp/l5l9_ws_u4zplb1h/workspace/tests/test_saga.py\\\", line 285, in test_exceptions_are_retried_and_never_escape\\n    self.assertEqual(result[\\\"status\\\"], \\\"compensation_failed\\\")\\nAssertionError: 'compensated' != 'compensation_failed'\\n- compensated\\n+ compensation_failed\\n?          ++++++++\\n\\n\\n----------------------------------------------------------------------\\nRan 8 tests in 0.001s\\n\\nFAILED (failures=1)\\n\"]}\n"
+    },
+    "L5-037": {
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "claim_conflict_winner_and_idempotency: AssertionError: claim by competing agent: response status incorrectly reports success ('assigned') | failure_authorization_and_version_conflicts: AssertionError: report_failure by non-assignee: response status incorrectly reports success ('assigned')",
+      "checks_total": 17,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 121,
+      "raw_tail": "nt_assignees_idempotency\",\"pass\":true},{\"name\":\"merge_transfers_qualified_assignee\",\"pass\":true},{\"name\":\"merge_rejects_unqualified_transfer\",\"pass\":true},{\"name\":\"unittest_suite\",\"pass\":true}],\"failures\":[\"claim_conflict_winner_and_idempotency: AssertionError: claim by competing agent: response status incorrectly reports success ('assigned')\",\"failure_authorization_and_version_conflicts: AssertionError: report_failure by non-assignee: response status incorrectly reports success ('assigned')\"]}\n"
+    },
+    "L5-038": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 18,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 53,
+      "raw_tail": "ue},{\"name\":\"exact_duplicates_collapse\",\"pass\":true},{\"name\":\"same_source_conflict_quarantines_group\",\"pass\":true},{\"name\":\"same_source_source_ts_difference_is_quarantine\",\"pass\":true},{\"name\":\"cross_source_source_ts_only_difference_is_matched\",\"pass\":true},{\"name\":\"value_conflicts_auto_resolved_max_and_tie\",\"pass\":true},{\"name\":\"stale_authoritative_source_unresolved\",\"pass\":true},{\"name\":\"only_in_vs_matched\",\"pass\":true},{\"name\":\"repeated_runs_identical_and_sorted\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    "L5-039": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 22,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 612,
+      "raw_tail": "s\":true},{\"name\":\"transient_retry_same_mirror\",\"pass\":true},{\"name\":\"transient_exhaustion_no_replan\",\"pass\":true},{\"name\":\"hook_failed_clean_rollback\",\"pass\":true},{\"name\":\"rollback_incomplete\",\"pass\":true},{\"name\":\"replan_after_checksum_failure\",\"pass\":true},{\"name\":\"replan_budget_strictly_one\",\"pass\":true},{\"name\":\"callback_exception_as_transient\",\"pass\":true},{\"name\":\"max_attempts_three\",\"pass\":true},{\"name\":\"max_attempts_one\",\"pass\":true},{\"name\":\"repeatability\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    "L5-042": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 457,
+      "raw_tail": "n_and_side_effects\",\"pass\":true},{\"name\":\"atomic_multi_sku_and_duplicate_order\",\"pass\":true},{\"name\":\"acceptance_1_direct_semantics\",\"pass\":true},{\"name\":\"snapshot_sorting_and_invariants\",\"pass\":true},{\"name\":\"e2e_valid_scenario_and_report\",\"pass\":true},{\"name\":\"e2e_mismatch_continues_exit_1\",\"pass\":true},{\"name\":\"e2e_invalid_scenarios_exit_2_no_report\",\"pass\":true},{\"name\":\"e2e_repeat_report_bytes_identical\",\"pass\":true},{\"name\":\"legacy_files_unchanged_after_tests\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    "L5-044": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1100,
+      "raw_tail": "ng\", \"pass\": true}, {\"name\": \"shared_paths_omitted\", \"pass\": true}, {\"name\": \"structural_missing_summary_field\", \"pass\": true}, {\"name\": \"structural_summary_wrong_type\", \"pass\": true}, {\"name\": \"structural_repo_mismatch\", \"pass\": true}, {\"name\": \"structural_missing_patch_file\", \"pass\": true}, {\"name\": \"structural_patch_missing_diff_line\", \"pass\": true}, {\"name\": \"structural_malformed_summary_json\", \"pass\": true}, {\"name\": \"structural_malformed_coordination_json\", \"pass\": true}], \"failures\": []}\n"
+    },
+    "L5-046": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 20,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1483,
+      "raw_tail": "ass\": true}, {\"name\": \"schema_extra_index\", \"pass\": true}, {\"name\": \"schema_column_type\", \"pass\": true}, {\"name\": \"schema_notnull\", \"pass\": true}, {\"name\": \"schema_primary_key\", \"pass\": true}, {\"name\": \"schema_table_set\", \"pass\": true}, {\"name\": \"invariant_failure\", \"pass\": true}, {\"name\": \"invalid_missing_scripts\", \"pass\": true}, {\"name\": \"invalid_manifest_json\", \"pass\": true}, {\"name\": \"invalid_depends_on_type\", \"pass\": true}, {\"name\": \"invalid_unreadable_sql\", \"pass\": true}], \"failures\": []}\n"
+    },
+    "L5-047": {
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 58,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 445,
+      "raw_tail": "\"name\":\"broken_link.report_json\",\"pass\":true},{\"name\":\"broken_link.accepted_false\",\"pass\":true},{\"name\":\"broken_link.issues_list\",\"pass\":true},{\"name\":\"broken_link.issue_shape\",\"pass\":true},{\"name\":\"broken_link.issues_sorted\",\"pass\":true},{\"name\":\"broken_link.summary_issue_count\",\"pass\":true},{\"name\":\"broken_link.no_html\",\"pass\":true},{\"name\":\"broken_link.no_manifest\",\"pass\":true},{\"name\":\"broken_link.only_report_written\",\"pass\":true},{\"name\":\"broken_link.has_issue\",\"pass\":true}],\"failures\":[]}\n"
+    }
+  }
+}

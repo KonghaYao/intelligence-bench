@@ -1,0 +1,21 @@
+{
+  "id": "L5-005",
+  "level": "L5",
+  "model": "deepseek",
+  "started_at": "2026-12-22T20:58:35+08:00",
+  "effort": "high",
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 26127,
+    "thinking_tokens": 19327,
+    "total_tokens": 26972
+  },
+  "response_id": "8d851477-ed6f-4213-abc3-bb45f5b20e05",
+  "response_chars": 24685,
+  "elapsed_ms": 107778,
+  "status": "ok",
+  "files": 3,
+  "bytes": 23312,
+  "finished_at": "2026-12-22T21:00:23+08:00"
+}

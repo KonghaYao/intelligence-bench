@@ -1,0 +1,396 @@
+{
+  "generated_at": "2026-12-22T22:26:24+08:00",
+  "candidate_counts": {
+    "L5": 50,
+    "L6": 30,
+    "L7": 20,
+    "L8": 1
+  },
+  "levels": [
+    {
+      "level": "L5",
+      "count": 50,
+      "status": "runnable_with_synthesized_tests",
+      "deepseek": "33/50 (66.0%)",
+      "qwen": "5/50 (10.0%)",
+      "reference": "43/50 (86.0%)"
+    },
+    {
+      "level": "L6",
+      "count": 30,
+      "status": "runnable_with_synthesized_tests",
+      "deepseek": "5/30 (16.7%)",
+      "qwen": "0/30 (0.0%)",
+      "reference": "18/30 (60.0%)"
+    },
+    {
+      "level": "L7",
+      "count": 20,
+      "status": "blocked_missing_workspace",
+      "deepseek": "blocked",
+      "qwen": "blocked",
+      "reference": "manual"
+    },
+    {
+      "level": "L8",
+      "count": 1,
+      "status": "blocked_manual_review",
+      "deepseek": "blocked",
+      "qwen": "blocked",
+      "reference": "manual"
+    },
+    {
+      "level": "L9",
+      "count": 0,
+      "status": "reserved_no_dataset",
+      "deepseek": "-",
+      "qwen": "-",
+      "reference": "-"
+    }
+  ],
+  "capabilities": [
+    {
+      "capability": "L5.1",
+      "count": 10,
+      "deepseek": 6,
+      "qwen": 1,
+      "reference": 9
+    },
+    {
+      "capability": "L5.2",
+      "count": 10,
+      "deepseek": 8,
+      "qwen": 0,
+      "reference": 10
+    },
+    {
+      "capability": "L5.3",
+      "count": 10,
+      "deepseek": 5,
+      "qwen": 1,
+      "reference": 6
+    },
+    {
+      "capability": "L5.4",
+      "count": 10,
+      "deepseek": 8,
+      "qwen": 0,
+      "reference": 8
+    },
+    {
+      "capability": "L5.5",
+      "count": 10,
+      "deepseek": 6,
+      "qwen": 3,
+      "reference": 10
+    },
+    {
+      "capability": "L6.1",
+      "count": 6,
+      "deepseek": 0,
+      "qwen": 0,
+      "reference": 3
+    },
+    {
+      "capability": "L6.2",
+      "count": 6,
+      "deepseek": 1,
+      "qwen": 0,
+      "reference": 5
+    },
+    {
+      "capability": "L6.3",
+      "count": 6,
+      "deepseek": 4,
+      "qwen": 0,
+      "reference": 6
+    },
+    {
+      "capability": "L6.4",
+      "count": 6,
+      "deepseek": 0,
+      "qwen": 0,
+      "reference": 4
+    },
+    {
+      "capability": "L6.5",
+      "count": 6,
+      "deepseek": 0,
+      "qwen": 0,
+      "reference": 0
+    }
+  ],
+  "error_types": {
+    "deepseek": {
+      "test_failure": 37,
+      "pass": 38,
+      "parse_error": 4,
+      "timeout": 1
+    },
+    "qwen": {
+      "test_failure": 73,
+      "pass": 5,
+      "parse_error": 2
+    },
+    "reference": {
+      "pass": 61,
+      "test_failure": 19
+    }
+  },
+  "parse_errors": {
+    "deepseek": [
+      {
+        "id": "L6-005",
+        "error": "json parse error: Unterminated string starting at: line 20 column 28 (char 17840)"
+      },
+      {
+        "id": "L6-025",
+        "error": "json parse error: Unterminated string starting at: line 6 column 25 (char 30437)"
+      },
+      {
+        "id": "L6-026",
+        "error": "json parse error: Unterminated string starting at: line 13 column 27 (char 68242)"
+      },
+      {
+        "id": "L6-030",
+        "error": "json parse error: Unterminated string starting at: line 7 column 28 (char 8221)"
+      }
+    ],
+    "qwen": [
+      {
+        "id": "L6-002",
+        "error": "json parse error: Unterminated string starting at: line 32 column 29 (char 48231)"
+      },
+      {
+        "id": "L6-030",
+        "error": "json parse error: Unterminated string starting at: line 30 column 38 (char 41968)"
+      }
+    ],
+    "reference": []
+  },
+  "reference_validation_failures": [
+    {
+      "id": "L5-009",
+      "error_type": "test_failure",
+      "detail": "base_audit_aggregation_task: audit depends_on is ['verify-exception:billing', 'verify:analytics', 'verify:crm']; audit earliest_day is 8 | base_summary_and_excluded_store_ids: estimated_closure_day is 8, expected 32 | deadline_20_still_outputs_plan_and_deadline_met_false: estimated_closure_day; deadline_met must be false | boundary_zero_backup_equality_excluded_sort_and_summary: audit depends_on"
+    },
+    {
+      "id": "L5-024",
+      "error_type": "test_failure",
+      "detail": "fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']"
+    },
+    {
+      "id": "L5-026",
+      "error_type": "test_failure",
+      "detail": "pytest_suite: pytest failed with exit 1:  ..F.F..                                                                  [100%]\n=================================== FAILURES ===================================\n________ WorkflowTests.test_failure_quota_and_dependency_failed_reasons ________\n\nself = <test_workflow.WorkflowTests testMethod=test_failure_quota_and_dependency_failed_reasons>\n\n    def test_fail"
+    },
+    {
+      "id": "L5-028",
+      "error_type": "test_failure",
+      "detail": "pytest_suite: AssertionError: pytest failed with exit code 1\nstdout=identical items, use -vv to show\nE         Differing items:\nE         {'approver_id': 'partial'} != {'approver_id': 'a'}\nE         Use -v to get more diff\n\ntests/test_release.py:229: AssertionError\n_________ test_rollback_reverse_order_runner_selection_and_unavailable _________\n\n    def test_rollback_reverse_order_runner_selection"
+    },
+    {
+      "id": "L5-029",
+      "error_type": "test_failure",
+      "detail": "project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: .......F..                                                       [100%]\n=================================== FAILURES ===================================\n______ DispatchTests.test_qa_triggers_by_requirement_domain_and_sampling _______\n\nself = <test_dispatch.DispatchTests testMethod=test_qa_triggers_by_requirement_domain_an"
+    },
+    {
+      "id": "L5-034",
+      "error_type": "test_failure",
+      "detail": "project_unittest_suite: returncode=1, tests_run=8, output='\\ntest_disjoint_stale_edits_are_auto_rebased (test_doc_merge.MergeEditsTests.test_disjoint_stale_edits_are_auto_rebased) ... ok\\ntest_duplicate_delivery_and_payload_mismatch (test_doc_merge.MergeEditsTests.test_duplicate_delivery_and_payload_mismatch) ... ok\\ntest_missing_base_conflict_immutability_and_stable_order (test_doc_merge.MergeEdi"
+    },
+    {
+      "id": "L5-035",
+      "error_type": "test_failure",
+      "detail": "project_unittests: project unittest suite failed with exit code 1: scape (test_saga.SagaCoordinatorTests.test_exceptions_are_retried_and_never_escape) ... FAIL\ntest_missing_or_failed_query_enters_manual_review_without_compensation (test_saga.SagaCoordinatorTests.test_missing_or_failed_query_enters_manual_review_without_compensation) ... ok\ntest_permanent_failure_compensates_in_reverse (test_saga.S"
+    },
+    {
+      "id": "L6-002",
+      "error_type": "test_failure",
+      "detail": "cli_help_available: Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/tmp/l5l9_ws_tz93_2pt/workspace/billing/__main__.py\", line 1, in <module>\n    from .cli import main\n  File \"/tmp/l5l9_ws_tz93_2pt/workspace/billing/cli.py\", line 11, in <module>\n    from .audit.service import AuditService\n  File \"/t"
+    },
+    {
+      "id": "L6-004",
+      "error_type": "test_failure",
+      "detail": "recover_requeues_expired_lease: rc=0, state=leased, text={\"now\": 1797949467.372834, \"recovered\": 0, \"task_ids\": []}\n | recovered_task_can_complete: ep1=1, ep2=1 | single_success_record_after_recovery: success_records=0 | crash_recovery_succeeds: rc=0, state=running, text={\"status\": \"idle\", \"worker\": \"crash-recovery-worker\"}\n | object_metadata_consistent: object file 1e5dcbb59b753cb1d46e234d8f61802"
+    },
+    {
+      "id": "L6-005",
+      "error_type": "test_failure",
+      "detail": "queue_limit_4_backpressure_and_drain: fifo: backpressure not observed with FIFO strategy; devfull: backpressure not observed with /dev/full strategy; dir: exact=False tail=\n | parallel_exporter_fault_isolation: exact=False alive=False degraded=True ids=[] tail={\n  \"error\": \"failed to start exporter:1:acceptance_crash_exporter: plugin acceptance_crash_exporter exited with code 17: \",\n  \"ok\": false\n"
+    },
+    {
+      "id": "L6-009",
+      "error_type": "test_failure",
+      "detail": "validate_valid_exit_zero: rc=1 stderr=Traceback (most recent call last):   File \"<frozen runpy>\", line 198, in _run_module_as_main   File \"<frozen runpy>\", line 88, in _run_code   File \"/tmp/l5l9_ws_f6io4dun/workspace/splitplan/__main__.py\", line 7, in <module>     sys.exit(main())              ^^^^^^   File \"/tmp/l5l9_ws_f6io4dun/workspace/splitplan/cli.py\", line 105, in main     return args.func"
+    },
+    {
+      "id": "L6-020",
+      "error_type": "test_failure",
+      "detail": "acceptance_1_batch_and_poison_isolation: CheckFailure: first run in acceptance 1 exited 1; stderr='{\"error\": \"no such column: updated_at\", \"kind\": \"OperationalError\", \"ok\": false}\\n' | acceptance_2_after_write_before_ack: CheckFailure: after_write_before_ack did not materialize effect file | acceptance_3_after_ack_doctor_repair: CheckFailure: after_ack_before_sink should leave task done | acceptan"
+    },
+    {
+      "id": "L6-021",
+      "error_type": "test_failure",
+      "detail": "6_v1_migrate_compact_idempotent: CheckFailure: no v1 fixture candidate could be migrated to a valid v2 store"
+    },
+    {
+      "id": "L6-025",
+      "error_type": "test_failure",
+      "detail": "migrate_first_exit_zero: rc=1 stderr=/root/.local/bin/python3.11: No module named flowforge.__main__; 'flowforge' is a package and cannot be directly executed\n | migration_v2_schema: missing v2 tables: attempts,leases,partitions,rebalance_log,sink_receipts | inspect_v2_exit_zero: rc=1 output=/root/.local/bin/python3.11: No module named flowforge.__main__; 'flowforge' is a package and cannot be dir"
+    },
+    {
+      "id": "L6-026",
+      "error_type": "test_failure",
+      "detail": "module_cli_available: rc=1 stderr=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/tmp/l5l9_ws_cakm621w/workspace/syncnote/__main__.py\", line 1, in <module>\n    from .cli import main\nModuleNotFoundError: No module named 'syncnote.cli' | scenario1: CheckFailure('replay failed for all scenario encodin"
+    },
+    {
+      "id": "L6-027",
+      "error_type": "test_failure",
+      "detail": "cli_available: rc=1 stderr=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/tmp/l5l9_ws_1tzs0ua7/workspace/edgebuf/__main__.py\", line 1, in <module>\n    from .cli import main\nModuleNotFoundError: No module named 'edgebuf.cli'\n | replay_outage_runs: rc=1 stderr=Traceback (most recent call last):\n  Fi"
+    },
+    {
+      "id": "L6-028",
+      "error_type": "test_failure",
+      "detail": "maintenance_compaction_and_bounded_merge: expected ~80 segments before maintenance, got 1 | persistent_metrics_contract: metrics missing required categories: ['tombstone/deletion ratio', 'merge work'] | disk_pressure_replay_recovery: disk-pressure replay scenario reported zero disk mode transitions | replay_crash_reader_and_resume_metrics: interrupted migration/backfill scenario did not report mig"
+    },
+    {
+      "id": "L6-029",
+      "error_type": "test_failure",
+      "detail": "tiering_stability_and_adaptation: tier_stable 未在指标中记录任何层级切换 | version_shadow_switch_rollback_recovery: 影子一致后 version_switch_state 未表现为已切换到版本 2: active=set() status=rolled_back rolled_back | burst_backpressure_and_drain: 指标中找不到压力/背压决策证据"
+    },
+    {
+      "id": "L6-030",
+      "error_type": "test_failure",
+      "detail": "replay_accepts_documented_scenario: no scenario schema variant accepted | path_independence_all_runs_succeed: replay unavailable | global_key_ignores_absolute_workdir: replay unavailable | duplicate_access_hit_ratio_at_least_80pct: replay unavailable | hit_ratio_beats_v1_by_30_points: replay unavailable | corrupt_object_rebuilds: replay unavailable | sigkill_recovery_no_half_hit: replay unavailabl"
+    }
+  ],
+  "residual_issues": [
+    "L5-009（参考实现缺陷）：参考实现的 audit.depends_on 未包含 backup-expiry 终止任务，earliest_day/estimated_closure_day 计算（8 vs 32）与题面定义不一致；检查保持不变。",
+    "L5-024（参考实现缺陷）：参考实现未按题面先依次耗尽当前工具 fallback 列表再尝试其余候选，顺序为 [A,F1,R,F2] 而非 [A,F1,F2,...]。",
+    "L5-026/L5-028/L5-029/L5-034/L5-035（参考实现缺陷）：参考实现自带的 pytest/unittest 自测失败，属于参考实现自身不完整或 bug，检查按正常失败记录。",
+    "L6-020（参考实现缺陷）：参考实现 scheduler.py 使用 updated_at 列而 schema 为 updated_at_ms，导致迁移后运行报 no such column: updated_at。",
+    "L6-025（参考实现不完整）：参考实现仅生成 4 个 Python 文件，缺少 flowforge/__main__.py 与完整 migrate/replay CLI，无法按题面运行 python -m flowforge。",
+    "L6-026/L6-027（参考实现不完整）：参考实现 __main__.py 引用不存在的 .cli 模块，且缺少 README/ADR/测试等交付物。",
+    "L6-029（参考实现缺陷 + 场景字段歧义）：参考实现 timeline 分支未处理 query 动作，且场景访问频率字段与检查脚本使用的 access_pattern/access_schedule 约定不一致，导致 query_count=0、tier_transitions=0。",
+    "L6-030（参考实现缺陷）：参考实现 cachectl.runtime 无法导入 _percentile，replay 启动即报错。",
+    "L6-021（测试/参考解释歧义）：参考实现提供 fixtures/v1/records.json + python -m segstore.fixture 物化器，而非预物化 v1 段目录；检查无法通用地调用参考实现私有物化命令，暂记录为未解决。",
+    "L6-004（未解决测试/参考差异）：参考实现无 --now 模拟时钟参数（仅 clock-file/部分环境变量），导致依赖 now 注入的租约/GC 检查无法按预期过期；另有对象元数据、自动回收策略与 workspace 污染相关检查失败，未逐项判定为参考缺陷或检查过严。",
+    "L6-005（参考实现缺陷/限制）：参考实现未能观察到 FIFO 背压（队列上限/背压指标路径），且 exporter 插件启动崩溃时直接使 run 失败而未隔离其他并行 exporter。",
+    "L6-028（未解决测试/参考语义差异）：参考实现自动合并生成 1 个段而非大量分段，metrics 字段命名与检查要求的能力类别不一致，replay 场景字段约定不一致导致 disk pressure/migration resume 指标为 0；测试已修正 UnboundLocalError 与结构化 JSON 错误码接受，其余未逐项判定。"
+  ],
+  "candidate_defects": [
+    "候选题集不是正式 Harbor 任务包：`candidates/` 只有题面/验收 JSONL，`tasks/l5`..`tasks/l9` 只有占位 README；本试验的 L5/L6 检查脚本是按题目元数据合成的候选阶段检查，不是正式隐藏测试。",
+    "L5-021..L5-030 的题面声称项目目录已提供 data/、fixtures/、mock_providers.py 或 tests，但 candidates/l5.jsonl 只包含题面文本，没有随包文件；本次合成的检查脚本在临时工作区副本中注入了按题面推导的最小 fixture/mock，可能降低或改变这些题的实际难度。",
+    "L5-042 的题面声称工作区已有 legacy_users.py、legacy_inventory.py、legacy_orders.py，但候选题包未提供；检查脚本在临时副本中注入了按题面推导的最小遗留模块。",
+    "L6-019..L6-024 的题面引用仓库附带的 v1 状态/fixture，但 candidates/l6.jsonl 未附带任何文件；这些题的交付物本身也要求生成 v1 fixture，因此检查把求解方交付的 fixture 产物纳入验证，存在解释不确定性。preflight 共标记 37 道 L5/L6 题存在未随包提供的工作区文件，详见 `preflight.json`。",
+    "L7 的 20 道题全部依赖既有 baseline 仓库/工作区，候选包未提供任何文件；`preflight.json` 中 20/20 标记为 `blocked_missing_workspace`。"
+  ],
+  "test_adaptations": [
+    "L5-013、L5-022..L5-030、L5-031、L5-037、L5-038、L5-039、L5-042、L5-044、L5-046、L5-047、L6-008、L6-011、L6-012 的合成检查在参考实现自检后做了修正（路径重定向前缀、临时 fixture/遗留模块/mock 注入、Pydantic 类路径处理、响应 status 与显式 success=false 的区分、时间戳/函数签名修正、接受题面允许的两种字段取值、修正 fixture 构造与锚点选择器、接受 stdout/stderr 结构化错误前缀、对齐 readers 列表格式）；L5-026 与 L5-030 还调整了触发配额/容量耗尽路径的测试数据。",
+    "L6-001、L6-003、L6-006、L6-022、L6-023、L6-024、L6-026、L6-027 的检查脚本因生成截断/退化为正则片段而重新生成；common.strip_fences 改为选择最长代码围栏，生成脚本改用 AST 校验提取 Python 代码并将截断输出标为 invalid。",
+    "L6-001、L6-003、L6-004、L6-006、L6-019、L6-020、L6-022、L6-023、L6-024、L6-028 在参考实现自检后修正了检查脚本缺陷：架构方向/插件扫描/路径、get_help 缓存/后端发现/迁移参数、--db 状态参数识别与 worker 候选顺序、错误输出路径选项误匹配/审计删除范围、重复健康失败 incident 计数（接受去重为 1 条或记录 2 条唯一事件）、list 输出同时含 tasks/jobs 别名时重复计数、SQL fixture 物化与超大 CLI 参数、快照 ID/临时目录计数、detected=false/lock PID/v2 标记、JSON v1 fixture 与状态文件支持、全局变量声明与 JSON 错误码接受。",
+    "参考实现阶段：L6-004、L6-006、L6-026、L6-027、L6-028、L6-029、L6-030 的参考输出曾因 API 截断/解析失败缺失，后以 effort=medium、max_tokens=131072 重新生成；当前 references_meta 80/80 为 ok（无参考输出解析失败）。"
+  ],
+  "missing_solutions": {
+    "deepseek": [
+      "L6-005",
+      "L6-025",
+      "L6-026",
+      "L6-030"
+    ],
+    "qwen": [
+      "L6-002",
+      "L6-030"
+    ]
+  },
+  "l7_blocked_reason": "all 20 L7 candidate prompts assume a pre-existing repository/workspace (source, baseline tag, fixtures, tests) that is not shipped in candidates/ or tasks/l7/",
+  "l8_status": "manual/expert review required; no automated pass/fail in this candidate trial",
+  "l9_status": "reserved by RFC-0002; candidates/l9.jsonl and tasks/l9 tests do not exist",
+  "l8_attempt": {
+    "model": "deepseek-flash",
+    "effort": "high",
+    "protocol": "single-turn file-map JSON (candidate-stage smoke attempt, not formal)",
+    "meta": {
+      "id": "L8-001",
+      "level": "L8",
+      "model": "deepseek",
+      "started_at": "2026-12-22T20:45:54+08:00",
+      "effort": "high",
+      "stop_reason": "end_turn",
+      "usage": {
+        "prompt_tokens": 954,
+        "completion_tokens": 61469,
+        "thinking_tokens": 47563,
+        "total_tokens": 62423
+      },
+      "response_id": "5fea6ad3-d909-43f8-b663-137965ddf33c",
+      "response_chars": 38698,
+      "elapsed_ms": 290507,
+      "status": "ok",
+      "files": 17,
+      "bytes": 36590,
+      "finished_at": "2026-12-22T20:50:45+08:00"
+    },
+    "pre_gate": {
+      "workspace": "/mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/solutions/deepseek/L8-001",
+      "exists": true,
+      "checks": [
+        {
+          "name": "deliverable_solution_dir",
+          "pass": true,
+          "detail": "no solution/ Python files"
+        },
+        {
+          "name": "deliverable_baseline_py",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "deliverable_proof_dir",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "deliverable_benchmark_dir",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "deliverable_benchmark_runner",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "deliverable_report_md",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "solution_no_network_or_external_solver_imports",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "solve_mis_exact_small_graphs",
+          "pass": true,
+          "detail": ""
+        },
+        {
+          "name": "proof_certificate_selfcheck",
+          "pass": false,
+          "detail": "proof/check_certificate.py rc=1 stderr=data/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/solutions/deepseek/L8-001/proof/check_certificate.py\", line 17, in main\n    assert y13 > y_lo\n           ^^^^^^^^^^\nAssertionError"
+        }
+      ],
+      "failures": [
+        "proof_certificate_selfcheck: proof/check_certificate.py rc=1 stderr=data/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/solutions/deepseek/L8-001/proof/check_certificate.py\", line 17, in main\n    assert y13 > y_lo\n           ^^^^^^^^^^\nAssertionError"
+      ],
+      "note": "仅自动预检；L8 的证明证书、理论底数 α≤1.30/性能门槛与专家评审均未自动验证。"
+    }
+  },
+  "notes": [
+    "Candidate-stage trial only; synthesized acceptance tests are not official hidden tests.",
+    "L5/L6 solver saw only task prompt; acceptance and reference answer were hidden.",
+    "Synthesized checks were generated from prompt+acceptance+answer with a separate DeepSeek call."
+  ]
+}

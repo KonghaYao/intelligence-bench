@@ -1,0 +1,21 @@
+{
+  "id": "L6-010",
+  "level": "L6",
+  "model": "qwen",
+  "started_at": "2026-12-22T21:09:39+08:00",
+  "effort": null,
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 7998,
+    "thinking_tokens": null,
+    "total_tokens": 9115
+  },
+  "response_id": "chatcmpl-bbc85206303ea9cb",
+  "response_chars": 28992,
+  "elapsed_ms": 234608,
+  "status": "ok",
+  "files": 11,
+  "bytes": 27316,
+  "finished_at": "2026-12-22T21:13:33+08:00"
+}

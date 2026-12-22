@@ -1,0 +1,85 @@
+grading reference: 80 tasks with 4 workers
+[reference 1/80] L5-001 PASS None 
+[reference 2/80] L5-004 PASS None 
+[reference 3/80] L5-002 PASS None 
+[reference 4/80] L5-003 PASS None 
+[reference 5/80] L5-005 PASS None 
+[reference 6/80] L5-006 PASS None 
+[reference 7/80] L5-007 PASS None 
+[reference 8/80] L5-008 PASS None 
+[reference 9/80] L5-009 FAIL test_failure base_audit_aggregation_task: audit depends_on is ['verify-exception:billing', 'verify:analytics', 'v
+[reference 10/80] L5-010 PASS None 
+[reference 11/80] L5-012 PASS None 
+[reference 12/80] L5-014 PASS None 
+[reference 13/80] L5-015 PASS None 
+[reference 14/80] L5-013 PASS None 
+[reference 15/80] L5-017 PASS None 
+[reference 16/80] L5-011 PASS None 
+[reference 17/80] L5-016 PASS None 
+[reference 18/80] L5-018 PASS None 
+[reference 19/80] L5-019 PASS None 
+[reference 20/80] L5-021 PASS None 
+[reference 21/80] L5-020 PASS None 
+[reference 22/80] L5-024 FAIL test_failure fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']
+[reference 23/80] L5-025 PASS None 
+[reference 24/80] L5-023 PASS None 
+[reference 25/80] L5-026 FAIL test_failure pytest_suite: pytest failed with exit 1:  ..F.F..                                                   
+[reference 26/80] L5-028 FAIL test_failure pytest_suite: AssertionError: pytest failed with exit code 1
+stdout=identical items, use -vv to show
+[reference 27/80] L5-027 PASS None 
+[reference 28/80] L5-030 PASS None 
+[reference 29/80] L5-032 PASS None 
+[reference 30/80] L5-033 PASS None 
+[reference 31/80] L5-022 PASS None 
+[reference 32/80] L5-034 FAIL test_failure project_unittest_suite: returncode=1, tests_run=8, output='\ntest_disjoint_stale_edits_are_auto_reba
+[reference 33/80] L5-029 FAIL test_failure project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: .......F..             
+[reference 34/80] L5-031 PASS None 
+[reference 35/80] L5-037 FAIL test_failure claim_conflict_winner_and_idempotency: AssertionError: claim by competing agent: response status inc
+[reference 36/80] L5-038 PASS None 
+[reference 37/80] L5-035 FAIL test_failure project_unittests: project unittest suite failed with exit code 1: scape (test_saga.SagaCoordinatorT
+[reference 38/80] L5-036 PASS None 
+[reference 39/80] L5-039 PASS None 
+[reference 40/80] L5-042 PASS None 
+[reference 41/80] L5-040 PASS None 
+[reference 42/80] L5-041 PASS None 
+[reference 43/80] L5-044 PASS None 
+[reference 44/80] L5-047 PASS None 
+[reference 45/80] L5-046 PASS None 
+[reference 46/80] L5-045 PASS None 
+[reference 47/80] L5-050 PASS None 
+[reference 48/80] L5-049 PASS None 
+[reference 49/80] L5-048 PASS None 
+[reference 50/80] L6-001 FAIL test_failure architecture_outputs_dependency_direction: output=Module dependency direction:
+  contracts <- core, 
+[reference 51/80] L6-004 FAIL missing_solution solution workspace missing
+[reference 52/80] L5-043 PASS None 
+[reference 53/80] L6-006 FAIL missing_solution solution workspace missing
+[reference 54/80] L6-007 PASS None 
+[reference 55/80] L6-003 FAIL test_failure snapshot_reopen_matches_full_log_replay: snap_ok=True pre=ca44bc7f4c8c755e0575113ae6e4fe276ea15f16ff
+[reference 56/80] L6-008 PASS None 
+[reference 57/80] L6-009 FAIL test_failure validate_valid_exit_zero: rc=1 stderr=Traceback (most recent call last):   File "<frozen runpy>", li
+[reference 58/80] L6-011 PASS None 
+[reference 59/80] L6-010 PASS None 
+[reference 60/80] L6-012 PASS None 
+[reference 61/80] L6-002 FAIL test_failure cli_help_available: Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_mo
+[reference 62/80] L6-013 PASS None 
+[reference 63/80] L6-015 PASS None 
+[reference 64/80] L6-016 PASS None 
+[reference 65/80] L6-017 PASS None 
+[reference 66/80] L6-019 FAIL test_failure health_failure_rollback_and_quarantine: duplicate healthcheck incident was not deduplicated: [{'afte
+[reference 67/80] L6-014 PASS None 
+[reference 68/80] L6-018 PASS None 
+[reference 69/80] L6-020 FAIL test_failure cli_invalid_input: CheckFailure: expected 1 task after valid enqueue, got 2 | acceptance_1_batch_and
+[reference 70/80] L6-022 FAIL test_failure cond1.list_first_verified_count_1: verified=['directory_count', 'file_count', 'snap-1700000001000-b4
+[reference 71/80] L6-024 FAIL test_failure migration.v1_fixture_upgrade_replay_verify: no v1 fixture SQLite database found in repository
+[reference 72/80] L6-023 FAIL test_failure s1_check_reports_empty_schema_drift: schema_drift={'detected': False, 'expected_fingerprint': '5340d
+[reference 73/80] L6-026 FAIL missing_solution solution workspace missing
+[reference 74/80] L6-027 FAIL missing_solution solution workspace missing
+[reference 75/80] L6-028 FAIL missing_solution solution workspace missing
+[reference 76/80] L6-029 FAIL missing_solution solution workspace missing
+[reference 77/80] L6-030 FAIL missing_solution solution workspace missing
+[reference 78/80] L6-025 FAIL test_failure migrate_first_exit_zero: rc=1 stderr=/root/.local/bin/python3.11: No module named flowforge.__main__
+[reference 79/80] L6-005 FAIL test_failure pipeline_restart_exact_once_12: alive_before_kill=False ids=['msg-0001', 'msg-0002', 'msg-0003', 'ms
+[reference 80/80] L6-021 FAIL test_failure 6_v1_migrate_compact_idempotent: CheckFailure: no v1 fixture candidate could be migrated to a valid 
+== reference: 53/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/reference_results.json

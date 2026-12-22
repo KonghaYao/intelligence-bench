@@ -1,0 +1,21 @@
+{
+  "id": "L6-007",
+  "level": "L6",
+  "model": "deepseek-flash",
+  "effort": "high",
+  "started_at": "2026-12-22T21:18:00+08:00",
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1604,
+    "completion_tokens": 33094,
+    "thinking_tokens": 23367,
+    "total_tokens": 34698
+  },
+  "response_id": "d42a5b15-4e2d-4481-b417-43bd5b602668",
+  "response_chars": 37253,
+  "elapsed_ms": 140181,
+  "status": "ok",
+  "files": 10,
+  "bytes": 35068,
+  "finished_at": "2026-12-22T21:20:20+08:00"
+}

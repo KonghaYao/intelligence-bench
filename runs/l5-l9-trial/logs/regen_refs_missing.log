@@ -1,0 +1,13 @@
+generating 12 reference solutions with 6 workers effort=medium max_tokens=65536
+[1/12] L5-014 ok files=1 ms=80361 
+[2/12] L6-003 ok files=43 ms=214936 
+[3/12] L6-023 ok files=21 ms=217249 
+[4/12] L6-022 ok files=21 ms=234366 
+[5/12] L6-006 parse_error files=- ms=266590 json parse error: Unterminated string starting at: line 28 column 36 (char 36032)
+[6/12] L6-004 parse_error files=- ms=269652 json parse error: Expecting property name enclosed in double quotes: line 34 column 2672 (char 65775)
+[7/12] L6-024 ok files=19 ms=241791 
+[8/12] L6-027 parse_error files=- ms=287033 json parse error: Unterminated string starting at: line 10 column 27 (char 53734)
+[9/12] L6-026 parse_error files=- ms=309378 json parse error: Unterminated string starting at: line 6 column 28 (char 11773)
+[10/12] L6-028 parse_error files=- ms=309857 json parse error: Unterminated string starting at: line 15 column 29 (char 30277)
+[11/12] L6-029 parse_error files=- ms=329317 json parse error: Unterminated string starting at: line 7 column 29 (char 9457)
+[12/12] L6-030 parse_error files=- ms=342421 empty response

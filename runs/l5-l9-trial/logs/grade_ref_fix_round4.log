@@ -1,0 +1,7 @@
+grading reference: 5 tasks with 3 workers
+[reference 1/5] L5-037 PASS None 
+[reference 2/5] L6-006 PASS None 
+[reference 3/5] L6-004 FAIL test_failure recover_requeues_expired_lease: rc=0, state=leased, text={"now": 1797949467.372834, "recovered": 0, 
+[reference 4/5] L6-028 FAIL test_failure maintenance_compaction_and_bounded_merge: expected ~80 segments before maintenance, got 1 | persiste
+[reference 5/5] L6-005 FAIL test_failure queue_limit_4_backpressure_and_drain: fifo: backpressure not observed with FIFO strategy; devfull: b
+== reference: 61/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/reference_results.json

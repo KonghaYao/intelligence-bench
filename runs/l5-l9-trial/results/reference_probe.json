@@ -1,0 +1,102 @@
+{
+  "L5-021": {
+    "pass": true,
+    "error_type": null,
+    "detail": "",
+    "checks_total": 17,
+    "checks_failed": 0,
+    "exit_code": 0,
+    "elapsed_ms": 730,
+    "raw_tail": "\":\"inclusive_cost_latency_boundaries_and_subset_matching\",\"pass\":true},{\"name\":\"repeatability_and_deep_input_immutability\",\"pass\":true},{\"name\":\"cli_plan_workspace_data\",\"pass\":true},{\"name\":\"cli_repeated_output_byte_identical\",\"pass\":true},{\"name\":\"cli_custom_fixture_and_exit_zero\",\"pass\":true},{\"name\":\"cli_missing_arguments_exit_2\",\"pass\":true},{\"name\":\"cli_nonexistent_file_exit_2\",\"pass\":true},{\"name\":\"cli_non_json_file_exit_2\",\"pass\":true},{\"name\":\"pytest_tests\",\"pass\":true}],\"failures\":[]}\n"
+  },
+  "L5-022": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "workspace_fixture_cli_and_semantics: AssertionError: fixtures/runners.json is missing",
+    "checks_total": 12,
+    "checks_failed": 1,
+    "exit_code": 1,
+    "elapsed_ms": 2833,
+    "raw_tail": "n\", \"pass\": true}, {\"name\": \"runner_resource_label_gpu_offline_max_slots\", \"pass\": true}, {\"name\": \"dependencies_cycles_and_dependency_failure\", \"pass\": true}, {\"name\": \"repeated_cli_runs_byte_identical\", \"pass\": true}, {\"name\": \"api_plan_repeatable_and_nonmutating\", \"pass\": true}, {\"name\": \"invalid_json_and_args_exit_2_no_output\", \"pass\": true}, {\"name\": \"pytest_suite_passes\", \"pass\": true}], \"failures\": [\"workspace_fixture_cli_and_semantics: AssertionError: fixtures/runners.json is missing\"]}\n"
+  },
+  "L5-023": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "base_cli_valid_json_schema: AssertionError: base CLI exited 2: error: [Errno 2] No such file or directory: 'data/services.json'\\n | repeat_run_byte_identical: AssertionError: first run exited 2 | cli_out_option: AssertionError: --out run exited 2: error: [Errno 2] No such file or directory: 'data/services.json'\\n | base_inputs_unchanged: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_xhqqi2ch/workspace/data/services.json'",
+    "checks_total": 22,
+    "checks_failed": 4,
+    "exit_code": 1,
+    "elapsed_ms": 1329,
+    "raw_tail": "me\":\"pytest_suite\",\"pass\":true}],\"failures\":[\"base_cli_valid_json_schema: AssertionError: base CLI exited 2: error: [Errno 2] No such file or directory: 'data/services.json'\\\\n\",\"repeat_run_byte_identical: AssertionError: first run exited 2\",\"cli_out_option: AssertionError: --out run exited 2: error: [Errno 2] No such file or directory: 'data/services.json'\\\\n\",\"base_inputs_unchanged: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_xhqqi2ch/workspace/data/services.json'\"]}\n"
+  },
+  "L5-024": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "cli_reference_dispatch_structure: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_mtiwiam_/workspace/data/tools.json' | cli_determinism_and_input_files_unmodified: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_mtiwiam_/workspace/data/tools.json' | cli_budget_option_with_ample_budget: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_mtiwiam_/workspace/data/tools.json' | fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']",
+    "checks_total": 30,
+    "checks_failed": 4,
+    "exit_code": 1,
+    "elapsed_ms": 505,
+    "raw_tail": "ndError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_mtiwiam_/workspace/data/tools.json'\", \"cli_determinism_and_input_files_unmodified: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_mtiwiam_/workspace/data/tools.json'\", \"cli_budget_option_with_ample_budget: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/l5l9_ws_mtiwiam_/workspace/data/tools.json'\", \"fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']\"]}\n"
+  },
+  "L5-025": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "baseline_cli_json_and_determinism: CLI exited 2; stderr=error: [Errno 2] No such file or directory: 'data/datasets.json'\n",
+    "checks_total": 25,
+    "checks_failed": 1,
+    "exit_code": 1,
+    "elapsed_ms": 438,
+    "raw_tail": "hidden_D_reason_cost_or_sla_exceeded\", \"pass\": true}, {\"name\": \"hidden_D_reason_priority_order\", \"pass\": true}, {\"name\": \"plan_deterministic_and_does_not_mutate_inputs\", \"pass\": true}, {\"name\": \"invalid_config_raises_value_error\", \"pass\": true}, {\"name\": \"cli_invalid_exit_code_2_and_no_output\", \"pass\": true}, {\"name\": \"project_pytest_suite\", \"pass\": true}], \"failures\": [\"baseline_cli_json_and_determinism: CLI exited 2; stderr=error: [Errno 2] No such file or directory: 'data/datasets.json'\\n\"]}\n"
+  },
+  "L5-026": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "cli_real_data_and_byte_determinism: data/workflow.json is missing | quota_failed_and_successful_attempts: quota-exhausted initial step must not invoke runner | default_mock_runner: could not import mock_providers: No module named 'mock_providers' | pytest_suite: pytest failed with exit 1:  ..F.F..                                                                  [100%]\n=================================== FAILURES ===================================\n________ WorkflowTests.test_failure_quota_and_dependency_failed_reasons ________\n\nself = <test_workflow.WorkflowTests testMethod=test_failure_quota_and_dependency_failed_reasons>\n\n    def test_failure_quota_and_dependency_failed_reasons(self):\n        providers = [\n            make_provider(\"p1\", [\"ocr\"], quota=1, retries=0, fallback=[])\n        ]\n        workflow = make_workflow(\n            [\n                {\n                    \"id\": \"s1\",\n                    \"document\": \"d1\",\n                    \"capability\": \"ocr\",\n                    \"priority\": 1,\n                    \"depends_on\": [],\n                },\n                {\n                    \"id\": \"s2\",\n                    \"document\": \"d1\",\n                    \"capability\": \"ocr\",\n",
+    "checks_total": 18,
+    "checks_failed": 4,
+    "exit_code": 1,
+    "elapsed_ms": 456,
+    "raw_tail": ">       self.assertEqual(by_id[\\\"c1\\\"], \\\"dependency_cycle\\\")\\nE       AssertionError: {'step_id': 'c1', 'reason': 'dependency_cycle'} != 'dependency_cycle'\\n\\ntests/test_workflow.py:310: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_workflow.py::WorkflowTests::test_failure_quota_and_dependency_failed_reasons\\nFAILED tests/test_workflow.py::WorkflowTests::test_no_capable_quota_and_cycle_reasons\\n2 failed, 5 passed in 0.04s\"]}\n"
+  },
+  "L5-027": {
+    "pass": true,
+    "error_type": null,
+    "detail": "",
+    "checks_total": 12,
+    "checks_failed": 0,
+    "exit_code": 0,
+    "elapsed_ms": 996,
+    "raw_tail": "ement\", \"pass\": true}, {\"name\": \"tenant_rpm_window_boundary\", \"pass\": true}, {\"name\": \"model_rpm_counts_failures_and_expiry\", \"pass\": true}, {\"name\": \"fallback_and_attempt_logging\", \"pass\": true}, {\"name\": \"circuit_breaker_open_and_recovery\", \"pass\": true}, {\"name\": \"http_endpoints_statuses_and_shutdown\", \"pass\": true}, {\"name\": \"invalid_requests_and_determinism\", \"pass\": true}, {\"name\": \"cli_module_server_health\", \"pass\": true}, {\"name\": \"provided_pytest_suite\", \"pass\": true}], \"failures\": []}\n"
+  },
+  "L5-028": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "cli_basic_and_repeat_determinism: AssertionError: CLI exited 2; stderr=\"error: [Errno 2] No such file or directory: 'data/repos.json'\\n\" | api_input_immutability_and_determinism: TypeError: make_step() got an unexpected keyword argument 'est' | runner_eligibility_and_tool_intersection: TypeError: make_step() got an unexpected keyword argument 'est' | selection_earlier_end_before_cost: TypeError: make_step() got an unexpected keyword argument 'est' | tool_candidate_preference_and_cost: TypeError: make_step() got an unexpected keyword argument 'est' | global_lock_exclusion: TypeError: make_step() got an unexpected keyword argument 'est' | runner_max_parallel_one: TypeError: make_step() got an unexpected keyword argument 'est' | runner_max_parallel_two: TypeError: make_step() got an unexpected keyword argument 'est'",
+    "checks_total": 23,
+    "checks_failed": 12,
+    "exit_code": 1,
+    "elapsed_ms": 443,
+    "raw_tail": " 'first' != 'no-rollback'\\nE         Use -v to get more diff\\n\\ntests/test_release.py:276: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_release.py::test_runner_parallel_limit_and_locks_and_dependencies\\nFAILED tests/test_release.py::test_freeze_window_unknown_repo_cycle_and_approval_selection\\nFAILED tests/test_release.py::test_rollback_reverse_order_runner_selection_and_unavailable\\n3 failed, 3 passed in 0.06s\\n\\nstderr=\"]}\n"
+  },
+  "L5-029": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "sample_cli_structure_budget_and_determinism: AssertionError: missing sample input /tmp/l5l9_ws_uet1mpp5/workspace/data/annotators.json | qa_trigger_requires_domain_periodic: AssertionError: QA triggers incorrect: [False, True, True, True, False] | qa_selection_load_cost_id_wildcard_and_accounting: AssertionError: QA selection order incorrect: ['b', 'c', 'a'] | project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: .......F..                                                       [100%]\n=================================== FAILURES ===================================\n______ DispatchTests.test_qa_triggers_by_requirement_domain_and_sampling _______\n\nself = <test_dispatch.DispatchTests testMethod=test_qa_triggers_by_requirement_domain_and_sampling>\n\n    def test_qa_triggers_by_requirement_domain_and_sampling(self):\n        tasks = [\n            make_task(\"t1\"),\n            make_task(\"t2\", requires_qa=True),\n            make_task(\"t3\", domain=\"special\"),\n            make_task(\"t4\"),\n            make_task(\"t5\"),\n        ]\n        reviewers = [make_reviewer(\"q1\", max_reviews=20)]\n    \n        result = dispatch(\n            [make_annotator(max_tasks=20)],\n            re",
+    "checks_total": 19,
+    "checks_failed": 4,
+    "exit_code": 1,
+    "elapsed_ms": 1361,
+    "raw_tail": "lse\\nE       True\\nE       \\nE       Second list contains 1 additional elements.\\nE       First extra element 4:\\nE       False\\nE       \\nE       - [False, True, False, True]\\nE       + [False, True, True, True, False]\\n\\ntests/test_dispatch.py:206: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_dispatch.py::DispatchTests::test_qa_triggers_by_requirement_domain_and_sampling\\n1 failed, 9 passed, 8 subtests passed in 0.06s\\n\"]}\n"
+  },
+  "L5-030": {
+    "pass": false,
+    "error_type": "test_failure",
+    "detail": "provided_cli_plan_and_structure: AssertionError: data/nodes.json missing | cumulative_storage_capacity: AssertionError: c4 should fail with storage_capacity_exhausted",
+    "checks_total": 12,
+    "checks_failed": 2,
+    "exit_code": 1,
+    "elapsed_ms": 225,
+    "raw_tail": "apacity\", \"pass\": false}, {\"name\": \"cost_optimum_ties_and_boundary\", \"pass\": true}, {\"name\": \"unassigned_reason_priority\", \"pass\": true}, {\"name\": \"api_immutability_and_determinism\", \"pass\": true}, {\"name\": \"invalid_configuration_api\", \"pass\": true}, {\"name\": \"invalid_cli_exit_code_and_no_output\", \"pass\": true}], \"failures\": [\"provided_cli_plan_and_structure: AssertionError: data/nodes.json missing\", \"cumulative_storage_capacity: AssertionError: c4 should fail with storage_capacity_exhausted\"]}\n"
+  }
+}

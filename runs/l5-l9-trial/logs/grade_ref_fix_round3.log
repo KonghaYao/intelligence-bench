@@ -1,0 +1,17 @@
+grading reference: 13 tasks with 4 workers
+[reference 1/13] L6-019 PASS None 
+[reference 2/13] L6-020 FAIL test_failure acceptance_1_batch_and_poison_isolation: CheckFailure: first run in acceptance 1 exited 1; stderr='{
+[reference 3/13] L6-004 FAIL test_failure claim_command: exception: 'NoneType' object has no attribute 'get' | claim_transitions_to_leased: cl
+[reference 4/13] L6-022 PASS None 
+[reference 5/13] L6-006 FAIL test_failure failure_does_not_write_output: failure invocation did not return NO_MATCH | resource_limits_depth_st
+[reference 6/13] L6-024 PASS None 
+[reference 7/13] L6-026 FAIL test_failure module_cli_available: rc=1 stderr=Traceback (most recent call last):
+  File "<frozen runpy>", line 1
+[reference 8/13] L6-023 PASS None 
+[reference 9/13] L6-027 FAIL test_failure cli_available: rc=1 stderr=Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in 
+[reference 10/13] L6-030 FAIL test_failure replay_accepts_documented_scenario: no scenario schema variant accepted | path_independence_all_runs
+[reference 11/13] L6-029 FAIL test_failure tiering_stability_and_adaptation: tier_stable 未在指标中记录任何层级切换 | version_shadow_switch_rollback_recover
+[reference 12/13] L6-028 FAIL test_failure atomic_100_op_batch_visibility: cannot access local variable 'MAIN_DOCS' where it is not associated 
+[reference 13/13] L6-005 FAIL test_failure queue_limit_4_backpressure_and_drain: fifo: backpressure not observed with FIFO strategy; devfull: b
+== reference: 59/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/reference_results.json

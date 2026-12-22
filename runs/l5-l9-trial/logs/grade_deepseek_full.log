@@ -1,0 +1,88 @@
+grading deepseek: 80 tasks with 4 workers
+[deepseek 1/80] L5-001 FAIL test_failure component_cycle_exit_and_no_output_write: missing DEPENDENCY_CYCLE: in stderr: INVALID_BRIEF: compon
+[deepseek 2/80] L5-002 PASS None 
+[deepseek 3/80] L5-004 PASS None 
+[deepseek 4/80] L5-003 PASS None 
+[deepseek 5/80] L5-006 PASS None 
+[deepseek 6/80] L5-005 PASS None 
+[deepseek 7/80] L5-007 FAIL test_failure sample_audit_requirement_and_criterion_fields: R1/a covered_by_done must be true | extended_requirem
+[deepseek 8/80] L5-008 FAIL test_failure duplicate_team.stderr_code_prefix: expected prefix 'DUPLICATE_ITEM:' stderr='INVALID_INPUT: duplicat
+[deepseek 9/80] L5-009 PASS None 
+[deepseek 10/80] L5-010 FAIL test_failure all_none_noop_plan: rc=2, stderr='INVALID_INPUT: empty release is not allowed\n'
+[deepseek 11/80] L5-012 FAIL test_failure initial.asset_copy: 缺少 /tmp/site_builder_accept_1ohuvbxk/dist/assets/logo.txt | noop.outputs_exist: 
+[deepseek 12/80] L5-014 PASS None 
+[deepseek 13/80] L5-015 PASS None 
+[deepseek 14/80] L5-013 PASS None 
+[deepseek 15/80] L5-017 FAIL test_failure dedupe_valid_records_counted_once: valid_records=2, expected 1
+[deepseek 16/80] L5-016 PASS None 
+[deepseek 17/80] L5-018 PASS None 
+[deepseek 18/80] L5-011 PASS None 
+[deepseek 19/80] L5-019 PASS None 
+[deepseek 20/80] L5-021 FAIL test_failure pytest_tests: pytest -q tests failed with exit code 1: ..F....                                      
+[deepseek 21/80] L5-020 PASS None 
+[deepseek 22/80] L5-025 PASS None 
+[deepseek 23/80] L5-024 FAIL test_failure cli_reference_dispatch_structure: AssertionError: reference CLI failed rc=1, stderr=Traceback (most 
+[deepseek 24/80] L5-023 PASS None 
+[deepseek 25/80] L5-026 PASS None 
+[deepseek 26/80] L5-028 FAIL test_failure pytest_suite: AssertionError: pytest failed with exit code 1
+stdout="r1", "r2"], current_pending=3, 
+[deepseek 27/80] L5-030 PASS None 
+[deepseek 28/80] L5-027 FAIL test_failure provided_pytest_suite: AssertionError: pytest -q tests failed with exit code 1: m1')],
+            m
+[deepseek 29/80] L5-032 PASS None 
+[deepseek 30/80] L5-022 PASS None 
+[deepseek 31/80] L5-029 FAIL test_failure project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: ........F..            
+[deepseek 32/80] L5-033 PASS None 
+[deepseek 33/80] L5-031 PASS None 
+[deepseek 34/80] L5-037 FAIL test_failure claim_conflict_winner_and_idempotency: AssertionError: claim by competing agent: response status inc
+[deepseek 35/80] L5-038 PASS None 
+[deepseek 36/80] L5-034 PASS None 
+[deepseek 37/80] L5-035 FAIL test_failure comp_failure_continue: manual_review does not contain step 'charge': None | compensate_exception_con
+[deepseek 38/80] L5-039 PASS None 
+[deepseek 39/80] L5-036 PASS None 
+[deepseek 40/80] L5-040 PASS None 
+[deepseek 41/80] L5-042 PASS None 
+[deepseek 42/80] L5-041 FAIL test_failure positive.tamper_old_artifacts_not_overwritten: previously copied artifacts were changed or removed a
+[deepseek 43/80] L5-044 PASS None 
+[deepseek 44/80] L5-047 PASS None 
+[deepseek 45/80] L5-046 PASS None 
+[deepseek 46/80] L5-045 PASS None 
+[deepseek 47/80] L5-048 PASS None 
+[deepseek 48/80] L6-001 FAIL grader_unparseable rc=1 stderr=  File "/mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/te
+[deepseek 49/80] L5-049 FAIL test_failure selected_test_failure: AssertionError: t2 status must be failed
+[deepseek 50/80] L5-050 FAIL test_failure invalid_contract_json_syntax: AssertionError: stderr does not start with INVALID_INPUT:: 'error: inv
+[deepseek 51/80] L6-003 FAIL test_failure cli_init_supported: could not discover a successful init invocation | init_and_apply_three_operation
+[deepseek 52/80] L6-005 FAIL missing_solution solution workspace missing
+[deepseek 53/80] L5-043 FAIL test_failure dependency_constraint_key_detected: could not identify a dependency constraint key that triggers VER
+[deepseek 54/80] L6-006 FAIL test_failure architecture_baseline: check-architecture returned 1: /root/.local/bin/python3.11: No module named p
+[deepseek 55/80] L6-007 FAIL test_failure plan_success_exit_0: rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target r
+[deepseek 56/80] L6-008 FAIL test_failure plan_error_empty_clients: empty_clients: 期望退出码 2，实际 0, stdout=, stderr=
+[deepseek 57/80] L6-009 FAIL test_failure advance_repeat_R1_returns_recorded_result: {'checkpoint': 'gate-R2', 'checks': ['groups_planned', 'n
+[deepseek 58/80] L6-010 FAIL test_failure apply_sequential_Q1_to_Q4_events_versions_status: 2026Q2 versions_after[d3]=None, expected='3.0'; 20
+[deepseek 59/80] L6-011 PASS None 
+[deepseek 60/80] L6-004 FAIL test_failure architecture_coordinator_concrete_store_rejected: {
+  "dependencies": {
+    "adapters": [
+      "mig
+[deepseek 61/80] L6-012 FAIL test_failure roadmap_summary_final_active_symbols_value: value=['Client.connect', 'NewClient']
+[deepseek 62/80] L6-013 PASS None 
+[deepseek 63/80] L6-015 PASS None 
+[deepseek 64/80] L6-017 FAIL test_failure phase3fsck.chain_ok_true_after_repair: {'chain_ok': False, 'corrupted': ['step-000175.json'], 'lates
+[deepseek 65/80] L6-016 PASS None 
+[deepseek 66/80] L6-019 FAIL test_failure health_failure_rollback_and_quarantine: expected exactly one new incident after first failure, befor
+[deepseek 67/80] L6-020 FAIL test_failure acceptance_2_after_write_before_ack: CheckFailure: after_write_before_ack did not materialize effect
+[deepseek 68/80] L6-002 FAIL test_failure basic_ingest_initial: usage: python -m billing [-h]
+                         {check-boundaries,migra
+[deepseek 69/80] L6-014 PASS None 
+[deepseek 70/80] L6-018 FAIL test_failure s3.recovered_action.cooldown1071: cooldown_until=1070
+[deepseek 71/80] L6-024 FAIL test_failure batch1.counts_verify_outbox: status JSON lacks count 'overpaid': {"actions": 4, "anomalies": 0, "che
+[deepseek 72/80] L6-025 FAIL missing_solution solution workspace missing
+[deepseek 73/80] L6-026 FAIL missing_solution solution workspace missing
+[deepseek 74/80] L6-022 FAIL test_failure cond2.fault_mid_snapshot_temp_cleanup: temporary artifacts remain: ['tmp'] | cond2.fault_after_manif
+[deepseek 75/80] L6-023 FAIL test_failure s1_check_reports_empty_schema_drift: schema_drift={'actual': '91b34750a45bdecdbb3a3d44e1112499649e0d
+[deepseek 76/80] L6-028 FAIL test_failure build_search_cli_discovery: could not discover working build/search invocation: usage: segmentd [-h]
+[deepseek 77/80] L6-030 FAIL missing_solution solution workspace missing
+[deepseek 78/80] L6-021 FAIL test_failure 3_replica_repair_220: CheckFailure: verify report does not contain affected sequence range 1..200: {
+[deepseek 79/80] L6-029 FAIL test_failure migrate_idempotent_and_error: 畸形注册表 migrate 失败时 stderr 为空 | switch_rollback_cli: switch 失败时 stderr 为
+[deepseek 80/80] L6-027 FAIL timeout check timed out after 180.0s
+== deepseek: 38/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/deepseek_results.json

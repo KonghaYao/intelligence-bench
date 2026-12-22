@@ -1,0 +1,81 @@
+solving 80 tasks with qwen (8 workers, effort=-)
+[qwen 1/80] L5-001 skipped files=- ms=135533 
+[qwen 2/80] L5-009 ok files=4 ms=91743 
+[qwen 3/80] L5-007 ok files=4 ms=102489 
+[qwen 4/80] L5-004 ok files=5 ms=127460 
+[qwen 5/80] L5-005 ok files=4 ms=134129 
+[qwen 6/80] L5-003 ok files=4 ms=141129 
+[qwen 7/80] L5-008 ok files=3 ms=152350 
+[qwen 8/80] L5-002 ok files=4 ms=162917 
+[qwen 9/80] L5-006 parse_error files=- ms=171252 json parse error: Invalid \escape: line 6 column 21312 (char 23058)
+[qwen 10/80] L5-011 ok files=1 ms=71257 
+[qwen 11/80] L5-010 ok files=4 ms=86243 
+[qwen 12/80] L5-012 ok files=1 ms=60546 
+[qwen 13/80] L5-016 ok files=1 ms=55584 
+[qwen 14/80] L5-013 ok files=1 ms=86578 
+[qwen 15/80] L5-019 ok files=2 ms=54346 
+[qwen 16/80] L5-014 ok files=1 ms=95930 
+[qwen 17/80] L5-018 ok files=1 ms=67326 
+[qwen 18/80] L5-015 ok files=1 ms=118580 
+[qwen 19/80] L5-017 ok files=1 ms=114841 
+[qwen 20/80] L5-021 ok files=9 ms=80590 
+[qwen 21/80] L5-020 ok files=1 ms=128784 
+[qwen 22/80] L5-022 ok files=9 ms=102413 
+[qwen 23/80] L5-023 ok files=10 ms=139281 
+[qwen 24/80] L5-024 ok files=10 ms=150031 
+[qwen 25/80] L5-027 ok files=5 ms=141449 
+[qwen 26/80] L5-025 ok files=5 ms=192352 
+[qwen 27/80] L5-026 ok files=9 ms=185584 
+[qwen 28/80] L5-029 ok files=10 ms=150990 
+[qwen 29/80] L5-031 ok files=6 ms=115174 
+[qwen 30/80] L5-032 ok files=5 ms=109926 
+[qwen 31/80] L5-028 ok files=11 ms=204242 
+[qwen 32/80] L5-034 ok files=5 ms=96005 
+[qwen 33/80] L5-035 ok files=5 ms=96740 
+[qwen 34/80] L5-033 ok files=5 ms=148143 
+[qwen 35/80] L5-030 ok files=9 ms=267882 
+[qwen 36/80] L5-037 ok files=5 ms=118564 
+[qwen 37/80] L5-038 ok files=5 ms=127848 
+[qwen 38/80] L5-036 ok files=6 ms=170711 
+[qwen 39/80] L5-041 ok files=4 ms=100462 
+[qwen 40/80] L5-042 ok files=8 ms=86186 
+[qwen 41/80] L5-040 ok files=7 ms=153765 
+[qwen 42/80] L5-045 ok files=9 ms=79582 
+[qwen 43/80] L5-044 ok files=5 ms=107634 
+[qwen 44/80] L5-039 ok files=4 ms=224030 
+[qwen 45/80] L5-046 ok files=4 ms=117276 
+[qwen 46/80] L5-043 ok files=5 ms=192767 
+[qwen 47/80] L5-049 parse_error files=- ms=133411 json parse error: Invalid control character at: line 5 column 2825 (char 2988)
+[qwen 48/80] L5-048 ok files=6 ms=168625 
+[qwen 49/80] L5-047 ok files=9 ms=183519 
+[qwen 50/80] L5-050 ok files=5 ms=150612 
+[qwen 51/80] L6-007 ok files=5 ms=151736 
+[qwen 52/80] L6-008 ok files=7 ms=163495 
+[qwen 53/80] L6-003 ok files=27 ms=293004 
+[qwen 54/80] L6-001 ok files=37 ms=338159 
+[qwen 55/80] L6-005 ok files=21 ms=246644 
+[qwen 56/80] L6-002 parse_error files=- ms=349698 json parse error: Unterminated string starting at: line 32 column 29 (char 48231)
+[qwen 57/80] L6-004 ok files=22 ms=317557 
+[qwen 58/80] L6-006 ok files=18 ms=286912 
+[qwen 59/80] L6-013 ok files=4 ms=89490 
+[qwen 60/80] L6-014 ok files=3 ms=79316 
+[qwen 61/80] L6-009 ok files=7 ms=174867 
+[qwen 62/80] L6-015 ok files=3 ms=111193 
+[qwen 63/80] L6-010 ok files=11 ms=234608 
+[qwen 64/80] L6-011 ok files=6 ms=218630 
+[qwen 65/80] L6-018 ok files=4 ms=118227 
+[qwen 66/80] L6-017 ok files=4 ms=143423 
+[qwen 67/80] L6-012 parse_error files=- ms=246740 json parse error: Invalid \escape: line 4 column 340 (char 430)
+[qwen 68/80] L6-019 ok files=7 ms=152994 
+[qwen 69/80] L6-016 ok files=4 ms=211303 
+[qwen 70/80] L6-020 ok files=14 ms=216611 
+[qwen 71/80] L6-021 ok files=10 ms=208374 
+[qwen 72/80] L6-027 ok files=15 ms=158213 
+[qwen 73/80] L6-022 ok files=9 ms=222072 
+[qwen 74/80] L6-023 ok files=7 ms=216778 
+[qwen 75/80] L6-028 ok files=13 ms=116050 
+[qwen 76/80] L6-024 ok files=8 ms=254981 
+[qwen 77/80] L6-025 ok files=9 ms=276134 
+[qwen 78/80] L6-026 parse_error files=- ms=307756 json parse error: Invalid \escape: line 4 column 5065 (char 5385)
+[qwen 79/80] L6-029 ok files=12 ms=167913 
+[qwen 80/80] L6-030 parse_error files=- ms=357524 json parse error: Unterminated string starting at: line 30 column 38 (char 41968)

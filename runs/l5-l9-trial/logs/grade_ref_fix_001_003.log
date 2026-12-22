@@ -1,0 +1,4 @@
+grading reference: 2 tasks with 2 workers
+[reference 1/2] L6-001 FAIL test_failure new_plugin_without_core_changes: '/tmp/l5l9_ws_mw84cvwo/workspace/synccore/cli/_accept_test_plugin.p
+[reference 2/2] L6-003 FAIL test_failure concurrent_offline_batches_converge: batch export failed A={'ok': False, 'artifact': None, 'args': N
+== reference: 53/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/reference_results.json

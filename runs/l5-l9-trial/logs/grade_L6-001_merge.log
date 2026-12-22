@@ -1,0 +1,8 @@
+grading deepseek: 1 tasks with 2 workers
+[deepseek 1/1] L6-001 FAIL test_failure architecture_detects_mutual_import_cycle: synccore.contracts.errors <-> synccore.contracts.models, r
+== deepseek: 38/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/deepseek_results.json
+grading qwen: 1 tasks with 2 workers
+[qwen 1/1] L6-001 FAIL test_failure package_importable: Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File
+== qwen: 5/80 passed -> /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/results/qwen_results.json

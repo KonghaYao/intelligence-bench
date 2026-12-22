@@ -1,0 +1,20 @@
+{
+  "id": "L6-002",
+  "level": "L6",
+  "model": "qwen",
+  "started_at": "2026-12-22T21:04:48+08:00",
+  "effort": null,
+  "stop_reason": "length",
+  "usage": {
+    "prompt_tokens": 675,
+    "completion_tokens": 12000,
+    "thinking_tokens": null,
+    "total_tokens": 12675
+  },
+  "response_id": "chatcmpl-ace9f490fb7e218e",
+  "response_chars": 49793,
+  "elapsed_ms": 349698,
+  "status": "parse_error",
+  "error": "json parse error: Unterminated string starting at: line 32 column 29 (char 48231)",
+  "finished_at": "2026-12-22T21:10:37+08:00"
+}

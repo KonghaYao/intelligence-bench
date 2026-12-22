@@ -1,0 +1,60 @@
+{
+  "L5": {
+    "count": 50,
+    "statuses": {
+      "runnable_with_synthesized_tests": 50
+    },
+    "capabilities": {
+      "L5.1": 10,
+      "L5.2": 10,
+      "L5.3": 10,
+      "L5.4": 10,
+      "L5.5": 10
+    }
+  },
+  "L6": {
+    "count": 30,
+    "statuses": {
+      "runnable_with_synthesized_tests": 30
+    },
+    "capabilities": {
+      "L6.1": 6,
+      "L6.2": 6,
+      "L6.3": 6,
+      "L6.4": 6,
+      "L6.5": 6
+    }
+  },
+  "L7": {
+    "count": 20,
+    "statuses": {
+      "blocked_missing_workspace": 20
+    },
+    "capabilities": {
+      "L7.1": 4,
+      "L7.2": 4,
+      "L7.3": 4,
+      "L7.4": 4,
+      "L7.5": 4
+    }
+  },
+  "L8": {
+    "count": 1,
+    "statuses": {
+      "blocked_manual_review": 1
+    },
+    "capabilities": {
+      "L8.1": 1,
+      "L8.2": 1,
+      "L8.3": 1
+    }
+  },
+  "L9": {
+    "count": 0,
+    "statuses": {
+      "reserved_no_dataset": 1
+    },
+    "note": "RFC-0002 reserves L9; candidates/l9.jsonl and tasks/l9 tests do not exist; not evaluated"
+  }
+}
+wrote /mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/preflight.json

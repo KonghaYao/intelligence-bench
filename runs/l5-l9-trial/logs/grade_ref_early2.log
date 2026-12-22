@@ -1,0 +1,67 @@
+grading 65 ready references
+PASS L5-001
+PASS L5-004
+PASS L5-002
+PASS L5-003
+PASS L5-005
+PASS L5-006
+PASS L5-007
+PASS L5-008
+FAIL L5-009 base_audit_aggregation_task: audit depends_on is ['verify-exception:billing', 'verify:analytics', 'verify:crm']; audit earliest_day is 8 | base_summary_and_excluded_store_ids: estimated_closure_day is 8, expected 32 | deadline_20_still_outputs_plan_and_deadline_met_false: estimated_closure_day; deadline_met must be false | boundary_zero_backup_equality_excluded_sort_and_summary: audit depends_on
+PASS L5-010
+PASS L5-012
+PASS L5-015
+PASS L5-017
+PASS L5-013
+PASS L5-016
+PASS L5-011
+PASS L5-018
+PASS L5-019
+PASS L5-021
+PASS L5-020
+FAIL L5-024 fallback_order_down_skip_and_flag: AssertionError: fallback order mismatch: ['A', 'F1', 'R', 'F2']
+PASS L5-025
+PASS L5-023
+FAIL L5-026 pytest_suite: pytest failed with exit 1:  ..F.F..                                                                  [100%] =================================== FAILURES =================================== ________ WorkflowTests.test_failure_quota_and_dependency_failed_reasons ________  self = <test_workflow.WorkflowTests testMethod=test_failure_quota_and_dependency_failed_reasons>      def test_failure_quota_and_dependency_failed_reasons(self):         providers = [             make_provider("p1",
+FAIL L5-028 pytest_suite: AssertionError: pytest failed with exit code 1 stdout=identical items, use -vv to show E         Differing items: E         {'approver_id': 'partial'} != {'approver_id': 'a'} E         Use -v to get more diff  tests/test_release.py:229: AssertionError _________ test_rollback_reverse_order_runner_selection_and_unavailable _________      def test_rollback_reverse_order_runner_selection_and_unavailable():         repos = make_repos()         cheap_rollback = make_runner(             "
+PASS L5-030
+PASS L5-027
+PASS L5-032
+PASS L5-033
+PASS L5-022
+FAIL L5-034 project_unittest_suite: returncode=1, tests_run=8, output='\ntest_disjoint_stale_edits_are_auto_rebased (test_doc_merge.MergeEditsTests.test_disjoint_stale_edits_are_auto_rebased) ... ok\ntest_duplicate_delivery_and_payload_mismatch (test_doc_merge.MergeEditsTests.test_duplicate_delivery_and_payload_mismatch) ... ok\ntest_missing_base_conflict_immutability_and_stable_order (test_doc_merge.MergeEditsTests.test_missing_base_conflict_immutability_and_stable_order) ... ok\ntest_overlap_accept_candid
+FAIL L5-029 project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: .......F..                                                       [100%] =================================== FAILURES =================================== ______ DispatchTests.test_qa_triggers_by_requirement_domain_and_sampling _______  self = <test_dispatch.DispatchTests testMethod=test_qa_triggers_by_requirement_domain_and_sampling>      def test_qa_triggers_by_requirement_domain_and_sampling(self):         tasks = [   
+PASS L5-031
+PASS L5-038
+FAIL L5-037 claim_conflict_winner_and_idempotency: AssertionError: claim by competing agent: response status incorrectly reports success ('assigned') | failure_authorization_and_version_conflicts: AssertionError: report_failure by non-assignee: response status incorrectly reports success ('assigned')
+FAIL L5-035 project_unittests: project unittest suite failed with exit code 1: scape (test_saga.SagaCoordinatorTests.test_exceptions_are_retried_and_never_escape) ... FAIL test_missing_or_failed_query_enters_manual_review_without_compensation (test_saga.SagaCoordinatorTests.test_missing_or_failed_query_enters_manual_review_without_compensation) ... ok test_permanent_failure_compensates_in_reverse (test_saga.SagaCoordinatorTests.test_permanent_failure_compensates_in_reverse) ... ok test_transient_then_succes
+PASS L5-036
+PASS L5-039
+PASS L5-042
+PASS L5-040
+PASS L5-041
+PASS L5-044
+PASS L5-047
+PASS L5-046
+PASS L5-045
+PASS L5-050
+FAIL L6-001 README.md [json]: Extra data: line 1 column 34 (char 33); README.md [json]: Extra data: line 1 column 9 (char 8)
+PASS L5-049
+PASS L5-048
+PASS L6-007
+PASS L5-043
+FAIL L6-008 plan_error_infeasible_deadline: infeasible_deadline: stderr 缺少 INFEASIBLE_PLAN:，stderr='' | plan_error_unknown_initial_version: unknown_initial_version: stderr 缺少 UNKNOWN_VERSION:，stderr='' | plan_error_unknown_target_version: unknown_target_version: stderr 缺少 UNKNOWN_VERSION:，stderr='' | plan_error_unreachable_client: unreachable_client: stderr 缺少 UNREACHABLE_CLIENT:，stderr='' | plan_error_infeasible_capacity: infeasible_capacity: stderr 缺少 INFEASIBLE_PLAN:，stderr='' | plan_error_empty_clients:
+FAIL L6-009 validate_valid_exit_zero: rc=1 stderr=Traceback (most recent call last):   File "<frozen runpy>", line 198, in _run_module_as_main   File "<frozen runpy>", line 88, in _run_code   File "/tmp/l5l9_ws_m01vig4w/workspace/splitplan/__main__.py", line 7, in <module>     sys.exit(main())              ^^^^^^   File "/tmp/l5l9_ws_m01vig4w/workspace/splitplan/cli.py", line 105, in main     return args.func(args)            ^^^^^^^^^^^^^^^   File "/tmp/l5l9_ws_m01vig4w/workspace/splitplan/cli.py", line 36
+PASS L6-010
+FAIL L6-011 plan_positive_exit: rc=2 stderr=INVALID_INPUT: supported_types for bi must be an array  | plan_output_created: /tmp/lakeplan_check_gmxpao6r/case_001/evolution.json | plan_contract_constraints: no parsed evolution | plan_repeat_byte_identical: rc=2 stderr=INVALID_INPUT: supported_types for bi must be an array  | validate_positive_exit: rc=1 stdout=INVALID_PLAN: INVALID_INPUT: supported_types for bi must be an array  stderr=INVALID_PLAN: INVALID_INPUT: supported_types for bi must be an array  | va
+FAIL L6-012 migrate_unknown_usage_symbol_error_and_no_out: rc=2 stderr='' out_exists=False | migrate_unknown_target_rejected_and_no_out: rc=2 stderr='' out_exists=False | plan_missing_deprecation_error: rc=2 stderr='' out_exists=False | plan_failure_does_not_rewrite_existing_out: rc=2 stderr='' | plan_unknown_replacement_error: rc=2 stderr='' out_exists=False | plan_infeasible_deprecation_gap_error: rc=2 stderr='' out_exists=False | plan_infeasible_capacity_error: rc=2 stderr='' out_exists=False | plan_unkn
+PASS L6-013
+FAIL L6-002 cli_help_available: Traceback (most recent call last):   File "<frozen runpy>", line 198, in _run_module_as_main   File "<frozen runpy>", line 88, in _run_code   File "/tmp/l5l9_ws_tefvwph7/workspace/billing/__main__.py", line 1, in <module>     from .cli import main   File "/tmp/l5l9_ws_tefvwph7/workspace/billing/cli.py", line 11, in <module>     from .audit.service import AuditService   File "/tmp/l5l9_ws_tefvwph7/workspace/billing/audit/service.py", line 3, in <module>     from ..ports.store_
+PASS L6-015
+PASS L6-016
+PASS L6-017
+FAIL L6-019 health_failure_rollback_and_quarantine: duplicate healthcheck incident was not deduplicated: [{'after_digest': 'e52fbabfc77759d04bfc87ec72c72aa1ed54476bf63a6a2f57d5c2e4696102e7', 'before_digest': '39bb7ddff9dcace6fe70c12637e45f5ab175c7e4c714854effeb24f84fa56b5b', 'event_id': '41733df1ee9fe539fd1e2aded6bc8ba729e06e4de3b0b83b0b2c9ac1c3a5948c', 'id': '41733df1ee9fe539fd1e2aded6bc8ba729e06e4de3b0b83b0b2c9ac1c3a5948c', 'reason': 'healthcheck_exit_1', 'rollback_target': '1.0.0', 'stage': 'healthcheck'
+PASS L6-014
+PASS L6-018
+FAIL L6-005 pipeline_restart_exact_once_12: alive_before_kill=False ids=['msg-0001', 'msg-0002', 'msg-0003', 'msg-0004', 'msg-0005', 'msg-0006', 'msg-0007', 'msg-0008', 'msg-0009', 'msg-0010', 'msg-0011', 'msg-0012'] tail=  | parallel_exporter_fault_isolation: exact=False alive=False degraded=True ids=[] tail={   "error": "failed to start exporter:1:acceptance_crash_exporter: plugin acceptance_crash_exporter exited with code 17: ",   "ok": false }  
+== early2 reference: 49/65 passed

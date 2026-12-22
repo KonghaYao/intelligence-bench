@@ -1,0 +1,8 @@
+generating 7 reference solutions with 4 workers effort=medium max_tokens=131072
+[1/7] L6-026 ok files=8 ms=282919 
+[2/7] L6-004 ok files=42 ms=286451 
+[3/7] L6-006 ok files=49 ms=362651 
+[4/7] L6-027 ok files=10 ms=367287 
+[5/7] L6-029 ok files=7 ms=375001 
+[6/7] L6-028 ok files=28 ms=542081 
+[7/7] L6-030 ok files=18 ms=477197 

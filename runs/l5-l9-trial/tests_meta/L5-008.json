@@ -1,0 +1,24 @@
+{
+  "id": "L5-008",
+  "model": "deepseek-flash",
+  "effort": "high",
+  "generated_at": "2026-12-22T20:42:10+08:00",
+  "status": "ok",
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1777,
+    "completion_tokens": 26092,
+    "thinking_tokens": 18775,
+    "total_tokens": 27869
+  },
+  "response_id": "de0be5dc-c4f5-4500-8d3d-9aa4017af5fd",
+  "chars": 28492,
+  "elapsed_ms": 107941,
+  "validation": {
+    "id": "L5-008",
+    "status": "valid",
+    "rounds": 0,
+    "history": []
+  },
+  "validated_at": "2026-12-22T21:51:13+08:00"
+}

@@ -1,0 +1,1342 @@
+{
+  "generated_at": "2026-12-22T22:24:58+08:00",
+  "model": "deepseek",
+  "results": [
+    {
+      "id": "L5-001",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "发布任务图编译与校验",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "component_cycle_exit_and_no_output_write: missing DEPENDENCY_CYCLE: in stderr: INVALID_BRIEF: component name must be a valid slug: 'A'",
+      "checks_total": 22,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1003,
+      "raw_tail": "s\":true},{\"name\":\"component_cycle_exit_and_no_output_write\",\"pass\":false},{\"name\":\"validate_valid_plan\",\"pass\":true},{\"name\":\"validate_missing_dependency_rejected\",\"pass\":true},{\"name\":\"validate_duplicate_task_id_rejected\",\"pass\":true},{\"name\":\"validate_dependency_cycle_rejected\",\"pass\":true},{\"name\":\"validate_illegal_kind_rejected\",\"pass\":true}],\"failures\":[\"component_cycle_exit_and_no_output_write: missing DEPENDENCY_CYCLE: in stderr: INVALID_BRIEF: component name must be a valid slug: 'A'\"]}\n"
+    },
+    {
+      "id": "L5-002",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "零停机数据库迁移任务拆分",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 215,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1046,
+      "raw_tail": "lumn name: exit code 2\",\"pass\":true},{\"name\":\"INVALID_REQUEST: invalid empty column name: stderr contains INVALID_REQUEST:\",\"pass\":true},{\"name\":\"INVALID_REQUEST: invalid empty column name: no output file on failure\",\"pass\":true},{\"name\":\"INVALID_REQUEST: unknown change type: exit code 2\",\"pass\":true},{\"name\":\"INVALID_REQUEST: unknown change type: stderr contains INVALID_REQUEST:\",\"pass\":true},{\"name\":\"INVALID_REQUEST: unknown change type: no output file on failure\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-003",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "测试套件迁移波次规划",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 27,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 2014,
+      "raw_tail": "\",\"pass\":true},{\"name\":\"repeat_plan_byte_identical\",\"pass\":true},{\"name\":\"invalid_duplicate_file_path\",\"pass\":true},{\"name\":\"invalid_tests_must_be_positive_integer\",\"pass\":true},{\"name\":\"invalid_missing_inventory_fields\",\"pass\":true},{\"name\":\"invalid_unknown_fixture\",\"pass\":true},{\"name\":\"invalid_fixture_cycle\",\"pass\":true},{\"name\":\"invalid_concurrency\",\"pass\":true},{\"name\":\"invalid_inventory_schema_edges\",\"pass\":true},{\"name\":\"no_real_or_fake_pytest_process_called\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-004",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "多表回填任务拆分与断点续跑",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 103,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1375,
+      "raw_tail": ", {\"name\": \"recovery_retries_failed_and_blocked\", \"pass\": true}, {\"name\": \"recovery_no_start_for_prior_completed\", \"pass\": true}, {\"name\": \"recovery_failed_and_blocked_success\", \"pass\": true}, {\"name\": \"invalid_plan_malformed_json\", \"pass\": true}, {\"name\": \"invalid_plan_missing_dependency\", \"pass\": true}, {\"name\": \"invalid_plan_duplicate_dependency\", \"pass\": true}, {\"name\": \"invalid_plan_dependency_cycle\", \"pass\": true}, {\"name\": \"invalid_plan_duplicate_task_id\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-005",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "单体拆包与兼容层阶段规划",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 54,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1354,
+      "raw_tail": "ount\",\"pass\":true},{\"name\":\"rich_task_required_fields\",\"pass\":true},{\"name\":\"rich_task_kinds\",\"pass\":true},{\"name\":\"rich_dependencies_exact\",\"pass\":true},{\"name\":\"rich_moves_contract\",\"pass\":true},{\"name\":\"rich_component_task_modules_and_owners\",\"pass\":true},{\"name\":\"rich_repoint_and_cleanup_basic\",\"pass\":true},{\"name\":\"rich_stages_exact\",\"pass\":true},{\"name\":\"rich_topological_order_exact\",\"pass\":true},{\"name\":\"rich_summary\",\"pass\":true},{\"name\":\"validate_rich_plan\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-006",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "密钥轮换双钥匙工作流编排",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 28,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1060,
+      "raw_tail": "heck_rejects_token_field\",\"pass\":true},{\"name\":\"check_rejects_parallel_limit_violation\",\"pass\":true},{\"name\":\"invalid_no_consumers\",\"pass\":true},{\"name\":\"invalid_missing_window\",\"pass\":true},{\"name\":\"invalid_window_order\",\"pass\":true},{\"name\":\"invalid_duplicate_credential_id\",\"pass\":true},{\"name\":\"invalid_duplicate_consumer_name\",\"pass\":true},{\"name\":\"invalid_unknown_mode\",\"pass\":true},{\"name\":\"invalid_empty_campaign\",\"pass\":true},{\"name\":\"invalid_max_parallel_zero\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-007",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "需求追踪核对与缺口修复拆解",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "sample_audit_requirement_and_criterion_fields: R1/a covered_by_done must be true | extended_requirement_criterion_and_summary_sorting: doing task must not set covered_by_done | orphan_rules_and_done_coverage: at least one done covering task must make covered_by_done true",
+      "checks_total": 39,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 1306,
+      "raw_tail": "rphan_audit_cli\",\"pass\":true},{\"name\":\"orphan_rules_and_done_coverage\",\"pass\":false},{\"name\":\"multi_requirement_repair_cli\",\"pass\":true},{\"name\":\"multi_requirement_repair_ordering_and_dependencies\",\"pass\":true}],\"failures\":[\"sample_audit_requirement_and_criterion_fields: R1/a covered_by_done must be true\",\"extended_requirement_criterion_and_summary_sorting: doing task must not set covered_by_done\",\"orphan_rules_and_done_coverage: at least one done covering task must make covered_by_done true\"]}\n"
+    },
+    {
+      "id": "L5-008",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "跨团队功能交付拆分与容量排期",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "duplicate_team.stderr_code_prefix: expected prefix 'DUPLICATE_ITEM:' stderr='INVALID_INPUT: duplicate team name: backend\\n'",
+      "checks_total": 116,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 920,
+      "raw_tail": "dule_constraints\",\"pass\":true},{\"name\":\"greedy.project_finish_day\",\"pass\":true},{\"name\":\"greedy.feasible_flag\",\"pass\":true},{\"name\":\"greedy.violations_empty\",\"pass\":true},{\"name\":\"greedy.summary\",\"pass\":true},{\"name\":\"greedy.critical_path_hours\",\"pass\":true},{\"name\":\"greedy.critical_path\",\"pass\":true},{\"name\":\"greedy.skip_and_candidate_order\",\"pass\":true}],\"failures\":[\"duplicate_team.stderr_code_prefix: expected prefix 'DUPLICATE_ITEM:' stderr='INVALID_INPUT: duplicate team name: backend\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-009",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "数据主体删除请求任务拆解",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 33,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 838,
+      "raw_tail": "}, {\"name\": \"invalid_deadline_bool\", \"pass\": true}, {\"name\": \"invalid_missing_subject_ref\", \"pass\": true}, {\"name\": \"invalid_empty_stores\", \"pass\": true}, {\"name\": \"invalid_matched_not_bool\", \"pass\": true}, {\"name\": \"invalid_negative_retention\", \"pass\": true}, {\"name\": \"invalid_negative_backup_retention\", \"pass\": true}, {\"name\": \"invalid_missing_owner\", \"pass\": true}, {\"name\": \"invalid_legal_hold_not_bool\", \"pass\": true}, {\"name\": \"invalid_non_integer_retention\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-010",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "deepseek",
+      "title": "多包依赖升级发布列车编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "all_none_noop_plan: rc=2, stderr='INVALID_INPUT: empty release is not allowed\\n'",
+      "checks_total": 31,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 883,
+      "raw_tail": "ency_cycle\", \"pass\": true}, {\"name\": \"failure_duplicate_package\", \"pass\": true}, {\"name\": \"failure_invalid_min_version\", \"pass\": true}, {\"name\": \"failure_empty_train\", \"pass\": true}, {\"name\": \"failure_invalid_max_parallel\", \"pass\": true}, {\"name\": \"failure_empty_packages\", \"pass\": true}, {\"name\": \"failure_invalid_change\", \"pass\": true}, {\"name\": \"failure_preserves_existing_output\", \"pass\": true}], \"failures\": [\"all_none_noop_plan: rc=2, stderr='INVALID_INPUT: empty release is not allowed\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-011",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "数据清洗 DAG 工作流调度器",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 126,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 4153,
+      "raw_tail": "pass\": true}, {\"name\": \"report_waves_sorted_and_correct\", \"pass\": true}, {\"name\": \"report_summary_success_counts\", \"pass\": true}, {\"name\": \"report_task_keys_sorted\", \"pass\": true}, {\"name\": \"report_all_task_fields_and_values_valid\", \"pass\": true}, {\"name\": \"report_repeat_stable_excluding_timestamps\", \"pass\": true}, {\"name\": \"default_report_run_exit_0\", \"pass\": true}, {\"name\": \"default_report_file_created\", \"pass\": true}, {\"name\": \"default_report_content_success\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-012",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "增量静态文档构建流水线",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "initial.asset_copy: 缺少 /tmp/site_builder_accept_1ohuvbxk/dist/assets/logo.txt | noop.outputs_exist: 重建前部分输出文件缺失 | plan_and_incremental.exception: FileNotFoundError: [Errno 2] No such file or directory | workers.required_artifacts: w1=['a.html', 'b.html', 'logo.txt'], w4=['a.html', 'b.html', 'logo.txt'] | presence_asset.initial_target_exists: 初次构建缺少 /tmp/site_builder_presence_2bmog2xh/dist_asset/assets/logo.txt | mtime_reuse.outputs_exist: 初次构建输出不完整 | markdown.nested_asset_copy: 缺少 /tmp/site_builder_markdown_9lx_qx1y/dist/assets/sub/data.bin",
+      "checks_total": 98,
+      "checks_failed": 7,
+      "exit_code": 1,
+      "elapsed_ms": 746,
+      "raw_tail": "/dist/assets/logo.txt\", \"noop.outputs_exist: 重建前部分输出文件缺失\", \"plan_and_incremental.exception: FileNotFoundError: [Errno 2] No such file or directory\", \"workers.required_artifacts: w1=['a.html', 'b.html', 'logo.txt'], w4=['a.html', 'b.html', 'logo.txt']\", \"presence_asset.initial_target_exists: 初次构建缺少 /tmp/site_builder_presence_2bmog2xh/dist_asset/assets/logo.txt\", \"mtime_reuse.outputs_exist: 初次构建输出不完整\", \"markdown.nested_asset_copy: 缺少 /tmp/site_builder_markdown_9lx_qx1y/dist/assets/sub/data.bin\"]}\n"
+    },
+    {
+      "id": "L5-013",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "矩阵式本地 CI 编排器",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 29,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 2745,
+      "raw_tail": "\", \"pass\": true}, {\"name\": \"acceptance5_fail_fast_skips_unstarted\", \"pass\": true}, {\"name\": \"acceptance5_without_fail_fast_runs_b\", \"pass\": true}, {\"name\": \"fail_fast_allows_already_started_to_complete\", \"pass\": true}, {\"name\": \"acceptance6_parallel_under_0_55s\", \"pass\": true}, {\"name\": \"acceptance6_max_parallel_override_1_at_least_0_6s\", \"pass\": true}, {\"name\": \"multidim_matrix_expansion_and_sorted_waves\", \"pass\": true}, {\"name\": \"multidim_matrix_env_execution\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-014",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "发布前配置校验门禁工作流",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 15,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1096,
+      "raw_tail": "e},{\"name\":\"crossref_duplicate_port\",\"pass\":true},{\"name\":\"policy_prod_constraints\",\"pass\":true},{\"name\":\"invalid_json_config\",\"pass\":true},{\"name\":\"rules_failures_exit_2_without_report\",\"pass\":true},{\"name\":\"invalid_arguments_exit_2\",\"pass\":true},{\"name\":\"deterministic_repeat\",\"pass\":true},{\"name\":\"schema_all_errors_and_types\",\"pass\":true},{\"name\":\"duplicate_service_schema\",\"pass\":true},{\"name\":\"missing_required_fields\",\"pass\":true},{\"name\":\"rules_dynamic_behavior\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-015",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "容量受约束的批任务排程与校验器",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 35,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1596,
+      "raw_tail": ", \"pass\": true}, {\"name\": \"verify_tamper_missing_task\", \"pass\": true}, {\"name\": \"verify_tamper_finish_mismatch\", \"pass\": true}, {\"name\": \"verify_tamper_duplicate_task\", \"pass\": true}, {\"name\": \"verify_tamper_unknown_task\", \"pass\": true}, {\"name\": \"verify_tamper_negative_start\", \"pass\": true}, {\"name\": \"verify_lists_multiple_violations\", \"pass\": true}, {\"name\": \"verify_error_descriptions_distinguishable\", \"pass\": true}, {\"name\": \"verify_structural_invalid_inputs\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-016",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "带验证门禁的 SQLite 迁移编排",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1913,
+      "raw_tail": "ass\":true},{\"name\":\"failed_up_statement_rolls_back\",\"pass\":true},{\"name\":\"checksum_change_rejected_by_plan_apply_verify\",\"pass\":true},{\"name\":\"unknown_dependency_rejected\",\"pass\":true},{\"name\":\"dependency_cycle_rejected\",\"pass\":true},{\"name\":\"malformed_json_rejected\",\"pass\":true},{\"name\":\"missing_field_rejected\",\"pass\":true},{\"name\":\"wrong_field_type_rejected\",\"pass\":true},{\"name\":\"verify_valid_and_mismatched_state\",\"pass\":true},{\"name\":\"dependency_order_plan_apply\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-017",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "分片数据归并校验工作流",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "dedupe_valid_records_counted_once: valid_records=2, expected 1",
+      "checks_total": 58,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 776,
+      "raw_tail": "_order_output_written\", \"pass\": true}, {\"name\": \"numeric_sum_follows_ascending_id_order\", \"pass\": true}, {\"name\": \"unavailable_directory_exit_code_2\", \"pass\": true}, {\"name\": \"unavailable_directory_no_output_written\", \"pass\": true}, {\"name\": \"plan_unavailable_directory_exit_code_2\", \"pass\": true}, {\"name\": \"invalid_parameter_exit_code_2\", \"pass\": true}, {\"name\": \"invalid_parameter_no_output_written\", \"pass\": true}], \"failures\": [\"dedupe_valid_records_counted_once: valid_records=2, expected 1\"]}\n"
+    },
+    {
+      "id": "L5-018",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "带恢复校验的备份流水线",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 25,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1009,
+      "raw_tail": "etention_r1_deleted_r2_r3_retained\",\"pass\":true},{\"name\":\"duplicate_run_id_exit_code_2\",\"pass\":true},{\"name\":\"duplicate_run_id_preserves_existing_directory\",\"pass\":true},{\"name\":\"invalid_empty_run_id_exit_code_2\",\"pass\":true},{\"name\":\"missing_config_exit_code_2_and_no_output\",\"pass\":true},{\"name\":\"prune_lexicographic_runs_succeed\",\"pass\":true},{\"name\":\"prune_uses_lexicographic_run_id_order\",\"pass\":true},{\"name\":\"prune_pruned_list_sorted_and_only_non_dot_directories\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-019",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "可恢复 DAG 工作流引擎库",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 976,
+      "raw_tail": ": \"parallel_execution_timing\", \"pass\": true}, {\"name\": \"serial_execution_timing\", \"pass\": true}, {\"name\": \"context_and_verify_arguments\", \"pass\": true}, {\"name\": \"verify_false_branch_semantics\", \"pass\": true}, {\"name\": \"fn_exception_semantics\", \"pass\": true}, {\"name\": \"verify_exception_semantics\", \"pass\": true}, {\"name\": \"checkpoint_recovery_reuse_and_rerun\", \"pass\": true}, {\"name\": \"corrupted_checkpoint\", \"pass\": true}, {\"name\": \"report_schema_sorting_and_json\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-020",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "deepseek",
+      "title": "多服务依赖升级计划工作流",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 57,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1282,
+      "raw_tail": "ary.tilde_selects_2_1_9\",\"pass\":true},{\"name\":\"boundary.caret_selects_2_9_9\",\"pass\":true},{\"name\":\"boundary.exact_selects_exact\",\"pass\":true},{\"name\":\"boundary.numeric_version_order\",\"pass\":true},{\"name\":\"determinism.run1_exit0\",\"pass\":true},{\"name\":\"determinism.run2_exit0\",\"pass\":true},{\"name\":\"determinism.files_created\",\"pass\":true},{\"name\":\"determinism.schema\",\"pass\":true},{\"name\":\"determinism.lexicographic_order\",\"pass\":true},{\"name\":\"determinism.byte_identical\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-021",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "多执行者任务路由与容量派发",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "pytest_tests: pytest -q tests failed with exit code 1: ..F....                                                               [100%]\n=================================== FAILURES ===================================\n________ RouterTests.test_inputs_are_not_modified_and_tools_are_copied _________\n\nself = <test_router.RouterTests testMethod=test_inputs_are_not_modified_and_tools_are_copied>\n\n    def test_inputs_are_not_modified_and_tools_are_copied(self):\n        agents = [_agent(\"a\", skills=[\"s\", \"extra\"], max_tasks=2)]\n        tasks = [_task(\"t\", required_tools=[\"t\", \"u\"])]\n        original_agents = copy.deepcopy(agents)\n        original_tasks = copy.deepcopy(tasks)\n    \n        result = route_tasks(agents, tasks)\n        self.assertEqual(agents, original_agents)\n        self.assertEqual(tasks, original_tasks)\n    \n>       result[\"assignments\"][0][\"tools\"].append(\"changed\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^\nE       IndexError: list index out of range\n\ntests/test_router.py:127: IndexError\n=========================== short test summary info ============================\nFAILED tests/test_router.py::RouterTests::test_inputs_are_not_modified_and_tools_are_copied\n1 failed, 6 passed, 3 subtes",
+      "checks_total": 17,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 815,
+      "raw_tail": "ual(agents, original_agents)\\n        self.assertEqual(tasks, original_tasks)\\n    \\n>       result[\\\"assignments\\\"][0][\\\"tools\\\"].append(\\\"changed\\\")\\n        ^^^^^^^^^^^^^^^^^^^^^^^^\\nE       IndexError: list index out of range\\n\\ntests/test_router.py:127: IndexError\\n=========================== short test summary info ============================\\nFAILED tests/test_router.py::RouterTests::test_inputs_are_not_modified_and_tools_are_copied\\n1 failed, 6 passed, 3 subtests passed in 0.08s\\n\\n\"]}\n"
+    },
+    {
+      "id": "L5-022",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "CI 测试分片与 Runner 派发",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 3083,
+      "raw_tail": "\": \"shift_window_feasibility\", \"pass\": true}, {\"name\": \"cost_objective_precedes_makespan\", \"pass\": true}, {\"name\": \"runner_resource_label_gpu_offline_max_slots\", \"pass\": true}, {\"name\": \"dependencies_cycles_and_dependency_failure\", \"pass\": true}, {\"name\": \"repeated_cli_runs_byte_identical\", \"pass\": true}, {\"name\": \"api_plan_repeatable_and_nonmutating\", \"pass\": true}, {\"name\": \"invalid_json_and_args_exit_2_no_output\", \"pass\": true}, {\"name\": \"pytest_suite_passes\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-023",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "值班事件分派与升级路由",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 22,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1348,
+      "raw_tail": "t_occupancy_cost_id\",\"pass\":true},{\"name\":\"processing_order_assignments\",\"pass\":true},{\"name\":\"processing_order_unassigned\",\"pass\":true},{\"name\":\"manager_stage_skill_waiver_and_constraints\",\"pass\":true},{\"name\":\"team_stage_filters_and_escalation_order\",\"pass\":true},{\"name\":\"input_immutability_and_determinism\",\"pass\":true},{\"name\":\"malformed_time_valueerror_and_exit2\",\"pass\":true},{\"name\":\"missing_config_field_valueerror_and_exit2\",\"pass\":true},{\"name\":\"pytest_suite\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-024",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "工具调用选择与降级代理",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "cli_reference_dispatch_structure: AssertionError: reference CLI failed rc=1, stderr=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/tmp/l5l9_ws_s2tusmx1/workspace/tool_broker/cli.py\", line 51, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/tmp/l5l9_ws_s2tusmx1/workspace/tool_broker/cli.py\", line 30, in main\n    result = dispatch(\n             ^^^^^^^^^\n  File \"/tmp/l5l9_ws_s2tusmx1/workspace/tool_broker/__init__.py\", line 494, in dispatch\n    success = attempt_tree(initial_tool, False)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/l5l9_ws_s2tusmx1/workspace/tool_broker/__init__.py\", line 459, in attempt_tree\n    result = try_tool(tool, payload, via_fallback)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/l5l9_ws_s2tusmx1/workspace/tool_broker/__init__.py\", line 403, in try_tool\n    call_runner = get_runner()\n                  ^^^^^^^^^^^^\n  File \"/tmp/l5l9_ws_s2tusmx1/workspace/tool_broker/__init__.py\", line 280, in get_ru | cli_determinism_and_input_files_unmodified: AssertionError: first deterministic run failed: Traceback (most recen",
+      "checks_total": 30,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 736,
+      "raw_tail": "\\\")\\n        self.assertEqual(item[\\\"cost_cents\\\"], 2)\\n>       self.assertTrue(item[\\\"fallback_used\\\"])\\nE       AssertionError: False is not true\\n\\ntests/test_dispatch.py:123: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_dispatch.py::DispatchTests::test_failure_reasons - Assertio...\\nFAILED tests/test_dispatch.py::DispatchTests::test_fallback_success_and_failed_cost_not_charged\\n2 failed, 5 passed in 0.04s\\n\\nSTDERR:\\n\"]}\n"
+    },
+    {
+      "id": "L5-025",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "数据驻留约束下的多区域 ETL 编排",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 25,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 653,
+      "raw_tail": "reason_no_matching_storage\", \"pass\": true}, {\"name\": \"hidden_D_reason_storage_capacity_exhausted\", \"pass\": true}, {\"name\": \"hidden_D_reason_cost_or_sla_exceeded\", \"pass\": true}, {\"name\": \"hidden_D_reason_priority_order\", \"pass\": true}, {\"name\": \"plan_deterministic_and_does_not_mutate_inputs\", \"pass\": true}, {\"name\": \"invalid_config_raises_value_error\", \"pass\": true}, {\"name\": \"cli_invalid_exit_code_2_and_no_output\", \"pass\": true}, {\"name\": \"project_pytest_suite\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-026",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "文档处理 DAG 与提供商派发",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 18,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 610,
+      "raw_tail": "\"quota_failed_and_successful_attempts\", \"pass\": true}, {\"name\": \"budget_rules_and_reasons\", \"pass\": true}, {\"name\": \"concurrent_budget_never_exceeded\", \"pass\": true}, {\"name\": \"no_capable_and_partial_status\", \"pass\": true}, {\"name\": \"dependency_failed_and_cycle_reasons\", \"pass\": true}, {\"name\": \"validation_and_cli_failure\", \"pass\": true}, {\"name\": \"no_mutation_and_determinism\", \"pass\": true}, {\"name\": \"default_mock_runner\", \"pass\": true}, {\"name\": \"pytest_suite\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-027",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "多模型推理请求路由网关",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "provided_pytest_suite: AssertionError: pytest -q tests failed with exit code 1: m1')],\n            make_quotas(rpm_limit=2),\n            upstream=ok_upstream\n        )\n        self.assertEqual(router.route(make_request('r1'), now_ms=0)['status'], 'ok')\n        self.assertEqual(router.route(make_request('r2'), now_ms=100)['status'], 'ok')\n        blocked = router.route(make_request('r3'), now_ms=200)\n        self.assertEqual(blocked['status'], 'rejected')\n        self.assertEqual(blocked['reason'], 'quota_exceeded')\n    \n        allowed = router.route(make_request('r4'), now_ms=60000)\n        self.assertEqual(allowed['status'], 'ok')\n        blocked_again = router.route(make_request('r5'), now_ms=60100)\n>       self.assertEqual(blocked_again['status'], 'rejected')\nE       AssertionError: 'ok' != 'rejected'\nE       - ok\nE       + rejected\n\ntests/test_router.py:157: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_router.py::RouterTests::test_tenant_quota_window - Assertio...\n1 failed, 8 passed in 0.56s",
+      "checks_total": 12,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1484,
+      "raw_tail": "     self.assertEqual(allowed['status'], 'ok')\\n        blocked_again = router.route(make_request('r5'), now_ms=60100)\\n>       self.assertEqual(blocked_again['status'], 'rejected')\\nE       AssertionError: 'ok' != 'rejected'\\nE       - ok\\nE       + rejected\\n\\ntests/test_router.py:157: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_router.py::RouterTests::test_tenant_quota_window - Assertio...\\n1 failed, 8 passed in 0.56s\"]}\n"
+    },
+    {
+      "id": "L5-028",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "多仓库发布执行器选择与回滚编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "pytest_suite: AssertionError: pytest failed with exit code 1\nstdout=\"r1\", \"r2\"], current_pending=3, max_pending=3),\n        ]\n        result = plan_release(repos, runners, release, approvers)\n        self.assertEqual(result[\"status\"], \"ready\")\n        self.assertEqual(result[\"approval\"], {\"required\": True, \"approver_id\": \"z\"})\n    \n        blocked = plan_release(\n            repos,\n            runners,\n            make_release([make_step()], risk=\"high\", requires_approval=True),\n            [make_approver(\"only-low\", can_approve=[\"low\"])],\n        )\n        self.assertEqual(blocked[\"status\"], \"blocked\")\n>       self.assertEqual(blocked[\"reason\"], \"no_approver\")\nE       AssertionError: 'unknown_repo' != 'no_approver'\nE       - unknown_repo\nE       + no_approver\n\ntests/test_release.py:178: AssertionError\n__ ReleaseOrchestratorTests.test_rollback_selection_ordering_and_unavailable ___\n\nself = <test_release.ReleaseOrchestratorTests testMethod=test_rollback_selection_ordering_and_unavailable>\n\n    def test_rollback_selection_ordering_and_unavailable(self):\n        repos = [make_repo(tools=[\"fwd\", \"bad\", \"undo\", \"alt\"])]\n        runners = [\n            make_runner(\"r3\", cost=1, parallel=",
+      "checks_total": 23,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 457,
+      "raw_tail": "didates=[\\\"alt\\\"], minutes=5\\n            ),\\n        ])\\nE       TypeError: make_step() got an unexpected keyword argument 'tools'\\n\\ntests/test_release.py:198: TypeError\\n=========================== short test summary info ============================\\nFAILED tests/test_release.py::ReleaseOrchestratorTests::test_approval_selection_and_no_approver\\nFAILED tests/test_release.py::ReleaseOrchestratorTests::test_rollback_selection_ordering_and_unavailable\\n2 failed, 6 passed in 0.05s\\n\\nstderr=\"]}\n"
+    },
+    {
+      "id": "L5-029",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "标注任务派发与质检资源分配",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: ........F..                                                              [100%]\n=================================== FAILURES ===================================\n___________ DispatchTests.test_qa_requires_flag_and_required_domain ____________\n\nself = <test_dispatch.DispatchTests testMethod=test_qa_requires_flag_and_required_domain>\n\n    def test_qa_requires_flag_and_required_domain(self):\n        tasks = [\n            make_task('flag', requires_qa=True),\n            make_task('domain', domain='medical'),\n            make_task('plain'),\n        ]\n        result = dispatch(\n            [make_annotator(max_tasks=10)],\n            [\n                make_reviewer(\n                    domains=['*'], max_reviews=10\n                )\n            ],\n            tasks,\n            make_policy(qa_required_domains=['medical']),\n        )\n        statuses = {\n            x['task_id']: x['qa']['required']\n            for x in result['assignments']\n        }\n        self.assertTrue(statuses['flag'])\n>       self.assertTrue(statuses['domain'])\n                        ^^^^^^^^^^^^^^^^^^\nE       KeyError: 'domain'\n\ntests/tes",
+      "checks_total": 19,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1148,
+      "raw_tail": "     x['task_id']: x['qa']['required']\\n            for x in result['assignments']\\n        }\\n        self.assertTrue(statuses['flag'])\\n>       self.assertTrue(statuses['domain'])\\n                        ^^^^^^^^^^^^^^^^^^\\nE       KeyError: 'domain'\\n\\ntests/test_dispatch.py:212: KeyError\\n=========================== short test summary info ============================\\nFAILED tests/test_dispatch.py::DispatchTests::test_qa_requires_flag_and_required_domain\\n1 failed, 10 passed in 0.04s\\n\"]}\n"
+    },
+    {
+      "id": "L5-030",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "deepseek",
+      "title": "边缘视频转码节点与存储派发",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 279,
+      "raw_tail": "ion_matching\", \"pass\": true}, {\"name\": \"runtime_timing_and_concurrency\", \"pass\": true}, {\"name\": \"priority_and_input_order\", \"pass\": true}, {\"name\": \"cumulative_storage_capacity\", \"pass\": true}, {\"name\": \"cost_optimum_ties_and_boundary\", \"pass\": true}, {\"name\": \"unassigned_reason_priority\", \"pass\": true}, {\"name\": \"api_immutability_and_determinism\", \"pass\": true}, {\"name\": \"invalid_configuration_api\", \"pass\": true}, {\"name\": \"invalid_cli_exit_code_and_no_output\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-031",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "分片迁移编排与失败重派",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 903,
+      "raw_tail": "t\", \"pass\": true}, {\"name\": \"higher_version_auto_resolution\", \"pass\": true}, {\"name\": \"round_robin_and_lexicographic_reassign\", \"pass\": true}, {\"name\": \"same_value_dedup\", \"pass\": true}, {\"name\": \"single_worker_retry\", \"pass\": true}, {\"name\": \"fault_triple_matching\", \"pass\": true}, {\"name\": \"invalid_missing_shards\", \"pass\": true}, {\"name\": \"invalid_nonpositive_attempt\", \"pass\": true}, {\"name\": \"invalid_extra_inputs\", \"pass\": true}, {\"name\": \"unittest_self_tests\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-032",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "CI 失败恢复与最小重跑编排",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 17,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 114,
+      "raw_tail": "flict_tie_stage_id\",\"pass\":true},{\"name\":\"retry_limit_and_no_downstream_call\",\"pass\":true},{\"name\":\"runner_lock_conflict_stale_false_blocks\",\"pass\":true},{\"name\":\"runner_lock_conflict_stale_true_retries_once\",\"pass\":true},{\"name\":\"successful_descendants_invalidated\",\"pass\":true},{\"name\":\"topological_ready_priority_order\",\"pass\":true},{\"name\":\"blocked_status_precedence\",\"pass\":true},{\"name\":\"deterministic_repeated_report\",\"pass\":true},{\"name\":\"project_unittest_suite\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-033",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "多评审智能体冲突仲裁与重派",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 17,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 136,
+      "raw_tail": "me\":\"conflict_without_third_reviewer\",\"pass\":true},{\"name\":\"conflict_arbitration_failed\",\"pass\":true},{\"name\":\"conflict_arbitration_stale\",\"pass\":true},{\"name\":\"conflict_arbitration_missing_finding\",\"pass\":true},{\"name\":\"invalid_findings_discarded_and_recorded\",\"pass\":true},{\"name\":\"evidence_part_of_dedup_key\",\"pass\":true},{\"name\":\"priority_load_and_tie_breaking\",\"pass\":true},{\"name\":\"order_independence_and_repeat_bytes\",\"pass\":true},{\"name\":\"project_unittest_suite\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-034",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "并发分块编辑合并与冲突协调",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 15,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 419,
+      "raw_tail": "onflict_accept_candidate\",\"pass\":true},{\"name\":\"api_conflict_merge\",\"pass\":true},{\"name\":\"api_resolver_failed_then_success\",\"pass\":true},{\"name\":\"api_resolver_exception_then_success\",\"pass\":true},{\"name\":\"api_resolver_continuous_failure_then_later_edit\",\"pass\":true},{\"name\":\"api_idempotent_duplicate_and_mismatch_rejection\",\"pass\":true},{\"name\":\"api_nonexistent_base_conflict\",\"pass\":true},{\"name\":\"project_tests_directory\",\"pass\":true},{\"name\":\"project_unittest_suite\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-035",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "分布式 Saga 失败补偿与幂等重派",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "comp_failure_continue: manual_review does not contain step 'charge': None | compensate_exception_continue: manual_review does not contain step 'charge': None",
+      "checks_total": 19,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 772,
+      "raw_tail": "{\"name\":\"compensate_exception_continue\",\"pass\":false},{\"name\":\"max_attempts_one\",\"pass\":true},{\"name\":\"max_attempts_three\",\"pass\":true},{\"name\":\"unknown_committed_then_failure\",\"pass\":true},{\"name\":\"unknown_false_then_failure\",\"pass\":true},{\"name\":\"deterministic_repeat\",\"pass\":true},{\"name\":\"project_unittests\",\"pass\":true}],\"failures\":[\"comp_failure_continue: manual_review does not contain step 'charge': None\",\"compensate_exception_continue: manual_review does not contain step 'charge': None\"]}\n"
+    },
+    {
+      "id": "L5-036",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "报表批处理租约接管与迟到结果隔离",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 15,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1057,
+      "raw_tail": "me\": \"duplicate_complete_and_event_order\", \"pass\": true}, {\"name\": \"retry_avoids_previous_worker\", \"pass\": true}, {\"name\": \"active_history_and_partial\", \"pass\": true}, {\"name\": \"determinism_repeat_bytes\", \"pass\": true}, {\"name\": \"invalid_malformed_json\", \"pass\": true}, {\"name\": \"invalid_missing_required\", \"pass\": true}, {\"name\": \"invalid_unknown_event\", \"pass\": true}, {\"name\": \"invalid_preserves_existing_output\", \"pass\": true}, {\"name\": \"tests_directory_present\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-037",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "工单认领冲突、故障重派与重复合并",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "claim_conflict_winner_and_idempotency: AssertionError: losing claim must not alter ticket or agent state | claim_version_conflict_retries_latest: AssertionError: version mismatch conflict must be recorded in snapshot.conflicts | merge_duplicates_different_assignees_idempotency: AssertionError: different assignees must record an assignment conflict",
+      "checks_total": 17,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 125,
+      "raw_tail": "ers_qualified_assignee\",\"pass\":true},{\"name\":\"merge_rejects_unqualified_transfer\",\"pass\":true},{\"name\":\"unittest_suite\",\"pass\":true}],\"failures\":[\"claim_conflict_winner_and_idempotency: AssertionError: losing claim must not alter ticket or agent state\",\"claim_version_conflict_retries_latest: AssertionError: version mismatch conflict must be recorded in snapshot.conflicts\",\"merge_duplicates_different_assignees_idempotency: AssertionError: different assignees must record an assignment conflict\"]}\n"
+    },
+    {
+      "id": "L5-038",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "多源交易对账冲突与备用源修复编排",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 18,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 49,
+      "raw_tail": "ue},{\"name\":\"exact_duplicates_collapse\",\"pass\":true},{\"name\":\"same_source_conflict_quarantines_group\",\"pass\":true},{\"name\":\"same_source_source_ts_difference_is_quarantine\",\"pass\":true},{\"name\":\"cross_source_source_ts_only_difference_is_matched\",\"pass\":true},{\"name\":\"value_conflicts_auto_resolved_max_and_tie\",\"pass\":true},{\"name\":\"stale_authoritative_source_unresolved\",\"pass\":true},{\"name\":\"only_in_vs_matched\",\"pass\":true},{\"name\":\"repeated_runs_identical_and_sorted\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-039",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "插件依赖冲突求解、失败重规划与事务回滚",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 22,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 681,
+      "raw_tail": "s\":true},{\"name\":\"transient_retry_same_mirror\",\"pass\":true},{\"name\":\"transient_exhaustion_no_replan\",\"pass\":true},{\"name\":\"hook_failed_clean_rollback\",\"pass\":true},{\"name\":\"rollback_incomplete\",\"pass\":true},{\"name\":\"replan_after_checksum_failure\",\"pass\":true},{\"name\":\"replan_budget_strictly_one\",\"pass\":true},{\"name\":\"callback_exception_as_transient\",\"pass\":true},{\"name\":\"max_attempts_three\",\"pass\":true},{\"name\":\"max_attempts_one\",\"pass\":true},{\"name\":\"repeatability\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-040",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "deepseek",
+      "title": "锁等待图死锁检测与任务重派",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 18,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1002,
+      "raw_tail": "{\"name\":\"waiting_does_not_block_independent\",\"pass\":true},{\"name\":\"timeout_marks_pending\",\"pass\":true},{\"name\":\"max_rounds_exact_boundary\",\"pass\":true},{\"name\":\"repeat_run_byte_determinism\",\"pass\":true},{\"name\":\"invalid_empty_task_id_exit2\",\"pass\":true},{\"name\":\"invalid_duplicate_task_id_exit2\",\"pass\":true},{\"name\":\"invalid_empty_locks_exit2_no_output_write\",\"pass\":true},{\"name\":\"invalid_max_rounds_zero_exit2\",\"pass\":true},{\"name\":\"invalid_max_rounds_negative_exit2\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-041",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多组件交付物汇总与最终验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "positive.tamper_old_artifacts_not_overwritten: previously copied artifacts were changed or removed after failed rerun | positive.tamper_no_new_files_besides_report: actual=['acceptance-report.json'], expected=['acceptance-report.json', 'billing/bin/billing.bin', 'billing/data/rates.json', 'billing/docs/notes.txt', 'gateway/bin/gateway', 'gateway/conf/gateway.json', 'inventory/assets/schema.json', 'inventory/lib/inventory.py']",
+      "checks_total": 260,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 954,
+      "raw_tail": "d_uppercase_hash.dist_not_created\", \"pass\": true}], \"failures\": [\"positive.tamper_old_artifacts_not_overwritten: previously copied artifacts were changed or removed after failed rerun\", \"positive.tamper_no_new_files_besides_report: actual=['acceptance-report.json'], expected=['acceptance-report.json', 'billing/bin/billing.bin', 'billing/data/rates.json', 'billing/docs/notes.txt', 'gateway/bin/gateway', 'gateway/conf/gateway.json', 'inventory/assets/schema.json', 'inventory/lib/inventory.py']\"]}\n"
+    },
+    {
+      "id": "L5-042",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "订单系统遗留模块集成与端到端验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 470,
+      "raw_tail": "n_and_side_effects\",\"pass\":true},{\"name\":\"atomic_multi_sku_and_duplicate_order\",\"pass\":true},{\"name\":\"acceptance_1_direct_semantics\",\"pass\":true},{\"name\":\"snapshot_sorting_and_invariants\",\"pass\":true},{\"name\":\"e2e_valid_scenario_and_report\",\"pass\":true},{\"name\":\"e2e_mismatch_continues_exit_1\",\"pass\":true},{\"name\":\"e2e_invalid_scenarios_exit_2_no_report\",\"pass\":true},{\"name\":\"e2e_repeat_report_bytes_identical\",\"pass\":true},{\"name\":\"legacy_files_unchanged_after_tests\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-043",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多服务契约合并与兼容性验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "dependency_constraint_key_detected: could not identify a dependency constraint key that triggers VERSION_UNSATISFIED | base.exit_code: rc=2 stderr='INVALID_INPUT: users.json: missing depends_on\\n' | base.integrated_exists: file not found: /tmp/contract_accept_check_5l7hukrs/base_case/out/integrated.json | base.report_exists: file not found: /tmp/contract_accept_check_5l7hukrs/base_case/out/acceptance-report.json | compat_added_base.baseline_exit: rc=2 stderr='INVALID_INPUT: users.json: missing depends_on\\n' | compat_base.baseline_exit: rc=2 stderr='INVALID_INPUT: svc.json: missing depends_on\\n' | semantic_path_conflict.exit_code: rc=2 stderr='INVALID_INPUT: users.json: missing depends_on\\n' | semantic_path_conflict.report_exists: file not found: /tmp/contract_accept_check_5l7hukrs/semantic_path_conflict/out/report.json",
+      "checks_total": 76,
+      "checks_failed": 21,
+      "exit_code": 1,
+      "elapsed_ms": 5229,
+      "raw_tail": "='INVALID_INPUT: users.json: missing depends_on\\\\n'\",\"constraint_equal_unsatisfied.exit_code: rc=2 stderr='INVALID_INPUT: users.json: missing depends_on\\\\n'\",\"constraint_equal_unsatisfied.report_exists: file not found: /tmp/contract_accept_check_5l7hukrs/constraint_equal_unsatisfied/out/report.json\",\"multi_issue.exit_code: rc=2 stderr='INVALID_INPUT: alpha.json: missing depends_on\\\\n'\",\"multi_issue.report_exists: file not found: /tmp/contract_accept_check_5l7hukrs/multi_issue/out/report.json\"]}\n"
+    },
+    {
+      "id": "L5-044",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多仓库变更集汇总与交付验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 865,
+      "raw_tail": "ng\", \"pass\": true}, {\"name\": \"shared_paths_omitted\", \"pass\": true}, {\"name\": \"structural_missing_summary_field\", \"pass\": true}, {\"name\": \"structural_summary_wrong_type\", \"pass\": true}, {\"name\": \"structural_repo_mismatch\", \"pass\": true}, {\"name\": \"structural_missing_patch_file\", \"pass\": true}, {\"name\": \"structural_patch_missing_diff_line\", \"pass\": true}, {\"name\": \"structural_malformed_summary_json\", \"pass\": true}, {\"name\": \"structural_malformed_coordination_json\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-045",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多环境配置合并、脱敏审计与验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 17,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 2021,
+      "raw_tail": "rue},{\"name\":\"type_mismatch_integer\",\"pass\":true},{\"name\":\"unknown_key\",\"pass\":true},{\"name\":\"strict_integer_boolean_distinction\",\"pass\":true},{\"name\":\"issue_sorting_and_counts\",\"pass\":true},{\"name\":\"invalid_base_json\",\"pass\":true},{\"name\":\"invalid_region_json\",\"pass\":true},{\"name\":\"invalid_env_json\",\"pass\":true},{\"name\":\"invalid_schema_json\",\"pass\":true},{\"name\":\"invalid_schema_type\",\"pass\":true},{\"name\":\"missing_region_file\",\"pass\":true},{\"name\":\"missing_env_file\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-046",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多来源迁移脚本集成执行与验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 20,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1156,
+      "raw_tail": "ass\": true}, {\"name\": \"schema_extra_index\", \"pass\": true}, {\"name\": \"schema_column_type\", \"pass\": true}, {\"name\": \"schema_notnull\", \"pass\": true}, {\"name\": \"schema_primary_key\", \"pass\": true}, {\"name\": \"schema_table_set\", \"pass\": true}, {\"name\": \"invariant_failure\", \"pass\": true}, {\"name\": \"invalid_missing_scripts\", \"pass\": true}, {\"name\": \"invalid_manifest_json\", \"pass\": true}, {\"name\": \"invalid_depends_on_type\", \"pass\": true}, {\"name\": \"invalid_unreadable_sql\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-047",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多模块文档集成构建与示例验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 58,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 361,
+      "raw_tail": "\"name\":\"broken_link.report_json\",\"pass\":true},{\"name\":\"broken_link.accepted_false\",\"pass\":true},{\"name\":\"broken_link.issues_list\",\"pass\":true},{\"name\":\"broken_link.issue_shape\",\"pass\":true},{\"name\":\"broken_link.issues_sorted\",\"pass\":true},{\"name\":\"broken_link.summary_issue_count\",\"pass\":true},{\"name\":\"broken_link.no_html\",\"pass\":true},{\"name\":\"broken_link.no_manifest\",\"pass\":true},{\"name\":\"broken_link.only_report_written\",\"pass\":true},{\"name\":\"broken_link.has_issue\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-048",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多插件子包集成分发与加载验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 22,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1979,
+      "raw_tail": "ied\", \"pass\": true}, {\"name\": \"blocked_command_conflict\", \"pass\": true}, {\"name\": \"blocked_api_mismatch\", \"pass\": true}, {\"name\": \"blocked_duplicate_plugin\", \"pass\": true}, {\"name\": \"invalid_corrupt_plugin_json\", \"pass\": true}, {\"name\": \"invalid_missing_provides\", \"pass\": true}, {\"name\": \"invalid_missing_main\", \"pass\": true}, {\"name\": \"invalid_plugin_version_structure\", \"pass\": true}, {\"name\": \"invalid_host_json\", \"pass\": true}, {\"name\": \"invalid_host_structure\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-049",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "多任务结果汇总与最终验收裁决",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "selected_test_failure: AssertionError: t2 status must be failed",
+      "checks_total": 28,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1748,
+      "raw_tail": "\", \"pass\": true}, {\"name\": \"issue_sorting\", \"pass\": true}, {\"name\": \"invalid_plan_missing_tasks\", \"pass\": true}, {\"name\": \"invalid_plan_task_missing_owner\", \"pass\": true}, {\"name\": \"corrupt_plan_json\", \"pass\": true}, {\"name\": \"corrupt_result_json\", \"pass\": true}, {\"name\": \"unknown_gate_type\", \"pass\": true}, {\"name\": \"negative_findings_invalid\", \"pass\": true}, {\"name\": \"non_integer_findings_invalid\", \"pass\": true}], \"failures\": [\"selected_test_failure: AssertionError: t2 status must be failed\"]}\n"
+    },
+    {
+      "id": "L5-050",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "deepseek",
+      "title": "分析数据产品打包与质量验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "invalid_contract_json_syntax: AssertionError: stderr does not start with INVALID_INPUT:: 'error: invalid JSON in contract.json: JSONDecodeError\\n' | invalid_contract_missing_tables: AssertionError: stderr does not start with INVALID_INPUT:: 'error: contract.json: missing tables object\\n' | invalid_metrics_json_syntax: AssertionError: stderr does not start with INVALID_INPUT:: 'error: invalid JSON in metrics.json: JSONDecodeError\\n' | invalid_metrics_missing_definitions: AssertionError: stderr does not start with INVALID_INPUT:: 'error: metrics.json: definitions and expected must be objects\\n' | invalid_metrics_missing_expected: AssertionError: stderr does not start with INVALID_INPUT:: 'error: metrics.json: definitions and expected must be objects\\n'",
+      "checks_total": 27,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 1359,
+      "raw_tail": " tables object\\\\n'\", \"invalid_metrics_json_syntax: AssertionError: stderr does not start with INVALID_INPUT:: 'error: invalid JSON in metrics.json: JSONDecodeError\\\\n'\", \"invalid_metrics_missing_definitions: AssertionError: stderr does not start with INVALID_INPUT:: 'error: metrics.json: definitions and expected must be objects\\\\n'\", \"invalid_metrics_missing_expected: AssertionError: stderr does not start with INVALID_INPUT:: 'error: metrics.json: definitions and expected must be objects\\\\n'\"]}\n"
+    },
+    {
+      "id": "L6-001",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "deepseek",
+      "title": "插件化数据同步平台的架构演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "architecture_detects_mutual_import_cycle: synccore.contracts.errors <-> synccore.contracts.models, rc=0, output=Architecture OK. Dependency direction:\n  __main__ -> cli\n  adapters -> contracts\n  cli -> config\n  cli -> contracts\n  cli -> core\n  cli -> plugins\n  cli -> storage\n  config -> contracts\n  core -> contracts\n  plugins -> adapters\n  plugins -> contracts\n  storage -> contracts, output=Architecture OK. Dependency direction:\n  __main__ -> cli\n  adapters -> contracts\n  cli -> config\n  cli -> contracts\n  cli -> core\n  cli -> plugins\n  cli -> storage\n  config -> contracts\n  core -> contracts\n  plugins -> adapters\n  plugins -> contracts\n  storage -> contracts | v1_config_run_and_target: 无法找到可成功执行的 v1 配置形状/本地源格式/状态路径组合 | state_file_parseable_and_schema_version: v1 基线运行失败，前置条件不满足 | idempotent_repeat_preserves_output_hash: v1 基线运行失败，前置条件不满足 | failed_input_nonzero_and_no_output: v1 基线运行失败，前置条件不满足 | fault_injection_crash_and_resume: v1 基线运行失败，前置条件不满足 | config_migration_idempotent: v1 基线运行失败，前置条件不满足 | migrated_v2_runs: v1 基线运行失败，前置条件不满足",
+      "checks_total": 19,
+      "checks_failed": 12,
+      "exit_code": 1,
+      "elapsed_ms": 39281,
+      "raw_tail": "_schema_version: v1 基线运行失败，前置条件不满足\", \"idempotent_repeat_preserves_output_hash: v1 基线运行失败，前置条件不满足\", \"failed_input_nonzero_and_no_output: v1 基线运行失败，前置条件不满足\", \"fault_injection_crash_and_resume: v1 基线运行失败，前置条件不满足\", \"config_migration_idempotent: v1 基线运行失败，前置条件不满足\", \"migrated_v2_runs: v1 基线运行失败，前置条件不满足\", \"old_v1_config_still_runs: v1 基线运行失败，前置条件不满足\", \"new_plugin_without_core_changes: v1 基线运行失败，前置条件不满足\", \"concurrent_tasks_failure_isolation: v1 基线运行失败，前置条件不满足\", \"unexpected_exception: baseline failed\"]}\n"
+    },
+    {
+      "id": "L6-002",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "deepseek",
+      "title": "多租户计量计费引擎的模块边界与账本一致性",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic_ingest_initial: usage: python -m billing [-h]\n                         {check-boundaries,migrate,ingest,install-rules,rate,report,close-period,quota-set}\n                         ...\npython -m billing: error: argument command: invalid choice: '/tmp/metering_ledger_check_trv_r826/stores/basic/billing.db' (choose from 'check-boundaries', 'migrate', 'ingest', 'install-rules', 'rate', 'report', 'close-period', 'quota-set')\n | sqlite_persistence_used: SQLite database was not created | duplicate_ingest_exit_zero: usage: python -m billing [-h]\n                         {check-boundaries,migrate,ingest,install-rules,rate,report,close-period,quota-set}\n                         ...\npython -m billing: error: argument command: invalid choice: '/tmp/metering_ledger_check_trv_r826/stores/basic/billing.db' (choose from 'check-boundaries', 'migrate', 'ingest', 'install-rules', 'rate', 'report', 'close-period', 'quota-set')\n | duplicate_ingest_does_not_add_audit_rows: audit table missing | second_distinct_ingest: usage: python -m billing [-h]\n                         {check-boundaries,migrate,ingest,install-rules,rate,report,close-period,quota-set}\n                         ...\npython -m billin",
+      "checks_total": 58,
+      "checks_failed": 30,
+      "exit_code": 1,
+      "elapsed_ms": 23268,
+      "raw_tail": "ed: ingest=2, rate=1, matches=0\",\"historical_entry_unchanged_after_v2: old entry changed after v2\",\"late_event_rated_after_v2: ingest=2, entries=0, late=0\",\"late_event_generates_adjustment_entry: no late entry\",\"adjustment_references_original_period: no late entry\",\"late_event_rated_with_v1_rate: no late entry\",\"rule_migration_command_available: no migration command exposed\",\"rule_migration_idempotent: migration unavailable\",\"migration_preserves_historical_entry_hashes: migration unavailable\"]}\n"
+    },
+    {
+      "id": "L6-003",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "deepseek",
+      "title": "本地优先协同文档内核的分层架构与离线恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "cli_init_supported: could not discover a successful init invocation | init_and_apply_three_operations: blocked: init command unavailable | snapshot_reopen_matches_full_log_replay: blocked: init command unavailable | duplicate_operation_id_is_idempotent: blocked: init command unavailable | compact_preserves_state: blocked: init command unavailable | recover_truncated_tail_preserves_valid_prefix: blocked: init command unavailable | concurrent_offline_batches_converge: blocked: init command unavailable | duplicate_batch_import_is_idempotent: blocked: init command unavailable",
+      "checks_total": 18,
+      "checks_failed": 14,
+      "exit_code": 1,
+      "elapsed_ms": 1768,
+      "raw_tail": "_import_is_idempotent: blocked: init command unavailable\",\"migration_v1_to_v2_deterministic: blocked: init command unavailable\",\"migrated_v2_document_opens: blocked: init command unavailable\",\"original_v1_compat_replay_or_clear_error: blocked: init command unavailable\",\"json_sqlite_storage_parity: blocked: init command unavailable\",\"invalid_input_nonzero_stderr_and_no_write: blocked: init command unavailable\",\"exporter_plugin_discovered_and_exports_snapshot: blocked: init command unavailable\"]}\n"
+    },
+    {
+      "id": "L6-004",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "deepseek",
+      "title": "构建缓存控制平面的边界划分与故障恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "architecture_coordinator_concrete_store_rejected: {\n  \"dependencies\": {\n    \"adapters\": [\n      \"migrations\",\n      \"state\"\n    ],\n    \"api\": [\n      \"adapters\",\n      \"config\",\n      \"coordinator\",\n      \"eviction\",\n      \"gc\",\n      \"migrations\",\n      \"scheduler\"\n    ],\n    \"architecture\": [],\n    \"cli\": [\n      \"api\",\n      \"architecture\",\n      \"migrations\"\n    ],\n    \"config\": [],\n    \"coordinator\": [\n      \"observability\",\n      \"ports\",\n      \"scheduler\",\n      \"store\"\n    ],\n    \"eviction\": [],\n    \"gc\": [\n      \"ports\",\n      \"store\"\n    ],\n    \"migrations\": [],\n    \"observability\": [],\n    \"plugins\": [\n      \"eviction\",\n      \"scheduler\"\n    ],\n    \"ports\": [\n      \"queue\"\n    ],\n    \"queue\": [],\n    \"scheduler\": [],\n    \"state\": [],\n    \"store\": []\n  },\n  \"ok\": true,\n  \"violations\": []\n}\n\n | status_unknown_task_rejected: rc=0, text=null\n\n | claim_command: unable to find working claim syntax | claim_transitions_to_leased: claim command unavailable | claim_exposes_fencing_epoch: claim command unavailable | claim_active_lease_exclusive: claim command unavailable | claim_unknown_task_rejected: claim command unavailable | worker_result_object_persisted: result_hash=2cf24dba5",
+      "checks_total": 40,
+      "checks_failed": 27,
+      "exit_code": 1,
+      "elapsed_ms": 22955,
+      "raw_tail": " command unavailable\",\"gc_limit_enforced: gc or fault command unavailable\",\"eviction_policy_switch_changes_outcome: configs=2, outcomes=[(True, 'small', 'small'), (False, 'large', 'large')]\",\"migration_upgrades_v1_schema: no v1 fixture or schema found\",\"migration_preserves_legacy_task: no v1 fixture or schema found\",\"migration_idempotent: no v1 fixture or schema found\",\"workspace_source_unchanged: modified files: ['objects/2c/2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824']\"]}\n"
+    },
+    {
+      "id": "L6-005",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "deepseek",
+      "title": "可热插拔遥测流水线的插件隔离与配置演进",
+      "pass": false,
+      "error_type": "missing_solution",
+      "detail": "solution workspace missing"
+    },
+    {
+      "id": "L6-006",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "deepseek",
+      "title": "策略规则引擎从单文件到可扩展内核准的长期演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "architecture_baseline: check-architecture returned 1: /root/.local/bin/python3.11: No module named policy\n | architecture_reject_evaluator_sqlite_driver: cannot locate evaluator module in package | architecture_reject_evaluator_file_adapter: cannot locate evaluator module | architecture_reject_compiler_adapters_cycle: cannot locate compiler or adapters modules | validate_positive_and_negative: validate rejected valid v1 fixture or no invocation worked: rc=1 /root/.local/bin/python3.11: No module named policy\n | v1_v2_golden_evaluate_and_no_match: validate discovery did not complete | failure_does_not_write_output: evaluate strategy unavailable | resource_limits_depth_steps_output: v2 contract unavailable",
+      "checks_total": 15,
+      "checks_failed": 15,
+      "exit_code": 1,
+      "elapsed_ms": 324,
+      "raw_tail": "otent_and_queryable: evaluate contract unavailable\",\"failed_evaluation_not_audited: file store contract unavailable\",\"replay_recovers_without_duplicates: file store contract unavailable\",\"migration_tool_discovers_and_produces_v2: v1 fixture unavailable\",\"migration_idempotent_and_semantically_equivalent: migration contract unavailable\",\"file_to_sqlite_backend_equivalence: storage/evaluate contract unavailable\",\"extension_plugin_whitelist_unknown_and_isolation: evaluate/v2 contract unavailable\"]}\n"
+    },
+    {
+      "id": "L6-007",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "deepseek",
+      "title": "配置中心跨版本演进规划器",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_success_exit_0: rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target release range\\n' | plan_output_created: rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target release range\\n' | infeasible_capacity_1_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target release range\\n' | infeasible_breaking_b_window_2_2_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target release range\\n' | simulate_plan_prerequisite: valid plan was not produced",
+      "checks_total": 36,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 625,
+      "raw_tail": " stderr='INVALID_REQUEST: change a window is outside the target release range\\\\n'\",\"infeasible_capacity_1_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target release range\\\\n'\",\"infeasible_breaking_b_window_2_2_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: change a window is outside the target release range\\\\n'\",\"simulate_plan_prerequisite: valid plan was not produced\"]}\n"
+    },
+    {
+      "id": "L6-008",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "deepseek",
+      "title": "多版本协议共存演进与灰度计划",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_error_empty_clients: empty_clients: 期望退出码 2，实际 0, stdout=, stderr=",
+      "checks_total": 24,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1596,
+      "raw_tail": ",\"pass\":true},{\"name\":\"plan_error_unreachable_client\",\"pass\":true},{\"name\":\"plan_error_infeasible_capacity\",\"pass\":true},{\"name\":\"plan_error_empty_clients\",\"pass\":false},{\"name\":\"plan_error_invalid_field\",\"pass\":true},{\"name\":\"plan_failure_preserves_existing_out\",\"pass\":true},{\"name\":\"rollout_sequential\",\"pass\":true},{\"name\":\"rollout_idempotency\",\"pass\":true},{\"name\":\"rollout_skip_and_recovery\",\"pass\":true}],\"failures\":[\"plan_error_empty_clients: empty_clients: 期望退出码 2，实际 0, stdout=, stderr=\"]}\n"
+    },
+    {
+      "id": "L6-009",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "deepseek",
+      "title": "单体拆分跨版本路线图与阶段门禁",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "advance_repeat_R1_returns_recorded_result: {'checkpoint': 'gate-R2', 'checks': ['groups_planned', 'no_reverse_dependencies', 'group_capacity', 'loc_budget'], 'groups': ['g-order'], 'release': 'R2', 'status': 'PASSED'} | advance_repeat_R1_state_unchanged: state bytes changed on idempotent repeat",
+      "checks_total": 111,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 1826,
+      "raw_tail": " \"pass\": true}, {\"name\": \"advance_fail_snapshot_backward_dependency_GATE_FAILED\", \"pass\": true}, {\"name\": \"advance_fail_snapshot_backward_dependency_state_not_advanced\", \"pass\": true}], \"failures\": [\"advance_repeat_R1_returns_recorded_result: {'checkpoint': 'gate-R2', 'checks': ['groups_planned', 'no_reverse_dependencies', 'group_capacity', 'loc_budget'], 'groups': ['g-order'], 'release': 'R2', 'status': 'PASSED'}\", \"advance_repeat_R1_state_unchanged: state bytes changed on idempotent repeat\"]}\n"
+    },
+    {
+      "id": "L6-010",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "deepseek",
+      "title": "设备固件 OTA 版本列车规划与回滚仿真",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "apply_sequential_Q1_to_Q4_events_versions_status: 2026Q2 versions_after[d3]=None, expected='3.0'; 2026Q3 versions_after[d3]=None, expected='3.0'; 2026Q4 versions_after[d1]=None, expected='3.0'; 2026Q4 versions_after[d2]=None, expected='3.0'; 2026Q4 versions_after[d3]=None, expected='3.0' | rollback_expired_at_Q4: rc=2, stderr='', journal_changed=False | rollback_invalid_batch: rc=2, stderr='', journal_changed=False | rollback_unsupported_nonrollback_batch: rc=2, stderr='' | plan_unreachable_deadline_Q1_one_hop_capacity: rc=2, stderr='', out_exists=False | plan_infeasible_capacity_1_two_cn_deadline_Q1: rc=2, stderr='', out_exists=True | plan_unknown_version: rc=2, stderr='', out_exists=False | plan_duplicate_device_id_invalid_input: rc=2, stderr='', out_exists=False",
+      "checks_total": 32,
+      "checks_failed": 9,
+      "exit_code": 1,
+      "elapsed_ms": 1593,
+      "raw_tail": "rollback_invalid_batch: rc=2, stderr='', journal_changed=False\", \"rollback_unsupported_nonrollback_batch: rc=2, stderr=''\", \"plan_unreachable_deadline_Q1_one_hop_capacity: rc=2, stderr='', out_exists=False\", \"plan_infeasible_capacity_1_two_cn_deadline_Q1: rc=2, stderr='', out_exists=True\", \"plan_unknown_version: rc=2, stderr='', out_exists=False\", \"plan_duplicate_device_id_invalid_input: rc=2, stderr='', out_exists=False\", \"plan_malformed_json_invalid_input: rc=2, stderr='', out_exists=False\"]}\n"
+    },
+    {
+      "id": "L6-011",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "deepseek",
+      "title": "数据湖表结构跨版本演进与回填编排",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 77,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1193,
+      "raw_tail": "lan_unknown_reader_output_untouched\",\"pass\":true},{\"name\":\"plan_invalid_input_exit2\",\"pass\":true},{\"name\":\"plan_invalid_input_stderr_prefix\",\"pass\":true},{\"name\":\"plan_invalid_input_output_absent\",\"pass\":true},{\"name\":\"run_missing_upgrade_q1_succeeds\",\"pass\":true},{\"name\":\"run_missing_upgrade_fails\",\"pass\":true},{\"name\":\"run_missing_upgrade_prefix\",\"pass\":true},{\"name\":\"run_missing_upgrade_state_not_advanced\",\"pass\":true},{\"name\":\"run_missing_upgrade_state_stays_q1\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L6-012",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "deepseek",
+      "title": "SDK 主版本演进与弃用生命周期治理",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "roadmap_summary_final_active_symbols_value: value=['Client.connect', 'NewClient']",
+      "checks_total": 64,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1520,
+      "raw_tail": "acement_cycle_error\", \"pass\": true}, {\"name\": \"plan_replacement_type_mismatch_error\", \"pass\": true}, {\"name\": \"plan_invalid_version_input_error\", \"pass\": true}, {\"name\": \"plan_multi_hop_replacement_chain_success\", \"pass\": true}, {\"name\": \"migrate_resolves_replacement_chain_to_final_nonremoved_symbol\", \"pass\": true}, {\"name\": \"migrate_removal_without_replacement_reports_unresolved\", \"pass\": true}], \"failures\": [\"roadmap_summary_final_active_symbols_value: value=['Client.connect', 'NewClient']\"]}\n"
+    },
+    {
+      "id": "L6-013",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "deepseek",
+      "title": "日志采集器的断点续传与崩溃恢复",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 71,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 5163,
+      "raw_tail": "rrupted_line\", \"pass\": true}, {\"name\": \"extra_verify_negative_detects_duplicate\", \"pass\": true}, {\"name\": \"extra_duplicate_bad_tail_recovery_exit0\", \"pass\": true}, {\"name\": \"extra_duplicate_bad_tail_recovery_cleaned_6_unique\", \"pass\": true}, {\"name\": \"extra_duplicate_bad_tail_recovery_sorted\", \"pass\": true}, {\"name\": \"extra_custom_lock_path_created\", \"pass\": true}, {\"name\": \"extra_custom_lock_second_exit3\", \"pass\": true}, {\"name\": \"extra_custom_lock_first_exit0\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L6-014",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "deepseek",
+      "title": "SQLite 任务租约框架与故障接管",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 18462,
+      "raw_tail": "段3：崩溃与租约\",\"pass\":true},{\"name\":\"阶段4：过期接管与 fencing\",\"pass\":true},{\"name\":\"阶段5：死信与 requeue\",\"pass\":true},{\"name\":\"阶段6：多 worker 并发\",\"pass\":true},{\"name\":\"阶段7：显式 reap\",\"pass\":true},{\"name\":\"补充：非法 max_attempts 校验\",\"pass\":true},{\"name\":\"补充：submit 条件提交与拒绝\",\"pass\":true},{\"name\":\"补充：LEASEQ_LEASE_SECONDS 覆盖\",\"pass\":true},{\"name\":\"补充：MAX_ATTEMPTS 回收转 dead\",\"pass\":true},{\"name\":\"补充：reap 到期边界 <=\",\"pass\":true},{\"name\":\"补充：WAL 与 busy_timeout\",\"pass\":true},{\"name\":\"补充：并发同 key 幂等入队\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L6-015",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "deepseek",
+      "title": "周期指标聚合的水位线与迟到恢复",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 134,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 3984,
+      "raw_tail": ".released_after_exit\", \"pass\": true}, {\"name\": \"phase4.invalid_format.exit2\", \"pass\": true}, {\"name\": \"phase4.invalid_format.stderr_prefix\", \"pass\": true}, {\"name\": \"phase4.invalid_format.state_untouched\", \"pass\": true}, {\"name\": \"phase4.early_test.init_tick\", \"pass\": true}, {\"name\": \"phase4.earlier_than_watermark.exit2\", \"pass\": true}, {\"name\": \"phase4.earlier_than_watermark.stderr_prefix\", \"pass\": true}, {\"name\": \"phase4.earlier_than_watermark.state_untouched\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L6-016",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "deepseek",
+      "title": "多版本数据迁移编排器的中断续跑与回滚",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 16,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 7111,
+      "raw_tail": "s\":true},{\"name\":\"stage3_crash_after_replace_recovery_and_audit\",\"pass\":true},{\"name\":\"stage3_crash_after_schema_recovery_and_audit\",\"pass\":true},{\"name\":\"stale_records_tmp_is_cleaned_or_ignored\",\"pass\":true},{\"name\":\"stage4_rollback_v4_to_v3\",\"pass\":true},{\"name\":\"stage4_reapply_v4_and_audit_history\",\"pass\":true},{\"name\":\"stage4_compat_read_v3_v2_v1_and_reject_v5\",\"pass\":true},{\"name\":\"verify_negative_cases\",\"pass\":true},{\"name\":\"stage5_concurrent_lock_and_release\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L6-017",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "deepseek",
+      "title": "长时仿真检查点链与确定性续算",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "phase3fsck.chain_ok_true_after_repair: {'chain_ok': False, 'corrupted': ['step-000175.json'], 'latest_valid': 'step-000150.json', 'quarantined': ['step-000175.json', 'step-000200.json.tmp']}",
+      "checks_total": 175,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 6323,
+      "raw_tail": "e\":\"extra.default_width_chain\",\"pass\":true},{\"name\":\"extra.unaligned_start_exit0\",\"pass\":true},{\"name\":\"extra.unaligned_resume1_exit0\",\"pass\":true},{\"name\":\"extra.unaligned_step7\",\"pass\":true},{\"name\":\"extra.unaligned_resume2_exit0\",\"pass\":true},{\"name\":\"extra.unaligned_step15\",\"pass\":true}],\"failures\":[\"phase3fsck.chain_ok_true_after_repair: {'chain_ok': False, 'corrupted': ['step-000175.json'], 'latest_valid': 'step-000150.json', 'quarantined': ['step-000175.json', 'step-000200.json.tmp']}\"]}\n"
+    },
+    {
+      "id": "L6-018",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "deepseek",
+      "title": "长期巡检代理的事件状态机与中断恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "s3.recovered_action.cooldown1071: cooldown_until=1070",
+      "checks_total": 456,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 7642,
+      "raw_tail": "a_default.after190.service_svc-g_schema\", \"pass\": true}, {\"name\": \"extra_default.max_attempts2\", \"pass\": true}, {\"name\": \"extra_default.tick250.exit_0\", \"pass\": true}, {\"name\": \"extra_default.after250.status_exit0\", \"pass\": true}, {\"name\": \"extra_default.after250.status_shape\", \"pass\": true}, {\"name\": \"extra_default.after250.status_incident_counts\", \"pass\": true}, {\"name\": \"extra_default.escalated_after_max\", \"pass\": true}], \"failures\": [\"s3.recovered_action.cooldown1071: cooldown_until=1070\"]}\n"
+    },
+    {
+      "id": "L6-019",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "deepseek",
+      "title": "边缘配置代理的自愈回滚与漂移修复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "health_failure_rollback_and_quarantine: expected exactly one new incident after first failure, before=0, after=2 | fault_after_swap_before_journal_recovery: active is new but current_version inconsistent: {'current_version': '1.0.0', 'drift': True, 'lkg_version': '1.0.0', 'quarantined_versions': [], 'state_schema': 2}",
+      "checks_total": 9,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 2863,
+      "raw_tail": "\"name\":\"drift_detection_and_repair\",\"pass\":true},{\"name\":\"migrate_v1_fixture_idempotent\",\"pass\":true},{\"name\":\"daemon_ordered_processing_and_sigterm\",\"pass\":true}],\"failures\":[\"health_failure_rollback_and_quarantine: expected exactly one new incident after first failure, before=0, after=2\",\"fault_after_swap_before_journal_recovery: active is new but current_version inconsistent: {'current_version': '1.0.0', 'drift': True, 'lkg_version': '1.0.0', 'quarantined_versions': [], 'state_schema': 2}\"]}\n"
+    },
+    {
+      "id": "L6-020",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "deepseek",
+      "title": "持久任务队列的毒消息隔离与幂等恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "acceptance_2_after_write_before_ack: CheckFailure: after_write_before_ack did not materialize effect file | acceptance_3_after_ack_doctor_repair: CheckFailure: doctor before repair: expected count 1, got [] from {\"issues\":[\"missing_effect:1:/tmp/relayq_acceptance_f5_e9zlo/acc3_rcso21ri/sink/repairme.json\"],\"jobs\":{\"dead\":0,\"done\":1,\"leased\":0,\"ready\":0},\"lock\":{\"present\":false},\"ok\":false,\"repaired\":[],\"schema_version\":2}",
+      "checks_total": 10,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 4357,
+      "raw_tail": "nce_6_v1_migration\",\"pass\":true}],\"failures\":[\"acceptance_2_after_write_before_ack: CheckFailure: after_write_before_ack did not materialize effect file\",\"acceptance_3_after_ack_doctor_repair: CheckFailure: doctor before repair: expected count 1, got [] from {\\\"issues\\\":[\\\"missing_effect:1:/tmp/relayq_acceptance_f5_e9zlo/acc3_rcso21ri/sink/repairme.json\\\"],\\\"jobs\\\":{\\\"dead\\\":0,\\\"done\\\":1,\\\"leased\\\":0,\\\"ready\\\":0},\\\"lock\\\":{\\\"present\\\":false},\\\"ok\\\":false,\\\"repaired\\\":[],\\\"schema_version\\\":2}\"]}\n"
+    },
+    {
+      "id": "L6-021",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "deepseek",
+      "title": "日志段存储的损坏检测与副本修复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "3_replica_repair_220: CheckFailure: verify report does not contain affected sequence range 1..200: {\"active_segment\": \"seg-00000000000000000069.log\", \"errors\": [{\"first_bad_offset\": 101875, \"path\": \"seg-00000000000000000068.log\", \"reason\": \"crc32 mismatch\", \"segment\": \"seg-00000000000000000068.log\", \"seq_range\": [100, 100]}, {\"first_bad_offset\": 0, \"path\": \"index.json\", \"reason\": \"index content mismatch\", \"segment\": \"index.json\", \"seq_range\": [1, 220]}], \"next_seq\": 221, \"ok\": false, \"schema_ve...<truncated> | 4_quarantine_no_replica: CheckFailure: quarantine report does not contain affected sequence range 1..200: {\"failures\": [], \"ok\": true, \"quarantine_report\": \"quarantine/report.json\", \"repaired_segments\": 1}\n\n{\"reports\":[{\"first_bad_offset\":101875,\"quarantined_to\":\"quarantine/seg-00000000000000000068.log.1797947147725166195\",\"reason\":\"crc32 mismatch\",\"segment\":\"seg-00000000000000000068.log\",\"seq_range\":[100,100],\"timestamp_ns\":1797947147725199385}]} | 6_v1_migrate_compact_idempotent: CheckFailure: could only read 0 of 1 original v1 records before migration",
+      "checks_total": 8,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 71098,
+      "raw_tail": " 1..200: {\\\"failures\\\": [], \\\"ok\\\": true, \\\"quarantine_report\\\": \\\"quarantine/report.json\\\", \\\"repaired_segments\\\": 1}\\n\\n{\\\"reports\\\":[{\\\"first_bad_offset\\\":101875,\\\"quarantined_to\\\":\\\"quarantine/seg-00000000000000000068.log.1797947147725166195\\\",\\\"reason\\\":\\\"crc32 mismatch\\\",\\\"segment\\\":\\\"seg-00000000000000000068.log\\\",\\\"seq_range\\\":[100,100],\\\"timestamp_ns\\\":1797947147725199385}]}\", \"6_v1_migrate_compact_idempotent: CheckFailure: could only read 0 of 1 original v1 records before migration\"]}\n"
+    },
+    {
+      "id": "L6-022",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "deepseek",
+      "title": "备份编排器的失败快照修复与恢复演练",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "cond45.repair_quarantines_3: quarantined=[] | cond45.prune_keeps_quarantine_status: quarantined=[]",
+      "checks_total": 110,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 3742,
+      "raw_tail": "second_migrate_idempotent_manifest_digest\", \"pass\": true}, {\"name\": \"cond6.second_migrate_idempotent_snapshot_set\", \"pass\": true}, {\"name\": \"cond6.backup_after_migrate_success\", \"pass\": true}, {\"name\": \"cond6.list_after_migrate_backup\", \"pass\": true}, {\"name\": \"cond6.restore_after_migrate_exact\", \"pass\": true}, {\"name\": \"cond6.backup_preserves_migrated_manifests\", \"pass\": true}], \"failures\": [\"cond45.repair_quarantines_3: quarantined=[]\", \"cond45.prune_keeps_quarantine_status: quarantined=[]\"]}\n"
+    },
+    {
+      "id": "L6-023",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "deepseek",
+      "title": "数据库迁移守护器的漂移检测与失败回滚",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "s1_post_rejection_check_exit_zero: rc=1 stderr= | s2_after_sql_recover_zero: rc=1 stderr= | s6_fixture_migration_dir_found: could not locate migration directory matching fixture",
+      "checks_total": 81,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 4123,
+      "raw_tail": ": \"s5_tool_lock_heartbeat_is_fresh\", \"pass\": true}, {\"name\": \"s5_tool_lock_mutually_excludes_second_writer\", \"pass\": true}, {\"name\": \"s5_tool_lock_released_after_concurrent_apply\", \"pass\": true}, {\"name\": \"s6_v1_fixture_found\", \"pass\": true}, {\"name\": \"s6_fixture_migration_dir_found\", \"pass\": false}], \"failures\": [\"s1_post_rejection_check_exit_zero: rc=1 stderr=\", \"s2_after_sql_recover_zero: rc=1 stderr=\", \"s6_fixture_migration_dir_found: could not locate migration directory matching fixture\"]}\n"
+    },
+    {
+      "id": "L6-024",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "deepseek",
+      "title": "对账补偿服务的异常修复与幂等重放",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "batch1.counts_verify_outbox: status JSON lacks count 'overpaid': {\"actions\": 4, \"anomalies\": 0, \"checkpoint_present\": true, \"orders\": 4, \"projection_present\": true, \"quarantine\": 1, \"raw_events\": 7, \"schema_version\": 2, \"status_counts\": {\"matched\": 1, \"missing_payment\": 1, \"orphan\": 1, \"underpaid\": 1}} | batch2.resolution_and_idempotency: batch1 prerequisite failed | fault.after_state_before_outbox_recovery: batch2 prerequisite failed | fault.after_outbox_before_checkpoint_recovery: first fault prerequisite failed | repair.rebuild_projection_checkpoint: fault phase prerequisite failed | anomalies.conflict_negative_localization_and_idempotency: repair prerequisite failed | rules.missing_field_unknown_kind_order_conflict: status JSON lacks count 'underpaid': {\"actions\": 3, \"anomalies\": 1, \"checkpoint_present\": true, \"orders\": 3, \"projection_present\": true, \"quarantine\": 2, \"raw_events\": 6, \"schema_version\": 2, \"status_counts\": {\"matched\": 1, \"missing_payment\": 2}} | order_independence.reverse_batches: main anomaly phase prerequisite failed",
+      "checks_total": 10,
+      "checks_failed": 9,
+      "exit_code": 1,
+      "elapsed_ms": 475,
+      "raw_tail": "d\", \"rules.missing_field_unknown_kind_order_conflict: status JSON lacks count 'underpaid': {\\\"actions\\\": 3, \\\"anomalies\\\": 1, \\\"checkpoint_present\\\": true, \\\"orders\\\": 3, \\\"projection_present\\\": true, \\\"quarantine\\\": 2, \\\"raw_events\\\": 6, \\\"schema_version\\\": 2, \\\"status_counts\\\": {\\\"matched\\\": 1, \\\"missing_payment\\\": 2}}\", \"order_independence.reverse_batches: main anomaly phase prerequisite failed\", \"migration.v1_fixture_upgrade_replay_verify: no v1 fixture state database found in repository\"]}\n"
+    },
+    {
+      "id": "L6-025",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "deepseek",
+      "title": "订单履约引擎的分区租约与自适应重平衡演进",
+      "pass": false,
+      "error_type": "missing_solution",
+      "detail": "solution workspace missing"
+    },
+    {
+      "id": "L6-026",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "deepseek",
+      "title": "文档同步引擎的因果操作日志与自适应压缩演进",
+      "pass": false,
+      "error_type": "missing_solution",
+      "detail": "solution workspace missing"
+    },
+    {
+      "id": "L6-027",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "deepseek",
+      "title": "边缘遥测代理的分段存储与能耗感知策略演进",
+      "pass": false,
+      "error_type": "timeout",
+      "detail": "check timed out after 180.0s",
+      "elapsed_ms": 180100
+    },
+    {
+      "id": "L6-028",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "deepseek",
+      "title": "本地搜索索引的不可变分段与压力感知合并演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "build_search_cli_discovery: could not discover working build/search invocation: usage: segmentd [-h]\n                {build,ingest,search,maintain,migrate,rollback,backfill,check-v1,replay}\n                ...\nsegmentd: error: unrecognized arguments: /tmp/segmentd_accept_aui6qktz/tmpd9mra42g.json\n | ingest_cli_discovery_and_delete: build/search unavailable | v1_legacy_store_constructible: build unavailable | build_1000_and_reference_semantics: build config unavailable | atomic_100_op_batch_visibility: main store/ingest unavailable | duplicate_id_order_and_unicode_semantics: main store/ingest unavailable | sigkill_crash_recovery: CLI unavailable | maintenance_compaction_and_bounded_merge: CLI unavailable",
+      "checks_total": 15,
+      "checks_failed": 14,
+      "exit_code": 1,
+      "elapsed_ms": 4391,
+      "raw_tail": "lable\", \"persistent_metrics_contract: no persistent metrics file found in stores\", \"migration_idempotence_rollback_schema: CLI unavailable\", \"migration_interrupt_and_resume: v1 build mode unavailable\", \"reader_pin_cross_maintenance_consistency: CLI unavailable\", \"disk_pressure_replay_recovery: no replay scenario produced a valid summary: ['replay exited 0 but summary.json was not produced', 'search_errors is nonzero: 50']\", \"replay_crash_reader_and_resume_metrics: no successful replay result\"]}\n"
+    },
+    {
+      "id": "L6-029",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "deepseek",
+      "title": "特征计算平台的热温冷分层与在线版本演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "migrate_idempotent_and_error: 畸形注册表 migrate 失败时 stderr 为空 | switch_rollback_cli: switch 失败时 stderr 为空 | crash_recovery_three_points: 无故障运行未输出任何最终状态校验和/摘要 | tiering_stability_and_adaptation: tier_stable 最终热路径特征=[]，期望 {'f0','f1'} | version_shadow_switch_rollback_recovery: 影子一致后 version_switch_state 未表现为已切换到版本 2: active=set() status=completed completed | burst_backpressure_and_drain: 未找到待处理量/队列深度指标，无法确认积压最终排空 | bad_input_failure_no_output: 非法 replay 场景失败时 stderr 为空",
+      "checks_total": 11,
+      "checks_failed": 7,
+      "exit_code": 1,
+      "elapsed_ms": 77274,
+      "raw_tail": "e\",\"pass\":true}],\"failures\":[\"migrate_idempotent_and_error: 畸形注册表 migrate 失败时 stderr 为空\",\"switch_rollback_cli: switch 失败时 stderr 为空\",\"crash_recovery_three_points: 无故障运行未输出任何最终状态校验和/摘要\",\"tiering_stability_and_adaptation: tier_stable 最终热路径特征=[]，期望 {'f0','f1'}\",\"version_shadow_switch_rollback_recovery: 影子一致后 version_switch_state 未表现为已切换到版本 2: active=set() status=completed completed\",\"burst_backpressure_and_drain: 未找到待处理量/队列深度指标，无法确认积压最终排空\",\"bad_input_failure_no_output: 非法 replay 场景失败时 stderr 为空\"]}\n"
+    },
+    {
+      "id": "L6-030",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "deepseek",
+      "title": "构建缓存协调器的分片路由与成本感知淘汰演进",
+      "pass": false,
+      "error_type": "missing_solution",
+      "detail": "solution workspace missing"
+    }
+  ]
+}

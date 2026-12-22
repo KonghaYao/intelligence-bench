@@ -1,0 +1,81 @@
+generating 80 reference solutions with 4 workers effort=high
+[1/80] L5-001 ok files=9 ms=85959 
+[2/80] L5-004 ok files=8 ms=97822 
+[3/80] L5-002 ok files=10 ms=187158 
+[4/80] L5-003 ok files=9 ms=202143 
+[5/80] L5-005 ok files=8 ms=126932 
+[6/80] L5-006 ok files=8 ms=122179 
+[7/80] L5-007 ok files=3 ms=83910 
+[8/80] L5-008 ok files=4 ms=78190 
+[9/80] L5-010 ok files=5 ms=80282 
+[10/80] L5-011 ok files=1 ms=53561 
+[11/80] L5-014 parse_error files=- ms=71928 json parse error: Invalid \escape: line 1 column 479 (char 478)
+[12/80] L5-012 ok files=1 ms=128723 
+[13/80] L5-009 ok files=4 ms=206686 
+[14/80] L5-013 ok files=1 ms=146089 
+[15/80] L5-015 ok files=2 ms=76413 
+[16/80] L5-016 ok files=1 ms=78083 
+[17/80] L5-017 ok files=1 ms=96351 
+[18/80] L5-021 ok files=9 ms=55637 
+[19/80] L5-020 ok files=2 ms=96545 
+[20/80] L5-018 ok files=1 ms=138099 
+[21/80] L5-019 ok files=1 ms=123162 
+[22/80] L5-023 ok files=5 ms=107971 
+[23/80] L5-024 ok files=4 ms=136579 
+[24/80] L5-025 ok files=4 ms=164107 
+[25/80] L5-022 ok files=6 ms=196550 
+[26/80] L5-027 ok files=6 ms=127494 
+[27/80] L5-026 ok files=4 ms=199975 
+[28/80] L5-028 ok files=5 ms=131842 
+[29/80] L5-029 ok files=5 ms=135466 
+[30/80] L5-030 ok files=6 ms=123924 
+[31/80] L5-031 ok files=6 ms=98198 
+[32/80] L5-032 ok files=5 ms=118415 
+[33/80] L5-034 ok files=4 ms=102734 
+[34/80] L5-033 ok files=4 ms=231868 
+[35/80] L5-036 ok files=6 ms=134386 
+[36/80] L5-035 ok files=4 ms=179383 
+[37/80] L5-040 ok files=6 ms=86600 
+[38/80] L5-038 ok files=4 ms=123264 
+[39/80] L5-039 ok files=4 ms=122316 
+[40/80] L5-037 ok files=4 ms=194212 
+[41/80] L5-044 ok files=5 ms=103847 
+[42/80] L5-042 ok files=6 ms=141562 
+[43/80] L5-043 ok files=5 ms=153363 
+[44/80] L5-041 ok files=4 ms=173042 
+[45/80] L5-045 ok files=5 ms=96756 
+[46/80] L5-047 ok files=5 ms=121286 
+[47/80] L5-046 ok files=4 ms=162285 
+[48/80] L5-048 ok files=5 ms=149273 
+[49/80] L5-049 ok files=4 ms=185675 
+[50/80] L5-050 ok files=5 ms=127279 
+[51/80] L6-001 ok files=30 ms=216613 
+[52/80] L6-002 ok files=40 ms=247155 
+[53/80] L6-003 parse_error files=- ms=288322 json parse error: Unterminated string starting at: line 36 column 33 (char 70755)
+[54/80] L6-004 parse_error files=- ms=282229 json parse error: Unterminated string starting at: line 45 column 33 (char 66883)
+[55/80] L6-005 ok files=32 ms=232984 
+[56/80] L6-006 parse_error files=- ms=257211 json parse error: Unterminated string starting at: line 32 column 35 (char 77427)
+[57/80] L6-007 ok files=10 ms=140181 
+[58/80] L6-008 ok files=13 ms=158587 
+[59/80] L6-009 ok files=7 ms=151441 
+[60/80] L6-010 ok files=8 ms=169813 
+[61/80] L6-011 ok files=9 ms=181456 
+[62/80] L6-012 ok files=7 ms=220890 
+[63/80] L6-014 ok files=3 ms=112873 
+[64/80] L6-013 ok files=4 ms=211716 
+[65/80] L6-015 ok files=3 ms=149448 
+[66/80] L6-016 ok files=4 ms=140628 
+[67/80] L6-018 ok files=2 ms=162217 
+[68/80] L6-017 ok files=5 ms=175966 
+[69/80] L6-019 ok files=14 ms=199404 
+[70/80] L6-020 ok files=16 ms=201134 
+[71/80] L6-021 ok files=17 ms=181626 
+[72/80] L6-022 parse_error files=- ms=273015 json parse error: Unterminated string starting at: line 20 column 26 (char 70830)
+[73/80] L6-023 parse_error files=- ms=286599 json parse error: Unterminated string starting at: line 17 column 32 (char 56748)
+[74/80] L6-024 parse_error files=- ms=304714 json parse error: Unterminated string starting at: line 21 column 32 (char 50708)
+[75/80] L6-025 ok files=4 ms=303769 
+[76/80] L6-026 parse_error files=- ms=350172 empty response
+[77/80] L6-027 parse_error files=- ms=358610 empty response
+[78/80] L6-028 parse_error files=- ms=298718 json parse error: Unterminated string starting at: line 12 column 28 (char 61248)
+[79/80] L6-029 parse_error files=- ms=361650 empty response
+[80/80] L6-030 parse_error files=- ms=366118 empty response

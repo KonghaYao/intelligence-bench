@@ -1,0 +1,55 @@
+{
+  "workspace": "/mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/solutions/deepseek/L8-001",
+  "exists": true,
+  "checks": [
+    {
+      "name": "deliverable_solution_dir",
+      "pass": true,
+      "detail": "no solution/ Python files"
+    },
+    {
+      "name": "deliverable_baseline_py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deliverable_proof_dir",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deliverable_benchmark_dir",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deliverable_benchmark_runner",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "deliverable_report_md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "solution_no_network_or_external_solver_imports",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "solve_mis_exact_small_graphs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "proof_certificate_selfcheck",
+      "pass": false,
+      "detail": "proof/check_certificate.py rc=1 stderr=data/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/solutions/deepseek/L8-001/proof/check_certificate.py\", line 17, in main\n    assert y13 > y_lo\n           ^^^^^^^^^^\nAssertionError"
+    }
+  ],
+  "failures": [
+    "proof_certificate_selfcheck: proof/check_certificate.py rc=1 stderr=data/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/solutions/deepseek/L8-001/proof/check_certificate.py\", line 17, in main\n    assert y13 > y_lo\n           ^^^^^^^^^^\nAssertionError"
+  ],
+  "note": "仅自动预检；L8 的证明证书、理论底数 α≤1.30/性能门槛与专家评审均未自动验证。"
+}

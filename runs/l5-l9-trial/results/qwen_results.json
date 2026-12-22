@@ -1,0 +1,1356 @@
+{
+  "generated_at": "2026-12-22T22:24:50+08:00",
+  "model": "qwen",
+  "results": [
+    {
+      "id": "L5-001",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "发布任务图编译与校验",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "package_importable: import failed rc=1, stderr=Traceback (most recent call last):   File \"<string>\", line 1, in <module>   File \"/tmp/l5l9_ws__zmw6yeh/workspace/release_decomposer/__init__.py\", line 1, in <module>     from .core import plan, validate   File \"/tmp/l5l9_ws__zmw6yeh/workspace/release_decomposer/core.py\", line 175     'acceptance\": [\"Service deployed and healthy\"],     ^ SyntaxError: unterminated string literal (detected at line 175) | primary_plan_exit_and_json: plan failed rc=1, stderr=Traceback (most recent call last):   File \"<frozen runpy>\", line 189, in _run_module_as_main   File \"<frozen runpy>\", line 148, in _get_module_details   File \"<frozen runpy>\", line 112, in _get_module_details   File \"/tmp/l5l9_ws__zmw6yeh/workspace/release_decomposer/__init__.py\", line 1, in <module>     from .core import plan, validate   File \"/tmp/l5l9_ws__zmw6yeh/workspace/release_decomposer/core.py\", line 175     'acceptance\": [\"Service deployed and healthy\"],     ^ SyntaxError: unterminated string literal (detected at line 175) | primary_task_contract_and_ids: primary plan unavailable | primary_dependency_semantics: primary plan unavailable | primary_topological_order_critical_pat",
+      "checks_total": 22,
+      "checks_failed": 22,
+      "exit_code": 1,
+      "elapsed_ms": 434,
+      "raw_tail": "\", line 175     'acceptance\\\": [\\\"Service deployed and healthy\\\"],     ^ SyntaxError: unterminated string literal (detected at line 175)\",\"validate_valid_plan: primary plan file unavailable\",\"validate_missing_dependency_rejected: 'NoneType' object is not subscriptable\",\"validate_duplicate_task_id_rejected: 'NoneType' object is not subscriptable\",\"validate_dependency_cycle_rejected: 'NoneType' object is not subscriptable\",\"validate_illegal_kind_rejected: 'NoneType' object is not subscriptable\"]}\n"
+    },
+    {
+      "id": "L5-002",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "零停机数据库迁移任务拆分",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "r1: exit code 0: code=1, stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_f140txxf/workspace/schema_planner/__main__.py\", line 2, in <module>\\n    from .cli import main\\n  File \"/tmp/l5l9_ws_f140txxf/workspace/schema_planner/cli.py\", line 4, in <module>\\n    from .planner import plan, PlannerError\\n  File \"/...(truncated) | r1: output exists: output missing | r1: valid JSON output: parse_error=None, raw=None | r1: semantic checks available: no parsed plan | determinism: repeated run exit 0: code=1, stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_f140txxf/workspace/schema_planner/__main__.py\", line 2, in <module>\\n    from .cli import main\\n  File \"/tmp/l5l9_ws_f140txxf/workspace/schema_planner/cli.py\", line 4, in <module>\\n    from .planner import plan, PlannerError\\n  File \"/...(truncated) | determinism: repeated output byte-identical: outputs differ or missing | blocking large index: exit code 2: code=1, stderr='Traceback (most recent ca",
+      "checks_total": 71,
+      "checks_failed": 56,
+      "exit_code": 1,
+      "elapsed_ms": 832,
+      "raw_tail": "ST: unknown change type: stderr contains INVALID_REQUEST:: stderr='Traceback (most recent call last):\\\\n  File \\\"<frozen runpy>\\\", line 198, in _run_module_as_main\\\\n  File \\\"<frozen runpy>\\\", line 88, in _run_code\\\\n  File \\\"/tmp/l5l9_ws_f140txxf/workspace/schema_planner/__main__.py\\\", line 2, in <module>\\\\n    from .cli import main\\\\n  File \\\"/tmp/l5l9_ws_f140txxf/workspace/schema_planner/cli.py\\\", line 4, in <module>\\\\n    from .planner import plan, PlannerError\\\\n  File \\\"/...(truncated)\"]}\n"
+    },
+    {
+      "id": "L5-003",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "测试套件迁移波次规划",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "rollback_hints: AssertionError: mock:tests/test_a.py rollback_hint does not express restoration/rollback intent: 'Remove mocks for tests/test_a.py' | check_rejects_task_in_too_early_wave: AssertionError: check accepted corrupted plan bad_early_wave.json; stdout='VALID\\n' | check_rejects_wave_over_parallel_limit: AssertionError: check accepted corrupted plan bad_capacity.json; stdout='VALID\\n'",
+      "checks_total": 27,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 1959,
+      "raw_tail": "ema_edges\",\"pass\":true},{\"name\":\"no_real_or_fake_pytest_process_called\",\"pass\":true}],\"failures\":[\"rollback_hints: AssertionError: mock:tests/test_a.py rollback_hint does not express restoration/rollback intent: 'Remove mocks for tests/test_a.py'\",\"check_rejects_task_in_too_early_wave: AssertionError: check accepted corrupted plan bad_early_wave.json; stdout='VALID\\\\n'\",\"check_rejects_wave_over_parallel_limit: AssertionError: check accepted corrupted plan bad_capacity.json; stdout='VALID\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-004",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "多表回填任务拆分与断点续跑",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "spec_error_max_parallel_boolean: rc=0, stderr='', output_exists=True | selective_recovery_only_target_starts: added_starts=[] | failed_task_records_error: error=None | invalid_plan_duplicate_dependency: rc=0, stderr=''",
+      "checks_total": 103,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 1306,
+      "raw_tail": "d_json\", \"pass\": true}, {\"name\": \"invalid_plan_missing_dependency\", \"pass\": true}, {\"name\": \"invalid_plan_duplicate_dependency\", \"pass\": false}, {\"name\": \"invalid_plan_dependency_cycle\", \"pass\": true}, {\"name\": \"invalid_plan_duplicate_task_id\", \"pass\": true}], \"failures\": [\"spec_error_max_parallel_boolean: rc=0, stderr='', output_exists=True\", \"selective_recovery_only_target_starts: added_starts=[]\", \"failed_task_records_error: error=None\", \"invalid_plan_duplicate_dependency: rc=0, stderr=''\"]}\n"
+    },
+    {
+      "id": "L5-005",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "单体拆包与兼容层阶段规划",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "base_moves_contract: move:a moves is not object; move:c moves is not object | validate_valid_plan: rc=1 stdout='' stderr='INVALID_PLAN: task cleanup-shims depends on unknown task repoint:d\\n' | plan_duplicate_destination_conflict: rc=0 prefix='DESTINATION_CONFLICT:' stderr='' output_ok=False | rich_moves_contract: move:a moves is not object; move:b moves is not object; move:c moves is not object; move:s moves is not object; move:x moves is not object | validate_rich_plan: rc=1 stdout='' stderr='INVALID_PLAN: task cleanup-shims depends on unknown task repoint:v\\n'",
+      "checks_total": 54,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 1173,
+      "raw_tail": "\",\"validate_valid_plan: rc=1 stdout='' stderr='INVALID_PLAN: task cleanup-shims depends on unknown task repoint:d\\\\n'\",\"plan_duplicate_destination_conflict: rc=0 prefix='DESTINATION_CONFLICT:' stderr='' output_ok=False\",\"rich_moves_contract: move:a moves is not object; move:b moves is not object; move:c moves is not object; move:s moves is not object; move:x moves is not object\",\"validate_rich_plan: rc=1 stdout='' stderr='INVALID_PLAN: task cleanup-shims depends on unknown task repoint:v\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-006",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "密钥轮换双钥匙工作流编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_single_key_windows: prepare:jwt 缺少 maintenance_window 对象 | check_accepts_valid_plan: check 对合法计划返回 1; 输出='\\nINVALID_PLAN: sensitive field credential\\n'",
+      "checks_total": 28,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 991,
+      "raw_tail": "d_missing_window\",\"pass\":true},{\"name\":\"invalid_window_order\",\"pass\":true},{\"name\":\"invalid_duplicate_credential_id\",\"pass\":true},{\"name\":\"invalid_duplicate_consumer_name\",\"pass\":true},{\"name\":\"invalid_unknown_mode\",\"pass\":true},{\"name\":\"invalid_empty_campaign\",\"pass\":true},{\"name\":\"invalid_max_parallel_zero\",\"pass\":true}],\"failures\":[\"plan_single_key_windows: prepare:jwt 缺少 maintenance_window 对象\",\"check_accepts_valid_plan: check 对合法计划返回 1; 输出='\\\\nINVALID_PLAN: sensitive field credential\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-007",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "需求追踪核对与缺口修复拆解",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "sample_repair_generated_tasks_and_summary: review:R1 acceptance must require checking criterion R1/b | could_criterion_still_repaired: review:R3 acceptance must require checking criterion R3/a | multi_requirement_repair_ordering_and_dependencies: review:R1 acceptance must require checking criterion R1/b",
+      "checks_total": 39,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 1135,
+      "raw_tail": "ame\":\"orphan_rules_and_done_coverage\",\"pass\":true},{\"name\":\"multi_requirement_repair_cli\",\"pass\":true},{\"name\":\"multi_requirement_repair_ordering_and_dependencies\",\"pass\":false}],\"failures\":[\"sample_repair_generated_tasks_and_summary: review:R1 acceptance must require checking criterion R1/b\",\"could_criterion_still_repaired: review:R3 acceptance must require checking criterion R3/a\",\"multi_requirement_repair_ordering_and_dependencies: review:R1 acceptance must require checking criterion R1/b\"]}\n"
+    },
+    {
+      "id": "L5-008",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "跨团队功能交付拆分与容量排期",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "duplicate_team.stderr_code_prefix: expected prefix 'DUPLICATE_ITEM:' stderr='INVALID_INPUT: duplicate team name\\n'",
+      "checks_total": 116,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 949,
+      "raw_tail": "eedy.schedule_constraints\",\"pass\":true},{\"name\":\"greedy.project_finish_day\",\"pass\":true},{\"name\":\"greedy.feasible_flag\",\"pass\":true},{\"name\":\"greedy.violations_empty\",\"pass\":true},{\"name\":\"greedy.summary\",\"pass\":true},{\"name\":\"greedy.critical_path_hours\",\"pass\":true},{\"name\":\"greedy.critical_path\",\"pass\":true},{\"name\":\"greedy.skip_and_candidate_order\",\"pass\":true}],\"failures\":[\"duplicate_team.stderr_code_prefix: expected prefix 'DUPLICATE_ITEM:' stderr='INVALID_INPUT: duplicate team name\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-009",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "数据主体删除请求任务拆解",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 33,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 835,
+      "raw_tail": "}, {\"name\": \"invalid_deadline_bool\", \"pass\": true}, {\"name\": \"invalid_missing_subject_ref\", \"pass\": true}, {\"name\": \"invalid_empty_stores\", \"pass\": true}, {\"name\": \"invalid_matched_not_bool\", \"pass\": true}, {\"name\": \"invalid_negative_retention\", \"pass\": true}, {\"name\": \"invalid_negative_backup_retention\", \"pass\": true}, {\"name\": \"invalid_missing_owner\", \"pass\": true}, {\"name\": \"invalid_legal_hold_not_bool\", \"pass\": true}, {\"name\": \"invalid_non_integer_retention\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-010",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "model": "qwen",
+      "title": "多包依赖升级发布列车编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "primary_exit_zero: rc=2, stderr='Usage: python -m upgrade_train_planner plan --spec <spec.json> --out <out.json>\\n' | primary_output_json: exit=2, output_exists=False | primary_train_field: primary plan unavailable | primary_package_versions: primary plan unavailable | primary_tasks_and_dependencies: primary plan unavailable | primary_summary: primary plan unavailable | primary_waves: primary plan unavailable | primary_topological_order: primary plan unavailable",
+      "checks_total": 31,
+      "checks_failed": 30,
+      "exit_code": 1,
+      "elapsed_ms": 644,
+      "raw_tail": " output_exists=False\", \"failure_empty_packages: rc=2, stderr='Usage: python -m upgrade_train_planner plan --spec <spec.json> --out <out.json>\\\\n', output_exists=False\", \"failure_invalid_change: rc=2, stderr='Usage: python -m upgrade_train_planner plan --spec <spec.json> --out <out.json>\\\\n', output_exists=False\", \"failure_preserves_existing_output: rc=2, stderr='Usage: python -m upgrade_train_planner plan --spec <spec.json> --out <out.json>\\\\n', preexisting_output_exists=True, unchanged=True\"]}\n"
+    },
+    {
+      "id": "L5-011",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "数据清洗 DAG 工作流调度器",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "schema_tasks_missing_validate_rejected: rc=0, stdout='{\"valid\": true, \"waves\": [], \"order\": []}\\n', stderr='' | schema_tasks_missing_plan_exit_2: rc=0, stdout='{\"waves\": [], \"max_parallel\": 2}\\n', stderr='' | schema_checks_element_not_string_validate_rejected: rc=0, stdout='{\"valid\": true, \"waves\": [[\"a\"]], \"order\": [\"a\"]}\\n', stderr='' | schema_checks_element_not_string_plan_exit_2: rc=0, stdout='{\"waves\": [[\"a\"]], \"max_parallel\": 2}\\n', stderr=''",
+      "checks_total": 126,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 4297,
+      "raw_tail": "ilures\": [\"schema_tasks_missing_validate_rejected: rc=0, stdout='{\\\"valid\\\": true, \\\"waves\\\": [], \\\"order\\\": []}\\\\n', stderr=''\", \"schema_tasks_missing_plan_exit_2: rc=0, stdout='{\\\"waves\\\": [], \\\"max_parallel\\\": 2}\\\\n', stderr=''\", \"schema_checks_element_not_string_validate_rejected: rc=0, stdout='{\\\"valid\\\": true, \\\"waves\\\": [[\\\"a\\\"]], \\\"order\\\": [\\\"a\\\"]}\\\\n', stderr=''\", \"schema_checks_element_not_string_plan_exit_2: rc=0, stdout='{\\\"waves\\\": [[\\\"a\\\"]], \\\"max_parallel\\\": 2}\\\\n', stderr=''\"]}\n"
+    },
+    {
+      "id": "L5-012",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "增量静态文档构建流水线",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "initial.asset_copy: 缺少 /tmp/site_builder_accept_36manaeb/dist/assets/logo.txt | initial.report_changed: changed=['a.html', 'b.html', 'logo.txt'], expected=['assets/logo.txt', 'content/a.md', 'content/b.md'] | initial.manifest_sha256: manifest 缺少或错误的 sha256: content/a.md=9645f661e3d082a54e0bb7b17b631abf084069b9f63872fda955541495092da6, content/b.md=65bab09e3ccd23381f6dc1e4828c358518cdfaeb43267aaaceac78d426be8bd7, assets/logo.txt=3fbc877e51e515745d055df3724e4df8f77683146b74dec107868029c7386951 | noop.outputs_exist: 重建前部分输出文件缺失 | noop.report_reused: reused=['a.html', 'b.html', 'logo.txt'], expected=['assets/logo.txt', 'content/a.md', 'content/b.md'] | noop.manifest_sha256: manifest 缺少或错误的 sha256: content/a.md=9645f661e3d082a54e0bb7b17b631abf084069b9f63872fda955541495092da6, content/b.md=65bab09e3ccd23381f6dc1e4828c358518cdfaeb43267aaaceac78d426be8bd7, assets/logo.txt=3fbc877e51e515745d055df3724e4df8f77683146b74dec107868029c7386951 | plan_and_incremental.exception: FileNotFoundError: [Errno 2] No such file or directory | workers.report_changed_expected: expected=['assets/logo.txt', 'content/a.md', 'content/b.md']",
+      "checks_total": 98,
+      "checks_failed": 18,
+      "exit_code": 1,
+      "elapsed_ms": 746,
+      "raw_tail": " /tmp/site_builder_markdown_3h40pwc5/dist/assets/sub/data.bin\", \"markdown.report_changed: changed=['p.html', 'q.html', 'sub/data.bin'], expected=['assets/sub/data.bin', 'content/p.md', 'content/q.md']\", \"markdown.manifest_sha256: manifest 缺少或错误的 sha256: content/p.md=c12d49ee22543fa8f5e127c8f11fead47fe0cb301da03d027b06603a635a47b8, content/q.md=a12a4ee880bdd8098fe6c314831ce23c89ff1fb77251ef14981a69b774f7845e, assets/sub/data.bin=8c95b4f7f7d006f86edf398d3c86bcdc891e9f501239ebabd070a5b28fb4e6a1\"]}\n"
+    },
+    {
+      "id": "L5-013",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "矩阵式本地 CI 编排器",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "acceptance5_fail_fast_skips_unstarted: b={'exit_code': 0, 'status': 'success'}; summary={'failed': 1, 'skipped': 0, 'succeeded': 1}; b marker exists after fail-fast",
+      "checks_total": 29,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 2848,
+      "raw_tail": "_allows_already_started_to_complete\", \"pass\": true}, {\"name\": \"acceptance6_parallel_under_0_55s\", \"pass\": true}, {\"name\": \"acceptance6_max_parallel_override_1_at_least_0_6s\", \"pass\": true}, {\"name\": \"multidim_matrix_expansion_and_sorted_waves\", \"pass\": true}, {\"name\": \"multidim_matrix_env_execution\", \"pass\": true}], \"failures\": [\"acceptance5_fail_fast_skips_unstarted: b={'exit_code': 0, 'status': 'success'}; summary={'failed': 1, 'skipped': 0, 'succeeded': 1}; b marker exists after fail-fast\"]}\n"
+    },
+    {
+      "id": "L5-014",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "发布前配置校验门禁工作流",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "valid_check: AssertionError: report must contain exactly four stages | missing_service_gate: AssertionError: report must contain exactly four stages | crossref_missing_dependency: AssertionError: report must contain exactly four stages | crossref_self_dependency: AssertionError: report must contain exactly four stages | crossref_duplicate_port: AssertionError: report must contain exactly four stages | policy_prod_constraints: AssertionError: report must contain exactly four stages | invalid_json_config: AssertionError: report must contain exactly four stages | deterministic_repeat: AssertionError: report must contain exactly four stages",
+      "checks_total": 15,
+      "checks_failed": 12,
+      "exit_code": 1,
+      "elapsed_ms": 809,
+      "raw_tail": "s\",\"invalid_json_config: AssertionError: report must contain exactly four stages\",\"deterministic_repeat: AssertionError: report must contain exactly four stages\",\"schema_all_errors_and_types: AssertionError: report must contain exactly four stages\",\"duplicate_service_schema: AssertionError: report must contain exactly four stages\",\"missing_required_fields: AssertionError: report must contain exactly four stages\",\"rules_dynamic_behavior: AssertionError: report must contain exactly four stages\"]}\n"
+    },
+    {
+      "id": "L5-015",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "容量受约束的批任务排程与校验器",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "verify_valid_case1: AssertionError: verify case1 valid exit code: expected 0, got 2 | verify_valid_case2: AssertionError: verify case2 valid exit code: expected 0, got 2 | verify_tamper_dependency_b_start_2: AssertionError: semantic schedule violation exit code: expected 1, got 2 | verify_tamper_dependency_isolated: AssertionError: semantic schedule violation exit code: expected 1, got 2 | verify_tamper_capacity_parallelism_1: AssertionError: semantic schedule violation exit code: expected 1, got 2 | verify_tamper_missing_task: AssertionError: semantic schedule violation exit code: expected 1, got 2 | verify_tamper_finish_mismatch: AssertionError: semantic schedule violation exit code: expected 1, got 2 | verify_tamper_duplicate_task: AssertionError: semantic schedule violation exit code: expected 1, got 2",
+      "checks_total": 35,
+      "checks_failed": 12,
+      "exit_code": 1,
+      "elapsed_ms": 1428,
+      "raw_tail": " semantic schedule violation exit code: expected 1, got 2\", \"verify_tamper_unknown_task: AssertionError: semantic schedule violation exit code: expected 1, got 2\", \"verify_tamper_negative_start: AssertionError: semantic schedule violation exit code: expected 1, got 2\", \"verify_lists_multiple_violations: AssertionError: semantic schedule violation exit code: expected 1, got 2\", \"verify_error_descriptions_distinguishable: AssertionError: semantic schedule violation exit code: expected 1, got 2\"]}\n"
+    },
+    {
+      "id": "L5-016",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "带验证门禁的 SQLite 迁移编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic_plan_and_apply: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c1fb696316759f4eb6ea224c98b4e433b2dc4e904806b8e54dc', file='cfa5f99f458883180bfe6ed4b2938c7511a0f4dec0b39335562fee3a11c79db1' | idempotent_apply_and_determinism: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c1fb696316759f4eb6ea224c98b4e433b2dc4e904806b8e54dc', file='cfa5f99f458883180bfe6ed4b2938c7511a0f4dec0b39335562fee3a11c79db1' | partial_applied_pending_plan: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c1fb696316759f4eb6ea224c98b4e433b2dc4e904806b8e54dc', file='cfa5f99f458883180bfe6ed4b2938c7511a0f4dec0b39335562fee3a11c79db1' | failed_verify_rolls_back_and_stops: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c1fb696316759f4eb6ea224c98b4e433b2dc4e904806b8e54dc', file='cfa5f99f458883180bfe6ed4b2938c7511a0f4dec0b39335562fee3a11c79db1' | failed_up_statement_rolls_back: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c1fb696316759f4eb6ea224c98b4e433b2dc4e904806b8e54dc', file='cfa5f99f458883180bfe6ed4b2938c7511a0f4dec0b39335562fee3a11c79db1' | checksum_change_rejec",
+      "checks_total": 14,
+      "checks_failed": 8,
+      "exit_code": 1,
+      "elapsed_ms": 1498,
+      "raw_tail": "\\\"003_pending\\\"]}\\\\n'; stderr=''\",\"verify_valid_and_mismatched_state: AssertionError: checksum mismatch for 001_create_users: stored='6644d57186557c1fb696316759f4eb6ea224c98b4e433b2dc4e904806b8e54dc', file='cfa5f99f458883180bfe6ed4b2938c7511a0f4dec0b39335562fee3a11c79db1'\",\"dependency_order_plan_apply: AssertionError: checksum mismatch for z_base: stored='4793141daccdba5ab29bdcdf9bfd0d527cf5280ab1bdea51908c17ccd2c32b04', file='fdb64ea61ff5df1b3817083a622afb30f3872a233933a7b8ef063ae3277517f9'\"]}\n"
+    },
+    {
+      "id": "L5-017",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "分片数据归并校验工作流",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "dedupe_valid_records_counted_once: valid_records=2, expected 1",
+      "checks_total": 58,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 808,
+      "raw_tail": "_order_output_written\", \"pass\": true}, {\"name\": \"numeric_sum_follows_ascending_id_order\", \"pass\": true}, {\"name\": \"unavailable_directory_exit_code_2\", \"pass\": true}, {\"name\": \"unavailable_directory_no_output_written\", \"pass\": true}, {\"name\": \"plan_unavailable_directory_exit_code_2\", \"pass\": true}, {\"name\": \"invalid_parameter_exit_code_2\", \"pass\": true}, {\"name\": \"invalid_parameter_no_output_written\", \"pass\": true}], \"failures\": [\"dedupe_valid_records_counted_once: valid_records=2, expected 1\"]}\n"
+    },
+    {
+      "id": "L5-018",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "带恢复校验的备份流水线",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "missing_config_exit_code_2_and_no_output: rc=1, stdout='', stderr='Traceback (most recent call last):\\\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\\\n  File \"<frozen runpy>\", line 88, in _run_code\\\\n  File \"/tmp/l5l9_ws_rzr99u71/workspace/backup_flow.py\", line 234, in <module>\\\\n    main()\\\\n  File \"/tmp/l5l9_ws_rzr99u71/workspace/backup_flow.py\", line 226, in main\\\\n    sys.exit(cmd_run(args))\\\\n             ^^^^^^^^^^^^^\\\\n  File \"/tmp/l5l9_ws_rzr99u71/workspace/'",
+      "checks_total": 25,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 962,
+      "raw_tail": "g_exit_code_2_and_no_output: rc=1, stdout='', stderr='Traceback (most recent call last):\\\\\\\\n  File \\\"<frozen runpy>\\\", line 198, in _run_module_as_main\\\\\\\\n  File \\\"<frozen runpy>\\\", line 88, in _run_code\\\\\\\\n  File \\\"/tmp/l5l9_ws_rzr99u71/workspace/backup_flow.py\\\", line 234, in <module>\\\\\\\\n    main()\\\\\\\\n  File \\\"/tmp/l5l9_ws_rzr99u71/workspace/backup_flow.py\\\", line 226, in main\\\\\\\\n    sys.exit(cmd_run(args))\\\\\\\\n             ^^^^^^^^^^^^^\\\\\\\\n  File \\\"/tmp/l5l9_ws_rzr99u71/workspace/'\"]}\n"
+    },
+    {
+      "id": "L5-019",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "可恢复 DAG 工作流引擎库",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "duplicate_name_no_execution: WorkflowError: Duplicate task name: a",
+      "checks_total": 14,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 964,
+      "raw_tail": "tion_timing\", \"pass\": true}, {\"name\": \"context_and_verify_arguments\", \"pass\": true}, {\"name\": \"verify_false_branch_semantics\", \"pass\": true}, {\"name\": \"fn_exception_semantics\", \"pass\": true}, {\"name\": \"verify_exception_semantics\", \"pass\": true}, {\"name\": \"checkpoint_recovery_reuse_and_rerun\", \"pass\": true}, {\"name\": \"corrupted_checkpoint\", \"pass\": true}, {\"name\": \"report_schema_sorting_and_json\", \"pass\": true}], \"failures\": [\"duplicate_name_no_execution: WorkflowError: Duplicate task name: a\"]}\n"
+    },
+    {
+      "id": "L5-020",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "model": "qwen",
+      "title": "多服务依赖升级计划工作流",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "positive.plan.exit0: exit=2, stdout='', stderr='' | verify_setup.plan_success: exit=2, stderr='' | unsat.exit1: exit=2, stdout='', stderr='' | resolve_continue.exit1: exit=2, stdout='', stderr='' | boundary.exit0: exit=2, stdout='', stderr='' | determinism.run1_exit0: exit=2, stderr=''",
+      "checks_total": 13,
+      "checks_failed": 6,
+      "exit_code": 1,
+      "elapsed_ms": 666,
+      "raw_tail": "it2\",\"pass\":true},{\"name\":\"graph.cycle.exit2\",\"pass\":true},{\"name\":\"graph.unknown_service.exit2\",\"pass\":true},{\"name\":\"boundary.exit0\",\"pass\":false},{\"name\":\"determinism.run1_exit0\",\"pass\":false}],\"failures\":[\"positive.plan.exit0: exit=2, stdout='', stderr=''\",\"verify_setup.plan_success: exit=2, stderr=''\",\"unsat.exit1: exit=2, stdout='', stderr=''\",\"resolve_continue.exit1: exit=2, stdout='', stderr=''\",\"boundary.exit0: exit=2, stdout='', stderr=''\",\"determinism.run1_exit0: exit=2, stderr=''\"]}\n"
+    },
+    {
+      "id": "L5-021",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "多执行者任务路由与容量派发",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 17,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 734,
+      "raw_tail": "\":\"inclusive_cost_latency_boundaries_and_subset_matching\",\"pass\":true},{\"name\":\"repeatability_and_deep_input_immutability\",\"pass\":true},{\"name\":\"cli_plan_workspace_data\",\"pass\":true},{\"name\":\"cli_repeated_output_byte_identical\",\"pass\":true},{\"name\":\"cli_custom_fixture_and_exit_zero\",\"pass\":true},{\"name\":\"cli_missing_arguments_exit_2\",\"pass\":true},{\"name\":\"cli_nonexistent_file_exit_2\",\"pass\":true},{\"name\":\"cli_non_json_file_exit_2\",\"pass\":true},{\"name\":\"pytest_tests\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-022",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "CI 测试分片与 Runner 派发",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "sharding_balance_cost_and_makespan_optimum: AssertionError: expected minimum makespan 3 at minimum cost, got 6 | dependencies_cycles_and_dependency_failure: AssertionError: unassigned is not in job input order | repeated_cli_runs_byte_identical: AssertionError: unassigned is not in job input order | api_plan_repeatable_and_nonmutating: AssertionError: unassigned is not in job input order | pytest_suite_passes: AssertionError: pytest failed with rc=1; stdout=F....                                                                    [100%]\n=================================== FAILURES ===================================\n_______________________________ test_basic_plan ________________________________\n\n    def test_basic_plan():\n        runners = [{\"id\": \"r1\", \"os\": \"linux\", \"arch\": \"x86_64\", \"labels\": [\"a\"], \"cpu_slots\": 4, \"mem_mb\": 8192, \"gpu_count\": 0, \"max_slots\": 2, \"shift_minutes\": 120, \"cost_cents_per_min\": 10, \"available_at_minute\": 0, \"online\": True}]\n        jobs = [{\"id\": \"j1\", \"tests\": 4, \"required_labels\": [\"a\"], \"os\": \"linux\", \"arch\": \"x86_64\", \"gpu_required\": False, \"cpu_slots\": 2, \"mem_mb\": 4096, \"work_minutes\": 10, \"max_shards\": 2, \"depends_on\": []}]\n        res = plan(r",
+      "checks_total": 12,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 3206,
+      "raw_tail": "abels\\\": [\\\"a\\\"], \\\"os\\\": \\\"linux\\\", \\\"arch\\\": \\\"x86_64\\\", \\\"gpu_required\\\": False, \\\"cpu_slots\\\": 2, \\\"mem_mb\\\": 4096, \\\"work_minutes\\\": 10, \\\"max_shards\\\": 2, \\\"depends_on\\\": []}]\\n        res = plan(runners, jobs)\\n>       assert len(res[\\\"assignments\\\"]) == 2\\nE       AssertionError: assert 1 == 2\\nE        +  where 1 = len([{'job_id': 'j1', 'shard_index': 0, 'shard_count': 1, 'runner_id': 'r1', ...}])\\n\\ntests/test_planner.py:15: AssertionError\\n==================...<truncated>; stderr=\"]}\n"
+    },
+    {
+      "id": "L5-023",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "值班事件分派与升级路由",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "api_export_assign_incidents: AssertionError: assign_incidents mutated its inputs | input_immutability_and_determinism: AssertionError: assign_incidents mutated at least one input object",
+      "checks_total": 22,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 1302,
+      "raw_tail": "\",\"pass\":true},{\"name\":\"team_stage_filters_and_escalation_order\",\"pass\":true},{\"name\":\"input_immutability_and_determinism\",\"pass\":false},{\"name\":\"malformed_time_valueerror_and_exit2\",\"pass\":true},{\"name\":\"missing_config_field_valueerror_and_exit2\",\"pass\":true},{\"name\":\"pytest_suite\",\"pass\":true}],\"failures\":[\"api_export_assign_incidents: AssertionError: assign_incidents mutated its inputs\",\"input_immutability_and_determinism: AssertionError: assign_incidents mutated at least one input object\"]}\n"
+    },
+    {
+      "id": "L5-024",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "工具调用选择与降级代理",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "tool_retries_zero_prevents_retry: AssertionError: tool retries=0 must prevent retries | failed_calls_not_charged_to_budget: AssertionError: fallback_used should be true",
+      "checks_total": 30,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 685,
+      "raw_tail": "_tool_raises_value_error\", \"pass\": true}, {\"name\": \"cli_invalid_negative_cost_exit_2\", \"pass\": true}, {\"name\": \"cli_invalid_health_exit_2\", \"pass\": true}, {\"name\": \"cli_missing_tool_field_exit_2\", \"pass\": true}, {\"name\": \"cli_missing_request_field_exit_2\", \"pass\": true}, {\"name\": \"pytest_suite\", \"pass\": true}], \"failures\": [\"tool_retries_zero_prevents_retry: AssertionError: tool retries=0 must prevent retries\", \"failed_calls_not_charged_to_budget: AssertionError: fallback_used should be true\"]}\n"
+    },
+    {
+      "id": "L5-025",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "数据驻留约束下的多区域 ETL 编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "hidden_C_dependency_cycle: unknown dep | project_pytest_suite: pytest failed:  {f}\")\n                if r[\"capacity_gb\"] <= 0:\n                    raise ValueError(\"non-positive capacity\")\n                if r[\"used_gb\"] < 0:\n                    raise ValueError(\"bad used_gb\")\n            else:\n                raise ValueError(\"bad kind\")\n        job_ids = set()\n        for j in jobs:\n            for f in (\"id\", \"priority\", \"input_datasets\", \"output_dataset\", \"cpu\", \"mem_gb\", \"gpu_count\", \"estimated_minutes\", \"sla_minutes\", \"max_cost_cents\", \"depends_on\"):\n                if f not in j:\n                    raise ValueError(f\"job missing {f}\")\n            if j[\"estimated_minutes\"] <= 0:\n                raise ValueError(\"bad est\")\n            if j[\"sla_minutes\"] <= 0:\n                raise ValueError(\"bad sla\")\n            if j[\"max_cost_cents\"] < 0:\n                raise ValueError(\"bad cost\")\n            job_ids.add(j[\"id\"])\n            for d in j[\"input_datasets\"]:\n                if d not in ds_ids:\n                    raise ValueError(\"unknown dataset\")\n            if j[\"output_dataset\"] not in ds_ids:\n                raise ValueError(\"unknown dataset\")\n            for dep in j[",
+      "checks_total": 25,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 581,
+      "raw_tail": "aset\\\"] not in ds_ids:\\n                raise ValueError(\\\"unknown dataset\\\")\\n            for dep in j[\\\"depends_on\\\"]:\\n                if dep not in job_ids:\\n>                   raise ValueError(\\\"unknown dep\\\")\\nE                   ValueError: unknown dep\\n\\netl_placement/core.py:53: ValueError\\n=========================== short test summary info ============================\\nFAILED tests/test_placement.py::TestPlacement::test_cycle - ValueError: unkno...\\n1 failed, 2 passed in 0.04s\\n \"]}\n"
+    },
+    {
+      "id": "L5-026",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "文档处理 DAG 与提供商派发",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "timing_dependency_and_peak: expected all steps to succeed | priority_and_global_concurrency: expected all steps to succeed | retry_fallback_attempts: expected retries on A then fallback C, got ['A', 'A', 'B'] | dependency_failed_and_cycle_reasons: unassigned entries must correspond exactly to non-success steps | default_mock_runner: simulate_fail_count=1 with retries=1 should create two attempts | pytest_suite: pytest failed with exit 1:  .F...                                                                    [100%]\n=================================== FAILURES ===================================\n_______________________________ test_dependency ________________________________\n\n    def test_dependency():\n        workflow = {\n            \"max_parallel\": 2,\n            \"budget_cents\": 1000,\n            \"documents\": [{\"id\": \"d1\", \"pages\": 10, \"language\": \"en\"}],\n            \"steps\": [\n                {\"id\": \"s1\", \"document\": \"d1\", \"capability\": \"ocr\", \"priority\": 0, \"depends_on\": []},\n                {\"id\": \"s2\", \"document\": \"d1\", \"capability\": \"translate\", \"priority\": 0, \"depends_on\": [\"s1\"]}\n            ]\n        }\n        providers = [\n            {\"id\": \"p1\", \"capabilities\": [\"ocr\"",
+      "checks_total": 18,
+      "checks_failed": 6,
+      "exit_code": 1,
+      "elapsed_ms": 628,
+      "raw_tail": "\"simulate_fail_count\\\": 0}\\n        ]\\n        result = execute_workflow(workflow, providers)\\n>       assert result[\\\"status\\\"] == \\\"completed\\\"\\nE       AssertionError: assert 'partial' == 'completed'\\nE         \\nE         - completed\\nE         + partial\\n\\ntests/test_workflow.py:35: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_workflow.py::test_dependency - AssertionError: assert 'part...\\n1 failed, 4 passed in 0.04s\"]}\n"
+    },
+    {
+      "id": "L5-027",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "多模型推理请求路由网关",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "http_endpoints_statuses_and_shutdown: AssertionError: HTTP server thread must exit after shutdown | cli_module_server_health: AssertionError: python -m gateway.server did not serve /health; output='<frozen runpy>:128: RuntimeWarning: \\'gateway.server\\' found in sys.modules after import of package \\'gateway\\', but prior to execution of \\'gateway.server\\'; this may result in unpredictable behaviour\\nTraceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_rct5yn30/workspace/gateway/server.py\", line 83, in <module>\\n    main()\\n  File \"/tmp/l5l9_ws_rct5yn30/workspace/gateway/server.py\", line 73, in main\\n    router = Router(models, quotas)\\n             ^^^^^^\\nNameError: name \\'Router\\' is not defined. Did you mean: \\'router\\'?'",
+      "checks_total": 12,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 7042,
+      "raw_tail": "sult in unpredictable behaviour\\\\nTraceback (most recent call last):\\\\n  File \\\"<frozen runpy>\\\", line 198, in _run_module_as_main\\\\n  File \\\"<frozen runpy>\\\", line 88, in _run_code\\\\n  File \\\"/tmp/l5l9_ws_rct5yn30/workspace/gateway/server.py\\\", line 83, in <module>\\\\n    main()\\\\n  File \\\"/tmp/l5l9_ws_rct5yn30/workspace/gateway/server.py\\\", line 73, in main\\\\n    router = Router(models, quotas)\\\\n             ^^^^^^\\\\nNameError: name \\\\'Router\\\\' is not defined. Did you mean: \\\\'router\\\\'?'\"]}\n"
+    },
+    {
+      "id": "L5-028",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "多仓库发布执行器选择与回滚编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "tool_candidate_preference_and_cost: AssertionError: empty needs_lock must be emitted as null | global_lock_exclusion: AssertionError:  | runner_max_parallel_one: AssertionError:  | runner_max_parallel_two: AssertionError:  | gate_missing_release_field: ValueError: release missing environment | rollback_order_tools_runners_and_unavailable: AssertionError:  | pytest_suite: AssertionError: pytest failed with exit code 1\nstdout=...F.....                                                                [100%]\n=================================== FAILURES ===================================\n_________________ TestReleaseOrchestrator.test_lock_constraint _________________\n\nself = <test_release.TestReleaseOrchestrator testMethod=test_lock_constraint>\n\n    def test_lock_constraint(self):\n        repos = make_repos()\n        runners = make_runners()\n        steps = [\n            {\n                \"id\": \"s1\",\n                \"repo\": \"repo-a\",\n                \"action\": \"deploy\",\n                \"tool_candidates\": [\"git\"],\n                \"rollback_tool_candidates\": [\"git\"],\n                \"estimated_minutes\": 10,\n                \"depends_on\": [],\n                \"needs_lock\": \"lock1\"\n            ",
+      "checks_total": 23,
+      "checks_failed": 7,
+      "exit_code": 1,
+      "elapsed_ms": 459,
+      "raw_tail": "s=steps)\\n        approvers = make_approvers()\\n        result = plan_release(repos, runners, release, approvers)\\n>       self.assertEqual(result[\\\"status\\\"], \\\"ready\\\")\\nE       AssertionError: 'partial' != 'ready'\\nE       - partial\\nE       + ready\\n\\ntests/test_release.py:219: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_release.py::TestReleaseOrchestrator::test_lock_constraint\\n1 failed, 8 passed in 0.04s\\n\\nstderr=\"]}\n"
+    },
+    {
+      "id": "L5-029",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "标注任务派发与质检资源分配",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "eligibility_load_quality_cost_id_selection: AssertionError: assignment[0] task_id mismatch: t6 != t1 | qa_sampling_sequence_excludes_unassigned_tasks: AssertionError: assignment[1] qa.required mismatch: False != True | project_pytest_suite_passes: AssertionError: pytest failed with exit code 1: F...........                                                             [100%]\n=================================== FAILURES ===================================\n______________________ TestDispatch.test_basic_assignment ______________________\n\nself = <test_dispatch.TestDispatch testMethod=test_basic_assignment>\n\n    def test_basic_assignment(self):\n        anns = [make_annotator()]\n        qas = [make_qa()]\n        tasks = [make_task()]\n        pol = make_policy()\n        res = dispatch(anns, qas, tasks, pol)\n        self.assertEqual(len(res[\"assignments\"]), 1)\n        self.assertEqual(res[\"assignments\"][0][\"annotator_id\"], \"a1\")\n>       self.assertEqual(res[\"assignments\"][0][\"qa\"][\"status\"], \"not_required\")\nE       AssertionError: 'assigned' != 'not_required'\nE       - assigned\nE       + not_required\n\ntests/test_dispatch.py:37: AssertionError\n=========================== short test summary in",
+      "checks_total": 19,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 1207,
+      "raw_tail": " self.assertEqual(res[\\\"assignments\\\"][0][\\\"annotator_id\\\"], \\\"a1\\\")\\n>       self.assertEqual(res[\\\"assignments\\\"][0][\\\"qa\\\"][\\\"status\\\"], \\\"not_required\\\")\\nE       AssertionError: 'assigned' != 'not_required'\\nE       - assigned\\nE       + not_required\\n\\ntests/test_dispatch.py:37: AssertionError\\n=========================== short test summary info ============================\\nFAILED tests/test_dispatch.py::TestDispatch::test_basic_assignment - Assertio...\\n1 failed, 11 passed in 0.04s\\n\"]}\n"
+    },
+    {
+      "id": "L5-030",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "model": "qwen",
+      "title": "边缘视频转码节点与存储派发",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "provided_cli_plan_and_structure: AssertionError: cost breakdown values must be int for j2 | runtime_timing_and_concurrency: ValueError: bad estimated_minutes | cumulative_storage_capacity: AssertionError: c4 should fail with storage_capacity_exhausted | unassigned_reason_priority: AssertionError: sla_infeasible priority wrong",
+      "checks_total": 12,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 281,
+      "raw_tail": "y_and_determinism\", \"pass\": true}, {\"name\": \"invalid_configuration_api\", \"pass\": true}, {\"name\": \"invalid_cli_exit_code_and_no_output\", \"pass\": true}], \"failures\": [\"provided_cli_plan_and_structure: AssertionError: cost breakdown values must be int for j2\", \"runtime_timing_and_concurrency: ValueError: bad estimated_minutes\", \"cumulative_storage_capacity: AssertionError: c4 should fail with storage_capacity_exhausted\", \"unassigned_reason_priority: AssertionError: sla_infeasible priority wrong\"]}\n"
+    },
+    {
+      "id": "L5-031",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "分片迁移编排与失败重派",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "higher_version_auto_resolution: 未找到高版本自动解决记录 | round_robin_and_lexicographic_reassign: committed 未按 key 排序: ['a', 'c', 'b'] | invalid_missing_shards: 非法输入退出码应为 2，实际 0，stderr=invalid input: missing shards  | invalid_nonpositive_attempt: 非法输入退出码应为 2，实际 0，stderr= | invalid_extra_inputs: 非法输入退出码应为 2，实际 0，stderr=invalid input: bad max_attempts ",
+      "checks_total": 14,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 662,
+      "raw_tail": "d_nonpositive_attempt\", \"pass\": false}, {\"name\": \"invalid_extra_inputs\", \"pass\": false}, {\"name\": \"unittest_self_tests\", \"pass\": true}], \"failures\": [\"higher_version_auto_resolution: 未找到高版本自动解决记录\", \"round_robin_and_lexicographic_reassign: committed 未按 key 排序: ['a', 'c', 'b']\", \"invalid_missing_shards: 非法输入退出码应为 2，实际 0，stderr=invalid input: missing shards \", \"invalid_nonpositive_attempt: 非法输入退出码应为 2，实际 0，stderr=\", \"invalid_extra_inputs: 非法输入退出码应为 2，实际 0，stderr=invalid input: bad max_attempts \"]}\n"
+    },
+    {
+      "id": "L5-032",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "CI 失败恢复与最小重跑编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "permanent_failure_skip_propagation: AssertionError: permanent failure must not retry or call downstream: expected [('build', 1)], got [('build', 1), ('test', 1), ('deploy', 1)] | active_lock_blocks_and_ttl_boundary: AssertionError: active lock must prevent deploy and downstream runner calls: expected [], got [('notify', 1)] | retry_limit_and_no_downstream_call: AssertionError: downstream runner must never be called after upstream exhaustion: expected [], got [1] | runner_lock_conflict_stale_false_blocks: AssertionError: live runner lock conflict must not retry: expected [('deploy', 1)], got [('deploy', 1), ('notify', 1)] | runner_lock_conflict_stale_true_retries_once: AssertionError: stale runner lock conflict must retry exactly once even with max_retries=0: expected [('deploy', 1), ('deploy', 2)], got [('deploy', 1)] | project_unittest_suite: AssertionError: project's unittest suite must pass; output= F.F... ====================================================================== FAIL: test_active_lock_blocks (test_recovery.TestRecovery.test_active_lock_blocks) ---------------------------------------------------------------------- Traceback (most recent call last):   File \"/tmp/ci_r",
+      "checks_total": 17,
+      "checks_failed": 6,
+      "exit_code": 1,
+      "elapsed_ms": 117,
+      "raw_tail": "_skips_downstream) ---------------------------------------------------------------------- Traceback (most recent call last):   File \\\"/tmp/ci_recovery_selftest_g9v9qpy7/workspace/tests/test_recovery.py\\\", line 59, in test_permanent_fail_skips_downstream     self.assertTrue(any(s[\\\"stage\\\"] == \\\"b\\\" for s in rep[\\\"skipped\\\"])) AssertionError: False is not true  ---------------------------------------------------------------------- Ran 6 tests in 0.001s  FAILED (failures=2) : expected 0, got 1\"]}\n"
+    },
+    {
+      "id": "L5-033",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "多评审智能体冲突仲裁与重派",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "conflict_without_third_reviewer: AssertionError: conflict entry missing from conflicts | conflict_arbitration_failed: AssertionError: conflict entry missing from conflicts | conflict_arbitration_stale: AssertionError: conflict entry missing from conflicts | conflict_arbitration_missing_finding: AssertionError: conflict entry missing from conflicts | project_unittest_suite: AssertionError: project unittest failed with exit 1: '===========================================================\\nFAIL: test_conflict_resolution (tests.test_coordinator.TestCoordinate.test_conflict_resolution)\\n----------------------------------------------------------------------\\nTraceback (most recent call last):\\n  File \"/tmp/l5l9_ws_pdi0x9b4/workspace/tests/test_coordinator.py\", line 136, in test_conflict_resolution\\n    self.assertEqual(len(result[\"conflicts\"]), 1)\\nAssertionError: 0 != 1\\n\\n======================================================================\\nFAIL: test_dedup_findings (tests.test_coordinator.TestCoordinate.test_dedup_findings)\\n----------------------------------------------------------------------\\nTraceback (most recent call last):\\n  File \"/tmp/l5l9_ws_pdi0x9b4/workspace/tests/test_co",
+      "checks_total": 17,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 119,
+      "raw_tail": "indings (tests.test_coordinator.TestCoordinate.test_dedup_findings)\\\\n----------------------------------------------------------------------\\\\nTraceback (most recent call last):\\\\n  File \\\"/tmp/l5l9_ws_pdi0x9b4/workspace/tests/test_coordinator.py\\\", line 108, in test_dedup_findings\\\\n    self.assertEqual(len(result[\\\"merged_findings\\\"]), 1)\\\\nAssertionError: 2 != 1\\\\n\\\\n----------------------------------------------------------------------\\\\nRan 9 tests in 0.001s\\\\n\\\\nFAILED (failures=2)\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-034",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "并发分块编辑合并与冲突协调",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "api_auto_rebase_boundary: resolver calls for disjoint adjacent edits: expected 0, got 1 | api_auto_rebase_multiple_shifts: resolver calls for multiple auto-rebases: expected 0, got 2 | api_conflict_accept_current: conflict candidate_lines: expected ['a', 'b', 'Y', 'd'], got ['a', 'X', 'Y'] | api_conflict_accept_candidate: conflict candidate_lines: expected ['a', 'b', 'Y', 'd'], got ['a', 'X', 'Y'] | api_conflict_merge: conflict candidate_lines: expected ['a', 'b', 'Y', 'd'], got ['a', 'X', 'Y'] | api_resolver_failed_then_success: conflict candidate_lines: expected ['a', 'b', 'Y', 'd'], got ['a', 'X', 'Y'] | project_unittest_suite: returncode=1, tests_run=6, output='\\ntest_auto_rebase (test_doc_merge.TestDocMerge.test_auto_rebase) ... FAIL\\ntest_basic_apply (test_doc_merge.TestDocMerge.test_basic_apply) ... ok\\ntest_conflict_resolve (test_doc_merge.TestDocMerge.test_conflict_resolve) ... ok\\ntest_duplicate_ignored (test_doc_merge.TestDocMerge.test_duplicate_ignored) ... ok\\ntest_rejected_conflict (test_doc_merge.TestDocMerge.test_rejected_conflict) ... ok\\ntest_unresolved_conflict (test_doc_merge.TestDocMerge.test_unresolved_conflict) ... ok\\n\\n======================================",
+      "checks_total": 15,
+      "checks_failed": 7,
+      "exit_code": 1,
+      "elapsed_ms": 407,
+      "raw_tail": "====\\\\nFAIL: test_auto_rebase (test_doc_merge.TestDocMerge.test_auto_rebase)\\\\n----------------------------------------------------------------------\\\\nTraceback (most recent call last):\\\\n  File \\\"/tmp/l5l9_ws_vv_ojni5/workspace/tests/test_doc_merge.py\\\", line 35, in test_auto_rebase\\\\n    self.assertEqual(len(report[\\\"auto_rebased\\\"]), 1)\\\\nAssertionError: 0 != 1\\\\n\\\\n----------------------------------------------------------------------\\\\nRan 6 tests in 0.001s\\\\n\\\\nFAILED (failures=1)\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-035",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "分布式 Saga 失败补偿与幂等重派",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "unknown_exhausted: unknown retries exhausted must go to manual_review | comp_failure_continue: manual_review does not contain step 'charge': None | compensate_exception_continue: manual_review does not contain step 'charge': None",
+      "checks_total": 19,
+      "checks_failed": 3,
+      "exit_code": 1,
+      "elapsed_ms": 855,
+      "raw_tail": "pts_one\",\"pass\":true},{\"name\":\"max_attempts_three\",\"pass\":true},{\"name\":\"unknown_committed_then_failure\",\"pass\":true},{\"name\":\"unknown_false_then_failure\",\"pass\":true},{\"name\":\"deterministic_repeat\",\"pass\":true},{\"name\":\"project_unittests\",\"pass\":true}],\"failures\":[\"unknown_exhausted: unknown retries exhausted must go to manual_review\",\"comp_failure_continue: manual_review does not contain step 'charge': None\",\"compensate_exception_continue: manual_review does not contain step 'charge': None\"]}\n"
+    },
+    {
+      "id": "L5-036",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "报表批处理租约接管与迟到结果隔离",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic_dispatch_complete: AssertionError: dispatches must be a list | lease_expiry_reassignment_stale: AssertionError: CLI exit code 1, stdout='', stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_0i48rq6k/workspace/report_batch/__main__.py\", line 5, in <module>\\n    sys.exit(main())\\n             ^^^^^^\\n  File \"/tmp/l5l9_ws_0i48rq6k/workspace/report_batch/cli.py\", line 25, in main\\n    report = run_scenario(scenario)\\n             ^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/tmp/l5l9_ws_0i48rq6k/workspace/report_batch/engine.py\", line 277, in run_scenario\\n    handle_complete(t, ev)\\n  File \"/tmp/l5l9_ws_0i48rq6k/workspace/report_batch/engine.py\", line 190, in handle_complete\\n    stale_ignored += 1\\n    ^^^^^^^^^^^^^\\nUnboundLocalError: cannot access local variable \\'stale_ignored\\' where it is not associated with a value' | heartbeat_extends_lease_boundary: AssertionError: dispatches must be a list | worker_offline_and_ready: AssertionError: dispatches must be a list | max_attempts_expiry_fails: AssertionError: CLI exit code 1, stdout='', stderr='Traceback (most recent c",
+      "checks_total": 15,
+      "checks_failed": 10,
+      "exit_code": 1,
+      "elapsed_ms": 772,
+      "raw_tail": "report_batch/cli.py\\\", line 25, in main\\\\n    report = run_scenario(scenario)\\\\n             ^^^^^^^^^^^^^^^^^^^^^^\\\\n  File \\\"/tmp/l5l9_ws_0i48rq6k/workspace/report_batch/engine.py\\\", line 277, in run_scenario\\\\n    handle_complete(t, ev)\\\\n  File \\\"/tmp/l5l9_ws_0i48rq6k/workspace/report_batch/engine.py\\\", line 190, in handle_complete\\\\n    stale_ignored += 1\\\\n    ^^^^^^^^^^^^^\\\\nUnboundLocalError: cannot access local variable \\\\'stale_ignored\\\\' where it is not associated with a value\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-037",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "工单认领冲突、故障重派与重复合并",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "claim_version_conflict_retries_latest: AssertionError: version mismatch conflict must be recorded in snapshot.conflicts | transient_attempt_limit_escalation: AssertionError: escalation must increment version exactly once | agent_offline_attempt_limit_escalation: AssertionError: offline escalation must increment version exactly once | merge_duplicates_different_assignees_idempotency: AssertionError: different assignees must record an assignment conflict | merge_transfers_qualified_assignee: AssertionError: qualified duplicate assignee should transfer to unassigned canonical",
+      "checks_total": 17,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 122,
+      "raw_tail": "st be recorded in snapshot.conflicts\",\"transient_attempt_limit_escalation: AssertionError: escalation must increment version exactly once\",\"agent_offline_attempt_limit_escalation: AssertionError: offline escalation must increment version exactly once\",\"merge_duplicates_different_assignees_idempotency: AssertionError: different assignees must record an assignment conflict\",\"merge_transfers_qualified_assignee: AssertionError: qualified duplicate assignee should transfer to unassigned canonical\"]}\n"
+    },
+    {
+      "id": "L5-038",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "多源交易对账冲突与备用源修复编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "three_sources_consistent: AssertionError: ledger called 2 times | retryable_then_success_no_fallback: AssertionError: ledger calls=3 | exception_is_retryable: AssertionError: exception was not retried correctly: 3 calls | permanent_error_triggers_fallback_success: AssertionError: ok | retry_exhaust_then_fallback_retry_bounds: AssertionError: AssertionError() | shared_fallback_fetched_once_and_reused: AssertionError: ok | sources_fetch_order_and_immediate_fallback: AssertionError: fetch order was ['first', 'fb', 'second', 'second'] | exact_duplicates_collapse: AssertionError: AssertionError()",
+      "checks_total": 18,
+      "checks_failed": 10,
+      "exit_code": 1,
+      "elapsed_ms": 48,
+      "raw_tail": "back_success: AssertionError: ok\",\"retry_exhaust_then_fallback_retry_bounds: AssertionError: AssertionError()\",\"shared_fallback_fetched_once_and_reused: AssertionError: ok\",\"sources_fetch_order_and_immediate_fallback: AssertionError: fetch order was ['first', 'fb', 'second', 'second']\",\"exact_duplicates_collapse: AssertionError: AssertionError()\",\"value_conflicts_auto_resolved_max_and_tie: AssertionError: AssertionError()\",\"repeated_runs_identical_and_sorted: AssertionError: AssertionError()\"]}\n"
+    },
+    {
+      "id": "L5-039",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "插件依赖冲突求解、失败重规划与事务回滚",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic_dependency:run: TypeError('list indices must be integers or slices, not str')\nTraceback (most recent call last):\n  File \"/tmp/plugin_installer_check_yxazb6r8/driver.py\", line 558, in <module>\n    data = main()\n           ^^^^^^\n  File \"/tmp/plugin_installer_check_yxazb6r8/driver.py\", line 554, in main\n    return dispatch(scenario_name)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/plugin_installer_check_yxazb6r8/driver.py\", line 521, in dispatch\n    return scenario_basic_dependency()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/plugin_installer_check_yxazb6r8/driver.py\", line 159, in scenario_basic_dependency\n    report, raw = run_call(req, catalog, ins, unins)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/plugin_installer_check_yxazb6r8/driver.py\", line 129, in run_call\n    report = install_plugins(\n             ^^^^^^^^^^^^^^^^\n  File \"/tmp/l5l9_ws_sx7069_c/workspace/plugin_installer/core.py\", line 379, in install_plugins\n    v_info = catalog[name][version] # This is inefficient, but catalog is small.\n            ~~~~~~~~~~~~~^^^^^^^^^\nTypeError: list indices must be integers or slices, not str\n | constraints:run: TypeError('list indices must be",
+      "checks_total": 16,
+      "checks_failed": 13,
+      "exit_code": 1,
+      "elapsed_ms": 762,
+      "raw_tail": "talog, ins, unins)\\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/tmp/plugin_installer_check_yxazb6r8/driver.py\\\", line 129, in run_call\\n    report = install_plugins(\\n             ^^^^^^^^^^^^^^^^\\n  File \\\"/tmp/l5l9_ws_sx7069_c/workspace/plugin_installer/core.py\\\", line 379, in install_plugins\\n    v_info = catalog[name][version] # This is inefficient, but catalog is small.\\n            ~~~~~~~~~~~~~^^^^^^^^^\\nTypeError: list indices must be integers or slices, not str\\n\"]}\n"
+    },
+    {
+      "id": "L5-040",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "model": "qwen",
+      "title": "锁等待图死锁检测与任务重派",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "no_contention_default_rounds: CheckError: expected 2 rounds, got 3 | same_lock_priority_order: CheckError: expected 2 rounds, got 3 | deadlock_victim_retry: CheckError: metrics.aborts does not match failed deadlock actions | reentrant_lock: CheckError: reentrant task attempts should be 1 | invalid_empty_task_id_exit2: CheckError: invalid_empty_task_id expected exit code 2, got 0; stderr= | invalid_duplicate_task_id_exit2: CheckError: invalid_duplicate_task_id expected exit code 2, got 0; stderr= | invalid_empty_locks_exit2_no_output_write: CheckError: invalid_empty_locks expected exit code 2, got 0; stderr= | invalid_max_rounds_zero_exit2: CheckError: invalid_max_rounds_zero expected exit code 2, got 0; stderr=",
+      "checks_total": 18,
+      "checks_failed": 9,
+      "exit_code": 1,
+      "elapsed_ms": 906,
+      "raw_tail": "d_empty_task_id expected exit code 2, got 0; stderr=\",\"invalid_duplicate_task_id_exit2: CheckError: invalid_duplicate_task_id expected exit code 2, got 0; stderr=\",\"invalid_empty_locks_exit2_no_output_write: CheckError: invalid_empty_locks expected exit code 2, got 0; stderr=\",\"invalid_max_rounds_zero_exit2: CheckError: invalid_max_rounds_zero expected exit code 2, got 0; stderr=\",\"invalid_max_rounds_negative_exit2: CheckError: invalid_max_rounds_negative expected exit code 2, got 0; stderr=\"]}\n"
+    },
+    {
+      "id": "L5-041",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多组件交付物汇总与最终验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "positive.tamper_removes_stale_delivery_manifest: DELIVERY_MANIFEST.json still exists after failed rerun | positive.tamper_no_new_files_besides_report: actual=['DELIVERY_MANIFEST.json', 'acceptance-report.json', 'billing/bin/billing.bin', 'billing/data/rates.json', 'billing/docs/notes.txt', 'gateway/bin/gateway', 'gateway/conf/gateway.json', 'inventory/assets/schema.json', 'inventory/lib/inventory.py'], expected=['acceptance-report.json', 'billing/bin/billing.bin', 'billing/data/rates.json', 'billing/docs/notes.txt', 'gateway/bin/gateway', 'gateway/conf/gateway.json', 'inventory/assets/schema.json', 'inventory/lib/inventory.py']",
+      "checks_total": 260,
+      "checks_failed": 2,
+      "exit_code": 1,
+      "elapsed_ms": 1071,
+      "raw_tail": "des_report: actual=['DELIVERY_MANIFEST.json', 'acceptance-report.json', 'billing/bin/billing.bin', 'billing/data/rates.json', 'billing/docs/notes.txt', 'gateway/bin/gateway', 'gateway/conf/gateway.json', 'inventory/assets/schema.json', 'inventory/lib/inventory.py'], expected=['acceptance-report.json', 'billing/bin/billing.bin', 'billing/data/rates.json', 'billing/docs/notes.txt', 'gateway/bin/gateway', 'gateway/conf/gateway.json', 'inventory/assets/schema.json', 'inventory/lib/inventory.py']\"]}\n"
+    },
+    {
+      "id": "L5-042",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "订单系统遗留模块集成与端到端验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 12,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 382,
+      "raw_tail": "n_and_side_effects\",\"pass\":true},{\"name\":\"atomic_multi_sku_and_duplicate_order\",\"pass\":true},{\"name\":\"acceptance_1_direct_semantics\",\"pass\":true},{\"name\":\"snapshot_sorting_and_invariants\",\"pass\":true},{\"name\":\"e2e_valid_scenario_and_report\",\"pass\":true},{\"name\":\"e2e_mismatch_continues_exit_1\",\"pass\":true},{\"name\":\"e2e_invalid_scenarios_exit_2_no_report\",\"pass\":true},{\"name\":\"e2e_repeat_report_bytes_identical\",\"pass\":true},{\"name\":\"legacy_files_unchanged_after_tests\",\"pass\":true}],\"failures\":[]}\n"
+    },
+    {
+      "id": "L5-043",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多服务契约合并与兼容性验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "compat_response_field_removed.exit_code: rc=0 stderr='' | compat_response_field_removed.no_integrated_written: unexpected file: /tmp/contract_accept_check_33bc6f50/compat_response_field_removed/out/integrated.json | compat_response_field_removed.only_expected_code: expected=['RESPONSE_FIELD_REMOVED'] actual=[] | compat_response_field_removed.expected_blocking_issue: matched=[] issues=[] | compat_response_field_removed.compatibility_incompatible: compatibility={'additions': [], 'breaking': [], 'status': 'compatible'} | compat_response_field_removed.compatibility_counts: compatibility={'additions': [], 'breaking': [], 'status': 'compatible'} | compat_request_type_changed.exit_code: rc=0 stderr='' | compat_request_type_changed.no_integrated_written: unexpected file: /tmp/contract_accept_check_33bc6f50/compat_request_type_changed/out/integrated.json",
+      "checks_total": 408,
+      "checks_failed": 36,
+      "exit_code": 1,
+      "elapsed_ms": 6216,
+      "raw_tail": "ted_request_type_changed/out/integrated.json\",\"compat_nested_request_type_changed.only_expected_code: expected=['REQUEST_TYPE_CHANGED'] actual=[]\",\"compat_nested_request_type_changed.expected_blocking_issue: matched=[] issues=[]\",\"compat_nested_request_type_changed.compatibility_incompatible: compatibility={'additions': [], 'breaking': [], 'status': 'compatible'}\",\"compat_nested_request_type_changed.compatibility_counts: compatibility={'additions': [], 'breaking': [], 'status': 'compatible'}\"]}\n"
+    },
+    {
+      "id": "L5-044",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多仓库变更集汇总与交付验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 14,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 782,
+      "raw_tail": "ng\", \"pass\": true}, {\"name\": \"shared_paths_omitted\", \"pass\": true}, {\"name\": \"structural_missing_summary_field\", \"pass\": true}, {\"name\": \"structural_summary_wrong_type\", \"pass\": true}, {\"name\": \"structural_repo_mismatch\", \"pass\": true}, {\"name\": \"structural_missing_patch_file\", \"pass\": true}, {\"name\": \"structural_patch_missing_diff_line\", \"pass\": true}, {\"name\": \"structural_malformed_summary_json\", \"pass\": true}, {\"name\": \"structural_malformed_coordination_json\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-045",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多环境配置合并、脱敏审计与验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "positive_three_layer_merge: expected exit code 0, got 1; stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_ehibwoc6/workspace/config_release/__main__.py\", line 1, in <module>\\n    from config_release.cli import main\\n  File \"/tmp/l5l9_ws_ehibwoc6/workspace/config_release/cli.py\", line 6, in <module>\\n    from config_release.core import build\\nImportError: cannot import name \\'build\\' from \\'config_release.core\\' (/tmp/l5l9_ws_ehibwoc6/workspace/config_release/core.py)\\n' | array_replacement: array replacement failed in both item schema forms: node: expected exit 0, got 1; stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_ehibwoc6/workspace/config_release/__main__.py\", line 1, in <module>\\n    from config_release.cli import main\\n  File \"/tmp/l5l9_ws_ehibwoc6/workspace/config_release/cli.py\", line 6, in <module>\\n    from config_release.core import build\\nImportError: cannot import name \\'build\\' from \\'config_release.core\\' (/tmp/l5l9_ws_ehib",
+      "checks_total": 17,
+      "checks_failed": 17,
+      "exit_code": 1,
+      "elapsed_ms": 745,
+      "raw_tail": "npy>\\\", line 198, in _run_module_as_main\\\\n  File \\\"<frozen runpy>\\\", line 88, in _run_code\\\\n  File \\\"/tmp/l5l9_ws_ehibwoc6/workspace/config_release/__main__.py\\\", line 1, in <module>\\\\n    from config_release.cli import main\\\\n  File \\\"/tmp/l5l9_ws_ehibwoc6/workspace/config_release/cli.py\\\", line 6, in <module>\\\\n    from config_release.core import build\\\\nImportError: cannot import name \\\\'build\\\\' from \\\\'config_release.core\\\\' (/tmp/l5l9_ws_ehibwoc6/workspace/config_release/core.py)\\\\n'\"]}\n"
+    },
+    {
+      "id": "L5-046",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多来源迁移脚本集成执行与验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "invalid_unreadable_sql: AssertionError: expected exit 2, got 1; stderr='' (after 0.05s)",
+      "checks_total": 20,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1168,
+      "raw_tail": "\"pass\": true}, {\"name\": \"schema_notnull\", \"pass\": true}, {\"name\": \"schema_primary_key\", \"pass\": true}, {\"name\": \"schema_table_set\", \"pass\": true}, {\"name\": \"invariant_failure\", \"pass\": true}, {\"name\": \"invalid_missing_scripts\", \"pass\": true}, {\"name\": \"invalid_manifest_json\", \"pass\": true}, {\"name\": \"invalid_depends_on_type\", \"pass\": true}, {\"name\": \"invalid_unreadable_sql\", \"pass\": false}], \"failures\": [\"invalid_unreadable_sql: AssertionError: expected exit 2, got 1; stderr='' (after 0.05s)\"]}\n"
+    },
+    {
+      "id": "L5-047",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多模块文档集成构建与示例验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "basic.doc_a_exists: missing /tmp/tmp9iu28rr5/site/doc-a.html | basic.doc_b_exists: missing /tmp/tmp9iu28rr5/site/doc-b.html | basic.doc_a_heading_id: doc-a.html is missing heading id doc-a | basic.doc_b_section_id: doc-b.html is missing heading id section | basic.internal_link_rewritten: doc-a.html does not contain rewritten link doc-b.html#section | basic.example_path_rendered: doc-a.html does not render example file path examples/demo.py | basic.index_order: index order invalid: pos(doc-a)=-1, pos(doc-b)=-1 | basic.manifest_pages_list: unexpected manifest pages: []",
+      "checks_total": 52,
+      "checks_failed": 30,
+      "exit_code": 1,
+      "elapsed_ms": 373,
+      "raw_tail": "fest.json']\",\"broken_link.exit_code: expected exit code 1, got 0; stderr=''\",\"broken_link.accepted_false: accepted=True\",\"broken_link.no_html: unexpected HTML files: ['index.html']\",\"broken_link.no_manifest: unexpected manifest files present: ['acceptance-report.json', 'index.html', 'manifest.json']\",\"broken_link.only_report_written: expected only acceptance-report.json, got ['acceptance-report.json', 'index.html', 'manifest.json']\",\"broken_link.has_issue: expected at least one issue, got []\"]}\n"
+    },
+    {
+      "id": "L5-048",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多插件子包集成分发与加载验收",
+      "pass": true,
+      "error_type": null,
+      "detail": "",
+      "checks_total": 22,
+      "checks_failed": 0,
+      "exit_code": 0,
+      "elapsed_ms": 1712,
+      "raw_tail": "ied\", \"pass\": true}, {\"name\": \"blocked_command_conflict\", \"pass\": true}, {\"name\": \"blocked_api_mismatch\", \"pass\": true}, {\"name\": \"blocked_duplicate_plugin\", \"pass\": true}, {\"name\": \"invalid_corrupt_plugin_json\", \"pass\": true}, {\"name\": \"invalid_missing_provides\", \"pass\": true}, {\"name\": \"invalid_missing_main\", \"pass\": true}, {\"name\": \"invalid_plugin_version_structure\", \"pass\": true}, {\"name\": \"invalid_host_json\", \"pass\": true}, {\"name\": \"invalid_host_structure\", \"pass\": true}], \"failures\": []}\n"
+    },
+    {
+      "id": "L5-049",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "多任务结果汇总与最终验收裁决",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "corrupt_result_json: AssertionError: expected exit code 2, got 1; stdout=''; stderr=''",
+      "checks_total": 28,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 1678,
+      "raw_tail": "\": \"issue_sorting\", \"pass\": true}, {\"name\": \"invalid_plan_missing_tasks\", \"pass\": true}, {\"name\": \"invalid_plan_task_missing_owner\", \"pass\": true}, {\"name\": \"corrupt_plan_json\", \"pass\": true}, {\"name\": \"corrupt_result_json\", \"pass\": false}, {\"name\": \"unknown_gate_type\", \"pass\": true}, {\"name\": \"negative_findings_invalid\", \"pass\": true}, {\"name\": \"non_integer_findings_invalid\", \"pass\": true}], \"failures\": [\"corrupt_result_json: AssertionError: expected exit code 2, got 1; stdout=''; stderr=''\"]}\n"
+    },
+    {
+      "id": "L5-050",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "model": "qwen",
+      "title": "分析数据产品打包与质量验收",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "valid_build_exit_code_0: AssertionError: exit=1, stderr='' | valid_output_csv_order_lf_and_values: AssertionError: missing output table /tmp/data_product_check_nwx5xuq4/valid_product_1/tables/customers.csv | valid_output_csv_minimal_quoting: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/data_product_check_nwx5xuq4/valid_product_1/tables/customers.csv' | valid_metrics_json_recomputed_and_sorted: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/data_product_check_nwx5xuq4/valid_product_1/metrics.json' | valid_data_card_tables_hashes_and_columns: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/data_product_check_nwx5xuq4/valid_product_1/data_card.json' | valid_manifest_hashes_sizes_and_bundle: AssertionError: product file set ['quality-report.json'] != ['data_card.json', 'manifest.json', 'metrics.json', 'quality-report.json', 'tables/customers.csv', 'tables/daily_sales.csv', 'tables/orders.csv'] | valid_quality_report_accepted_all_passed_and_summary: AssertionError: quality-report accepted is not true | repeat_fresh_run_byte_identical: AssertionError: second valid build exit=1, stderr=''",
+      "checks_total": 27,
+      "checks_failed": 19,
+      "exit_code": 1,
+      "elapsed_ms": 1183,
+      "raw_tail": "nError: stderr does not start with INVALID_INPUT:: 'ERROR: contract.json parse failed\\\\n'\", \"invalid_contract_missing_tables: AssertionError: expected exit code 2, got 1; stderr=''\", \"invalid_metrics_json_syntax: AssertionError: stderr does not start with INVALID_INPUT:: 'ERROR: metrics.json parse failed\\\\n'\", \"invalid_metrics_missing_definitions: AssertionError: expected exit code 2, got 0; stderr=''\", \"invalid_metrics_missing_expected: AssertionError: expected exit code 2, got 1; stderr=''\"]}\n"
+    },
+    {
+      "id": "L6-001",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "qwen",
+      "title": "插件化数据同步平台的架构演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "package_importable: Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/l5l9_ws_lctsa8e0/workspace/synccore/__init__.py\", line 1, in <module>\n    from synccore.core.engine import SyncEngine\n  File \"/tmp/l5l9_ws_lctsa8e0/workspace/synccore/core/__init__.py\", line 16, in <module>\n    from synccore.core.architecture import check_architecture\nImportError: cannot import name 'check_architecture' from 'synccore.core.architecture' (/tmp/l5l9_ws_lctsa8e0/workspace/synccore/core/architecture.py)\n | architecture_check_returns_zero: rc=1, output=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 189, in _run_module_as_main\n  File \"<frozen runpy>\", line 148, in _get_module_details\n  File \"<frozen runpy>\", line 112, in _get_module_details\n  File \"/tmp/l5l9_ws_lctsa8e0/workspace/synccore/__init__.py\", line 1, in <module>\n    from synccore.core.engine import SyncEngine\n  File \"/tmp/l5l9_ws_lctsa8e0/workspace/synccore/core/__init__.py\", line 16, in <module>\n    from synccore.core.architecture import check_architecture\nImportErr | architecture_outputs_dependency_direction: output=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 189, i",
+      "checks_total": 19,
+      "checks_failed": 15,
+      "exit_code": 1,
+      "elapsed_ms": 31834,
+      "raw_tail": "_schema_version: v1 基线运行失败，前置条件不满足\", \"idempotent_repeat_preserves_output_hash: v1 基线运行失败，前置条件不满足\", \"failed_input_nonzero_and_no_output: v1 基线运行失败，前置条件不满足\", \"fault_injection_crash_and_resume: v1 基线运行失败，前置条件不满足\", \"config_migration_idempotent: v1 基线运行失败，前置条件不满足\", \"migrated_v2_runs: v1 基线运行失败，前置条件不满足\", \"old_v1_config_still_runs: v1 基线运行失败，前置条件不满足\", \"new_plugin_without_core_changes: v1 基线运行失败，前置条件不满足\", \"concurrent_tasks_failure_isolation: v1 基线运行失败，前置条件不满足\", \"unexpected_exception: baseline failed\"]}\n"
+    },
+    {
+      "id": "L6-002",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "qwen",
+      "title": "多租户计量计费引擎的模块边界与账本一致性",
+      "pass": false,
+      "error_type": "missing_solution",
+      "detail": "solution workspace missing"
+    },
+    {
+      "id": "L6-003",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "qwen",
+      "title": "本地优先协同文档内核的分层架构与离线恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "check_layers_rejects_cross_layer_cycle: expected nonzero, got 0, out='Module Dependency Graph:\\n  model -> (none)\\n  engine -> (none)\\n  log -> (none)\\n  sync -> (none)\\n  ports -> (none)\\n  adapters -> (none)\\n  plugins -> (none)\\n\\nNo violations found.\\n' | init_and_apply_three_operations: apply wf-op-1 failed: no proc | snapshot_reopen_matches_full_log_replay: blocked by apply failure | duplicate_operation_id_is_idempotent: blocked by apply failure | compact_preserves_state: blocked by apply failure | recover_truncated_tail_preserves_valid_prefix: could not apply operation 1 | concurrent_offline_batches_converge: offline apply failed A=False B=False | duplicate_batch_import_is_idempotent: blocked by apply failure",
+      "checks_total": 18,
+      "checks_failed": 14,
+      "exit_code": 1,
+      "elapsed_ms": 9889,
+      "raw_tail": "orkspace\",\"migrated_v2_document_opens: no v1 example\",\"original_v1_compat_replay_or_clear_error: no v1 example\",\"json_sqlite_storage_parity: json_ok=False sqlite_ok=False json_hash=fce908d064e1c227c63177a3fd309a554a427ebc8d50c0cf5f82aa5614ad25e6 sqlite_hash=fce908d064e1c227c63177a3fd309a554a427ebc8d50c0cf5f82aa5614ad25e6 json_real=True sqlite_real=False\",\"invalid_input_nonzero_stderr_and_no_write: base apply failed\",\"exporter_plugin_discovered_and_exports_snapshot: apply before export failed\"]}\n"
+    },
+    {
+      "id": "L6-004",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "qwen",
+      "title": "构建缓存控制平面的边界划分与故障恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "architecture_coordinator_concrete_store_rejected: coordinator or store module not found | gc_command: unable to find working gc syntax | migrate_command: unable to find working migrate syntax | status_command: unable to find working status syntax | status_initial_queued: status command unavailable | status_unknown_task_rejected: status command unavailable | claim_command: unable to find working claim syntax | claim_transitions_to_leased: claim command unavailable",
+      "checks_total": 40,
+      "checks_failed": 34,
+      "exit_code": 1,
+      "elapsed_ms": 9559,
+      "raw_tail": "\",\"object_metadata_consistent: gc or worker command unavailable\",\"gc_deletes_expired_orphan: gc or fault command unavailable\",\"gc_limit_enforced: gc or fault command unavailable\",\"eviction_policy_switch_changes_outcome: worker command unavailable\",\"migration_upgrades_v1_schema: migrate command unavailable\",\"migration_preserves_legacy_task: migrate command unavailable\",\"migration_idempotent: migrate command unavailable\",\"workspace_source_unchanged: modified files: ['buildplane_data/state.db']\"]}\n"
+    },
+    {
+      "id": "L6-005",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "qwen",
+      "title": "可热插拔遥测流水线的插件隔离与配置演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "architecture_check_baseline: rc=1 stderr=ERROR: Core file telemetry/core.py imports plugins directly\n | manifest_missing_required_validate_nonzero: no base config/manifests discovered | validate_accepts_valid_v2: unable to produce a valid v2 config | validate_rejects_invalid_config: no valid config object | invalid_run_fails_without_output: no invalid config | pipeline_restart_exact_once_12: no base config | queue_limit_4_backpressure_and_drain: no base config | hot_reload_v2_hash_new_plugin_old_exit: no base config/manifests",
+      "checks_total": 13,
+      "checks_failed": 12,
+      "exit_code": 1,
+      "elapsed_ms": 1351,
+      "raw_tail": "valid_run_fails_without_output: no invalid config\", \"pipeline_restart_exact_once_12: no base config\", \"queue_limit_4_backpressure_and_drain: no base config\", \"hot_reload_v2_hash_new_plugin_old_exit: no base config/manifests\", \"hot_reload_invalid_preserves_hash_and_records_reason: no base config/manifests\", \"parallel_exporter_fault_isolation: no base config/manifests\", \"migration_v1_to_v2_idempotent: no config available for migration\", \"v1_queued_messages_survive_v2_upgrade_once: no v1 config\"]}\n"
+    },
+    {
+      "id": "L6-006",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "model": "qwen",
+      "title": "策略规则引擎从单文件到可扩展内核准的长期演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "architecture_reject_evaluator_sqlite_driver: check-architecture accepted evaluator importing sqlite3 | validate_positive_and_negative: invalid v1 did not return a structured stderr error code | v1_v2_golden_evaluate_and_no_match: could not find working evaluate invocation for v1: rc=2 out= err=usage: policy evaluate [-h] --input INPUT [--backend {file,sqlite}]\n                       [--storage-dir STORAGE_DIR] [--db-path DB_PATH]\n                      | failure_does_not_write_output: evaluate strategy unavailable | resource_limits_depth_steps_output: v2 contract unavailable | audit_idempotent_and_queryable: evaluate contract unavailable | failed_evaluation_not_audited: file store contract unavailable | replay_recovers_without_duplicates: file store contract unavailable",
+      "checks_total": 15,
+      "checks_failed": 12,
+      "exit_code": 1,
+      "elapsed_ms": 2506,
+      "raw_tail": "licates: file store contract unavailable\",\"migration_tool_discovers_and_produces_v2: no working v1->v2 migration invocation found: rc=1 err=Migration failed: [Errno 2] No such file or directory: '/tmp/policy_check_scn658po/migration_probe/out_3.json'\\n\",\"migration_idempotent_and_semantically_equivalent: migration contract unavailable\",\"file_to_sqlite_backend_equivalence: storage/evaluate contract unavailable\",\"extension_plugin_whitelist_unknown_and_isolation: evaluate/v2 contract unavailable\"]}\n"
+    },
+    {
+      "id": "L6-007",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "qwen",
+      "title": "配置中心跨版本演进规划器",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_success_exit_0: rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\\n' | plan_output_created: rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\\n' | requires_cycle_stderr_token: expected 'DEPENDENCY_CYCLE:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: requires references unknown id: y\\n' | replacement_cycle_stderr_token: expected 'DEPENDENCY_CYCLE:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: replacement must be valid id when breaking\\n' | infeasible_capacity_1_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\\n' | infeasible_breaking_b_window_2_2_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\\n' | simulate_plan_prerequisite: valid plan was not produced",
+      "checks_total": 36,
+      "checks_failed": 7,
+      "exit_code": 1,
+      "elapsed_ms": 583,
+      "raw_tail": "ycle_stderr_token: expected 'DEPENDENCY_CYCLE:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: replacement must be valid id when breaking\\\\n'\",\"infeasible_capacity_1_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\\\\n'\",\"infeasible_breaking_b_window_2_2_stderr_token: expected 'INFEASIBLE_PLAN:' in stderr; rc=2 stdout='' stderr='INVALID_REQUEST: window out of range\\\\n'\",\"simulate_plan_prerequisite: valid plan was not produced\"]}\n"
+    },
+    {
+      "id": "L6-008",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "qwen",
+      "title": "多版本协议共存演进与灰度计划",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_semantics: 版本 2 在移除前没有经过至少一个安静窗口 | validate_invalid_edge: 非法计划 illegal_edge 未被 validate 拒绝，rc=0 | validate_invalid_supported_coverage: 非法计划 supported_coverage 未被 validate 拒绝，rc=0 | validate_invalid_nonupgradable_protection: 非法计划 nonupgradable_protection 未被 validate 拒绝，rc=0 | validate_invalid_deadline: 非法计划 deadline 未被 validate 拒绝，rc=0 | plan_error_empty_clients: empty_clients: 期望退出码 2，实际 0, stdout=, stderr= | plan_error_invalid_field: invalid_field: 期望退出码 2，实际 0, stdout=, stderr= | rollout_sequential: window 1 versions_after 与 plan 重放结果不一致: {'c1': 2, 'c3': 3} != {'c1': 2, 'c2': 1, 'c3': 3, 'c4': 1, 'c5': 2}",
+      "checks_total": 24,
+      "checks_failed": 9,
+      "exit_code": 1,
+      "elapsed_ms": 1080,
+      "raw_tail": "validate 拒绝，rc=0\",\"validate_invalid_nonupgradable_protection: 非法计划 nonupgradable_protection 未被 validate 拒绝，rc=0\",\"validate_invalid_deadline: 非法计划 deadline 未被 validate 拒绝，rc=0\",\"plan_error_empty_clients: empty_clients: 期望退出码 2，实际 0, stdout=, stderr=\",\"plan_error_invalid_field: invalid_field: 期望退出码 2，实际 0, stdout=, stderr=\",\"rollout_sequential: window 1 versions_after 与 plan 重放结果不一致: {'c1': 2, 'c3': 3} != {'c1': 2, 'c2': 1, 'c3': 3, 'c4': 1, 'c5': 2}\",\"rollout_idempotency: 顺序 rollout 未产生可用状态文件\"]}\n"
+    },
+    {
+      "id": "L6-009",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "qwen",
+      "title": "单体拆分跨版本路线图与阶段门禁",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_positive_exit_zero: rc=2 stderr=INFEASIBLE_ROADMAP:cannot assign group to any release  stdout= | plan_positive_output_json: output file missing | plan_second_run_exit_zero: rc=2 stderr=INFEASIBLE_ROADMAP:cannot assign group to any release  | plan_repeated_output_byte_identical: one or both outputs missing | plan_strict_false_boundary_exit_zero: rc=2 stderr=INFEASIBLE_ROADMAP:cannot assign group to any release  | plan_strict_false_exact_budget_and_capacity: no output | validate_valid_roadmap: valid roadmap unavailable | advance_valid_sequence_available: valid roadmap unavailable",
+      "checks_total": 63,
+      "checks_failed": 10,
+      "exit_code": 1,
+      "elapsed_ms": 774,
+      "raw_tail": "t assign group to any release \", \"plan_repeated_output_byte_identical: one or both outputs missing\", \"plan_strict_false_boundary_exit_zero: rc=2 stderr=INFEASIBLE_ROADMAP:cannot assign group to any release \", \"plan_strict_false_exact_budget_and_capacity: no output\", \"validate_valid_roadmap: valid roadmap unavailable\", \"advance_valid_sequence_available: valid roadmap unavailable\", \"validate_mutations_available: valid roadmap unavailable\", \"advance_failures_available: valid roadmap unavailable\"]}\n"
+    },
+    {
+      "id": "L6-010",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "qwen",
+      "title": "设备固件 OTA 版本列车规划与回滚仿真",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "apply_sequential_Q1_to_Q4_events_versions_status: apply 2026Q1 failed rc=1, stderr='' | apply_Q4_status_COMPLETE: Q4 event=None | apply_repeat_Q2_checked: repeat Q2 check was not executed | rollback_success_restores_version_and_history: apply 2026Q1 failed: rc=1, stderr='' | rollback_expired_at_Q4: apply 2026Q1 failed: rc=1, stderr='' | rollback_invalid_batch: apply 2026Q1 failed: rc=1, stderr='' | rollback_unsupported_nonrollback_batch: apply failed rc=1, stderr='' | plan_unreachable_deadline_Q1_one_hop_capacity: rc=2, stderr='', out_exists=False",
+      "checks_total": 30,
+      "checks_failed": 12,
+      "exit_code": 1,
+      "elapsed_ms": 950,
+      "raw_tail": "valid_batch: apply 2026Q1 failed: rc=1, stderr=''\", \"rollback_unsupported_nonrollback_batch: apply failed rc=1, stderr=''\", \"plan_unreachable_deadline_Q1_one_hop_capacity: rc=2, stderr='', out_exists=False\", \"plan_infeasible_capacity_1_two_cn_deadline_Q1: rc=2, stderr='', out_exists=True\", \"plan_unknown_version: rc=2, stderr='', out_exists=False\", \"plan_duplicate_device_id_invalid_input: rc=2, stderr='', out_exists=False\", \"plan_malformed_json_invalid_input: rc=1, stderr='', out_exists=False\"]}\n"
+    },
+    {
+      "id": "L6-011",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "qwen",
+      "title": "数据湖表结构跨版本演进与回填编排",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "run_q2_orders_columns: orders columns=['amount', 'id', 'legacy_code'] | run_q4_orders_final: orders columns={'amount': {'backfilled': False, 'deprecated': False, 'nullable': False, 'type': 'int'}, 'id': {'backfilled': False, 'deprecated': False, 'nullable': False, 'type': 'int'}, 'legacy_code': {'backfilled': False, 'deprecated': False, 'nullable': True, 'type': 'string'}} | plan_incompatible_reader_stderr_prefix: expected 'INCOMPATIBLE_READER:', stderr='' | plan_column_not_found_column_stderr_prefix: expected 'COLUMN_NOT_FOUND:', stderr='' | plan_column_not_found_table_stderr_prefix: expected 'COLUMN_NOT_FOUND:', stderr='' | plan_add_existing_column_stderr_prefix: expected 'COLUMN_CONFLICT:', stderr='' | plan_rename_existing_target_stderr_prefix: expected 'COLUMN_CONFLICT:', stderr='' | plan_drop_last_column_stderr_prefix: expected 'COLUMN_CONFLICT:', stderr=''",
+      "checks_total": 77,
+      "checks_failed": 14,
+      "exit_code": 1,
+      "elapsed_ms": 927,
+      "raw_tail": "rr=''\",\"plan_drop_last_column_stderr_prefix: expected 'COLUMN_CONFLICT:', stderr=''\",\"plan_infeasible_capacity_stderr_prefix: expected 'INFEASIBLE_PLAN:', stderr=''\",\"plan_unknown_reader_stderr_prefix: expected 'UNKNOWN_READER:', stderr=''\",\"plan_invalid_input_stderr_prefix: expected 'INVALID_INPUT:', stderr=''\",\"run_missing_upgrade_fails: rc=0 output=RUNNING\\n\\n\",\"run_missing_upgrade_prefix: output=RUNNING\\n\\n\",\"run_missing_upgrade_state_not_advanced: state changed or disappeared on failure\"]}\n"
+    },
+    {
+      "id": "L6-012",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "model": "qwen",
+      "title": "SDK 主版本演进与弃用生命周期治理",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "plan_positive_exit_zero_and_output: rc=1 stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 189, in _run_module_as_main\\n  File \"<frozen runpy>\", line 148, in _get_module_details\\n  File \"<frozen runpy>\", line 159, in _get_module_details\\n  File \"<frozen importlib._bootstrap_external>\", line 1074, in get_code\\n  File \"<frozen importlib._bootstrap_external>\", line 1004, in source_to_code\\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\\n  File \"/tmp/l5l9_ws_byc_gnq3/workspace/lifecycle/__main__.py\", line 12\\n    surface = _get(args, \"--surface\")\\\\        policy = _get(args, \"-... | plan_missing_deprecation_error: rc=1 stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 189, in _run_module_as_main\\n  File \"<frozen runpy>\", line 148, in _get_module_details\\n  File \"<frozen runpy>\", line 159, in _get_module_details\\n  File \"<frozen importlib._bootstrap_external>\", line 1074, in get_code\\n  File \"<frozen importlib._bootstrap_external>\", line 1004, in source_to_code\\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\\n  File \"/tmp/l5l9_ws_byc_gnq3/workspace/lifecycle/__main__.py\", line",
+      "checks_total": 14,
+      "checks_failed": 11,
+      "exit_code": 1,
+      "elapsed_ms": 488,
+      "raw_tail": ">\\\", line 148, in _get_module_details\\\\n  File \\\"<frozen runpy>\\\", line 159, in _get_module_details\\\\n  File \\\"<frozen importlib._bootstrap_external>\\\", line 1074, in get_code\\\\n  File \\\"<frozen importlib._bootstrap_external>\\\", line 1004, in source_to_code\\\\n  File \\\"<frozen importlib._bootstrap>\\\", line 241, in _call_with_frames_removed\\\\n  File \\\"/tmp/l5l9_ws_byc_gnq3/workspace/lifecycle/__main__.py\\\", line 12\\\\n    surface = _get(args, \\\"--surface\\\")\\\\\\\\        policy = _get(args, \\\"-...\"]}\n"
+    },
+    {
+      "id": "L6-013",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "qwen",
+      "title": "日志采集器的断点续传与崩溃恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "phase1_first_run_exit0: rc=1 stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/__main__.py\", line 5, in <module>\\n    sys.exit(main())\\n             ^^^^^^\\n  File \"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/cli.py\", line 31, in main\\n    return run_once(config)\\n           ^^^^^^^^^^^^^^^^\\n  File \"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/core.py\", line 240, in run_once\\n    _process_batch(source_dir, sink_file, state_dir, checkpoint, batch_size, crash_hook)\\n  File \"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/core.py\", line 180, in _process_batch\\n    events, new_offset = _read_events_from_file(source_dir, filename, start_offset, batch_size)\\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/core.py\", line 112, in _read_events_from_file\\n    return eve | phase1_sink_250_valid_lines: lines=0 records=0 errors=[] | phase1_ids_match_and_no_duplicates: count=0 unique=0 expected=250 | phase1_status_sink_ids_250: {'sources': [], 'sink_ids': 0} | phase1_st",
+      "checks_total": 61,
+      "checks_failed": 34,
+      "exit_code": 1,
+      "elapsed_ms": 5029,
+      "raw_tail": "oint, batch_size, crash_hook)\\\\n  File \\\"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/core.py\\\", line 180, in _process_batch\\\\n    events, new_offset = _read_events_from_file(source_dir, filename, start_offset, batch_size)\\\\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\\\n  File \\\"/tmp/l5l9_ws_wm1ypk53/workspace/spooler/core.py\\\", line 112, in _read_events_from_fil\", \"extra_duplicate_bad_tail_recovery_cleaned_6_unique: records=0 unique=0 errors=[]\"]}\n"
+    },
+    {
+      "id": "L6-014",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "qwen",
+      "title": "SQLite 任务租约框架与故障接管",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "阶段2：重试与成功: AssertionError: flaky result must be only attempts=2 object: {'id': 1, 'type': 'flaky', 'state': 'done', 'attempts': 2, 'max_attempts': 3, 'lease_owner': None, 'lease_until': None, 'fencing_token': 2, 'result': '{\"attempts\": 2}', 'last_error': 'flaky odd attempt'} | 阶段5：死信与 requeue: AssertionError: echo result mismatch: {'id': 2, 'type': 'echo', 'state': 'done', 'attempts': 1, 'max_attempts': 3, 'lease_owner': None, 'lease_until': None, 'fencing_token': 1, 'result': '{\"echo\": {\"done\": true}}', 'last_error': None} | 阶段6：多 worker 并发: AssertionError: echo result mismatch for id 1: expected={'echo': {'index': 0, 'marker': 'payload-0'}}, got='{\"echo\": {\"index\": 0, \"marker\": \"payload-0\"}}' | 补充：submit 条件提交与拒绝: AssertionError: valid submit result mismatch: {'id': 1, 'type': 'crash', 'state': 'done', 'attempts': 1, 'max_attempts': 3, 'lease_owner': None, 'lease_until': None, 'fencing_token': 1, 'result': '{\"manual\":true,\"value\":42}', 'last_error': None} | 补充：MAX_ATTEMPTS 回收转 dead: AssertionError: exhausted reclaimed task must become dead: {'id': 1, 'type': 'crash', 'state': 'leased', 'attempts': 1, 'max_attempts': 1, 'lease_owner': 'w1', 'lease_until': 8030, 'fencing_token': 1, ",
+      "checks_total": 14,
+      "checks_failed": 6,
+      "exit_code": 1,
+      "elapsed_ms": 17414,
+      "raw_tail": "in _run_code\\\\n  File \\\"/tmp/l5l9_ws_twvlx9o1/workspace/leaseq/__main__.py\\\", line 5, in <module>\\\\n    sys.exit(main())\\\\n             ^^^^^^\\\\n  File \\\"/tmp/l5l9_ws_twvlx9o1/workspace/leaseq/cli.py\\\", line 290, in main\\\\n    return cmd_enqueue(args)\\\\n           ^^^^^^^^^^^^^^^^^\\\\n  File \\\"/tmp/l5l9_ws_twvlx9o1/workspace/leaseq/cli.py\\\", line 74, in cmd_enqueue\\\\n    cur = conn.execute(\\\\n          ^^^^^^^^^^^^^\\\\nsqlite3.IntegrityError: UNIQUE constraint failed: tasks.idempotency_key\\\\n'\"]}\n"
+    },
+    {
+      "id": "L6-015",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "qwen",
+      "title": "周期指标聚合的水位线与迟到恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "phase1.first_tick.windows: got=[] | phase1.first_tick.late: got=8 | phase1.2024-05-01T00.exists: missing /tmp/rollupd_check_9y3ync2m/state_phase1/windows/2024-05-01T00.json | phase1.2024-05-01T02.exists: missing /tmp/rollupd_check_9y3ync2m/state_phase1/windows/2024-05-01T02.json | phase1.2024-05-01T03.exists: missing /tmp/rollupd_check_9y3ync2m/state_phase1/windows/2024-05-01T03.json | phase1.runs.exists: runs.jsonl missing/empty | phase2a.crash.exit17: rc=0, stdout='{\"committed_until\": \"2024-05-01T04:00:00Z\", \"late\": 8, \"windows\": []}\\n', stderr='' | phase2a.watermark_not_advanced: got={'committed_until': '2024-05-01T04:00:00Z'}",
+      "checks_total": 89,
+      "checks_failed": 19,
+      "exit_code": 1,
+      "elapsed_ms": 4001,
+      "raw_tail": "after recovery\", \"phase2b.recover.no_late_events: late/events.jsonl is non-empty after recovery\", \"phase3.window02_immutable_after_late: before=None, after=None\", \"phase3.late_events.count_one: line_count=9\", \"phase3.late_summary.count_one: summary={'windows': {'2024-05-01T00': {'late_events': 4}, '2024-05-01T02': {'late_events': 4}, '2024-05-01T03': {'late_events': 1}}}\", \"phase3.duplicate_committed.late_file_still_one: line_count=9\", \"phase3.duplicate_late.late_file_still_one: line_count=9\"]}\n"
+    },
+    {
+      "id": "L6-016",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "qwen",
+      "title": "多版本数据迁移编排器的中断续跑与回滚",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "stage3_crash_after_schema_recovery_and_audit: AssertionError: after_schema: v1->v2 success audit count is not 1 after recovery",
+      "checks_total": 16,
+      "checks_failed": 1,
+      "exit_code": 1,
+      "elapsed_ms": 5879,
+      "raw_tail": "it\",\"pass\":false},{\"name\":\"stale_records_tmp_is_cleaned_or_ignored\",\"pass\":true},{\"name\":\"stage4_rollback_v4_to_v3\",\"pass\":true},{\"name\":\"stage4_reapply_v4_and_audit_history\",\"pass\":true},{\"name\":\"stage4_compat_read_v3_v2_v1_and_reject_v5\",\"pass\":true},{\"name\":\"verify_negative_cases\",\"pass\":true},{\"name\":\"stage5_concurrent_lock_and_release\",\"pass\":true}],\"failures\":[\"stage3_crash_after_schema_recovery_and_audit: AssertionError: after_schema: v1->v2 success audit count is not 1 after recovery\"]}\n"
+    },
+    {
+      "id": "L6-017",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "qwen",
+      "title": "长时仿真检查点链与确定性续算",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "phase1.start_exit0: rc=1 stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/__main__.py\", line 3, in <module>\\n    sys.exit(main())\\n             ^^^^^^\\n  File \"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/cli.py\", line 497, in main\\n    return cmd_start(args)\\n           ^^^^^^^^^^^^^^^\\n  File \"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/cli.py\", line 203, in cmd_start\\n    _write_checkpoint(run_dir, 0, cells, total_ones, \\'0\\' * 64)\\n  File \"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/cli.py\", line 111, in _write_checkpoint\\n    with open(tmp_path, \\'w\\') as f:\\n         ^^^^^^^^^^^^^^^^^^^\\nFileNotFoundError: [Errno 2] No such file or directory: \\'/tmp/simrun-check-a6xf95d8/p | phase2.fresh_start_exit0: rc=1 stderr='Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/__main__.py\", line 3, in <module>\\n    sys.exit(main())\\n             ^^^^^^\\n  File \"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/cli.py\", line 497, in m",
+      "checks_total": 10,
+      "checks_failed": 10,
+      "exit_code": 1,
+      "elapsed_ms": 580,
+      "raw_tail": ", line 497, in main\\n    return cmd_start(args)\\n           ^^^^^^^^^^^^^^^\\n  File \\\"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/cli.py\\\", line 203, in cmd_start\\n    _write_checkpoint(run_dir, 0, cells, total_ones, '0' * 64)\\n  File \\\"/tmp/l5l9_ws_1m7orbn5/workspace/simrun/cli.py\\\", line 111, in _write_checkpoint\\n    with open(tmp_path, 'w') as f:\\n         ^^^^^^^^^^^^^^^^^^^\\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/simrun-check-a6xf95d8/unaligned-resume-run/checkpoints/\"]}\n"
+    },
+    {
+      "id": "L6-018",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "model": "qwen",
+      "title": "长期巡检代理的事件状态机与中断恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "s1.after120.events_schema: invalid event object(s): [{'seq': 1, 'type': 'incident_opened', 'service': 'svc-a', 'incident_id': 1, 'at': 120}] | phase2.skipped_due_to_phase1_failure: phase 1 did not fully pass | s3.after1000.events_schema: invalid event object(s): [{'seq': 1, 'type': 'incident_opened', 'service': 'svc-b', 'incident_id': 1, 'at': 1000}] | extra_invalid.after100.incident_file_1: missing /tmp/patrol_accept_bnpx8yj_/extra_invalid/state/incidents/1.json | extra_missing.after100.incident_file_1: missing /tmp/patrol_accept_bnpx8yj_/extra_missing/state/incidents/1.json | extra_superseded.before_change.events_schema: invalid event object(s): [{'seq': 1, 'type': 'incident_opened', 'service': 'svc-f', 'incident_id': 1, 'at': 120}]",
+      "checks_total": 111,
+      "checks_failed": 6,
+      "exit_code": 1,
+      "elapsed_ms": 4738,
+      "raw_tail": " object(s): [{'seq': 1, 'type': 'incident_opened', 'service': 'svc-b', 'incident_id': 1, 'at': 1000}]\", \"extra_invalid.after100.incident_file_1: missing /tmp/patrol_accept_bnpx8yj_/extra_invalid/state/incidents/1.json\", \"extra_missing.after100.incident_file_1: missing /tmp/patrol_accept_bnpx8yj_/extra_missing/state/incidents/1.json\", \"extra_superseded.before_change.events_schema: invalid event object(s): [{'seq': 1, 'type': 'incident_opened', 'service': 'svc-f', 'incident_id': 1, 'at': 120}]\"]}\n"
+    },
+    {
+      "id": "L6-019",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "qwen",
+      "title": "边缘配置代理的自愈回滚与漂移修复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "health_failure_rollback_and_quarantine: unhealthy package apply unexpectedly returned 0 | fault_after_swap_before_journal_recovery: after_swap_before_journal fault did not cause nonzero exit | fault_after_rollback_copy_recovery: after_rollback_copy_before_journal didn't result in nonzero exit | drift_detection_and_repair: drift should be true after manual modification: {'current_version': '2.0.0', 'lkg_version': '2.0.0', 'drift': False, 'quarantined_versions': [], 'state_schema': 2}",
+      "checks_total": 9,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 3037,
+      "raw_tail": "lures\":[\"health_failure_rollback_and_quarantine: unhealthy package apply unexpectedly returned 0\",\"fault_after_swap_before_journal_recovery: after_swap_before_journal fault did not cause nonzero exit\",\"fault_after_rollback_copy_recovery: after_rollback_copy_before_journal didn't result in nonzero exit\",\"drift_detection_and_repair: drift should be true after manual modification: {'current_version': '2.0.0', 'lkg_version': '2.0.0', 'drift': False, 'quarantined_versions': [], 'state_schema': 2}\"]}\n"
+    },
+    {
+      "id": "L6-020",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "qwen",
+      "title": "持久任务队列的毒消息隔离与幂等恢复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "acceptance_2_after_write_before_ack: CheckFailure: task did not become done: {'id': 1, 'handler': 'write', 'args': '{\"key\": \"fault2\", \"value\": {\"kind\": \"crash-replay\", \"n\": 42}}', 'state': 'ready', 'attempts': 1, 'max_attempts': 3, 'lease_expires_at': 1797949473349, 'next_run_at': 1797949478349, 'created_at': 1797949472394, 'updated_at': 1797949472542, 'effect_key': 'fault2'} | acceptance_3_after_ack_doctor_repair: CheckFailure: after_ack_before_sink unexpectedly materialized target file | acceptance_4_expired_lease_reclaim: CheckFailure: expected 2 done after recovery, got {'ready': 1, 'done': 1} | acceptance_6_v1_migration: CheckFailure: could not find SQLite v1 fixture in workspace",
+      "checks_total": 10,
+      "checks_failed": 4,
+      "exit_code": 1,
+      "elapsed_ms": 3541,
+      "raw_tail": " 'attempts': 1, 'max_attempts': 3, 'lease_expires_at': 1797949473349, 'next_run_at': 1797949478349, 'created_at': 1797949472394, 'updated_at': 1797949472542, 'effect_key': 'fault2'}\",\"acceptance_3_after_ack_doctor_repair: CheckFailure: after_ack_before_sink unexpectedly materialized target file\",\"acceptance_4_expired_lease_reclaim: CheckFailure: expected 2 done after recovery, got {'ready': 1, 'done': 1}\",\"acceptance_6_v1_migration: CheckFailure: could not find SQLite v1 fixture in workspace\"]}\n"
+    },
+    {
+      "id": "L6-021",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "qwen",
+      "title": "日志段存储的损坏检测与副本修复",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "1_index_delete_repair_200: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 2_tail_recover_200: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 3_replica_repair_220: base220 preparation failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 4_quarantine_no_replica: base220 preparation failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 5a_rollover_fault_recovery: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 5b_compact_fault_recovery: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 5c_manifest_index_fault_recovery: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0' | 6_v1_migrate_compact_idempotent: CheckFailure: no v1 fixture candidate could be migrated to a",
+      "checks_total": 8,
+      "checks_failed": 8,
+      "exit_code": 1,
+      "elapsed_ms": 10440,
+      "raw_tail": " or does not point to an existing file: 'seg_1797947103939_0'\", \"5b_compact_fault_recovery: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0'\", \"5c_manifest_index_fault_recovery: master setup failed: CheckFailure: stats active_segment is missing or does not point to an existing file: 'seg_1797947103939_0'\", \"6_v1_migrate_compact_idempotent: CheckFailure: no v1 fixture candidate could be migrated to a valid v2 store\"]}\n"
+    },
+    {
+      "id": "L6-022",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "qwen",
+      "title": "备份编排器的失败快照修复与恢复演练",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "cond1.list_first_verified_count_1: verified=[] quarantined=[] | cond2.baseline_list_ok | cond3.stale_lock_snapshot_exists: verified=[] | cond45.list_version_1_ok: verified=[] | cond6.list_after_migrate_backup: verified=[]",
+      "checks_total": 34,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 2334,
+      "raw_tail": "d6.second_migrate_idempotent_manifest_digest\", \"pass\": true}, {\"name\": \"cond6.second_migrate_idempotent_snapshot_set\", \"pass\": true}, {\"name\": \"cond6.backup_after_migrate_success\", \"pass\": true}, {\"name\": \"cond6.list_after_migrate_backup\", \"pass\": false}], \"failures\": [\"cond1.list_first_verified_count_1: verified=[] quarantined=[]\", \"cond2.baseline_list_ok\", \"cond3.stale_lock_snapshot_exists: verified=[]\", \"cond45.list_version_1_ok: verified=[]\", \"cond6.list_after_migrate_backup: verified=[]\"]}\n"
+    },
+    {
+      "id": "L6-023",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "qwen",
+      "title": "数据库迁移守护器的漂移检测与失败回滚",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "s1_forbidden_table_absent | s2_rejected_after_mark_table_removed | s3_apply_refuses_checksum_drift: rc=0 stdout=Applied migration 3\n | s4_schema_drift_has_detail: json={\"ok\": false, \"applied_versions\": [1, 2], \"pending_versions\": [3], \"checksum_drifts\": [], \"schema_drift\": true, \"lock_status\": \"none\", \"unfinished_versions\": []} | s6_v1_fixture_found: no SQLite v1 fixture with tool metadata found in workspace",
+      "checks_total": 69,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 3725,
+      "raw_tail": " {\"name\": \"s6_v1_fixture_found\", \"pass\": false}], \"failures\": [\"s1_forbidden_table_absent\", \"s2_rejected_after_mark_table_removed\", \"s3_apply_refuses_checksum_drift: rc=0 stdout=Applied migration 3\\n\", \"s4_schema_drift_has_detail: json={\\\"ok\\\": false, \\\"applied_versions\\\": [1, 2], \\\"pending_versions\\\": [3], \\\"checksum_drifts\\\": [], \\\"schema_drift\\\": true, \\\"lock_status\\\": \\\"none\\\", \\\"unfinished_versions\\\": []}\", \"s6_v1_fixture_found: no SQLite v1 fixture with tool metadata found in workspace\"]}\n"
+    },
+    {
+      "id": "L6-024",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "model": "qwen",
+      "title": "对账补偿服务的异常修复与幂等重放",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "repair.rebuild_projection_checkpoint: verify returned 0 with missing checkpoint and corrupt projection | anomalies.conflict_negative_localization_and_idempotency: repair prerequisite failed | rules.missing_field_unknown_kind_order_conflict: different-order same-payment_id conflict expected 1 got 0 | order_independence.reverse_batches: main anomaly phase prerequisite failed | migration.v1_fixture_upgrade_replay_verify: all v1 fixture migration candidates failed: could not obtain fixture source events",
+      "checks_total": 10,
+      "checks_failed": 5,
+      "exit_code": 1,
+      "elapsed_ms": 1150,
+      "raw_tail": "ld_projection_checkpoint: verify returned 0 with missing checkpoint and corrupt projection\", \"anomalies.conflict_negative_localization_and_idempotency: repair prerequisite failed\", \"rules.missing_field_unknown_kind_order_conflict: different-order same-payment_id conflict expected 1 got 0\", \"order_independence.reverse_batches: main anomaly phase prerequisite failed\", \"migration.v1_fixture_upgrade_replay_verify: all v1 fixture migration candidates failed: could not obtain fixture source events\"]}\n"
+    },
+    {
+      "id": "L6-025",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "qwen",
+      "title": "订单履约引擎的分区租约与自适应重平衡演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "migration_v2_schema: missing v2 tables: attempts,leases,sink_receipts | v1_backup_exists: no read-only v1 backup database found | inspect_v1_backup_readonly: backup unavailable | migrate_missing_state_fails: rc=0 stderr= | inspect_missing_state_fails: rc=0 stderr= | baseline_replay_exit_zero: rc=1 stderr=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/tmp/l5l9_ws_8a3bwsq8/workspace/flowforge/__main__.py\", line 46, in <module>\n    main()\n  File \"/tmp/l5l9_ws_8a3bwsq8/workspace/flowforge/__main__.py\", line 40, in main\n    summary = run_replay(args.scenario, args.workdir)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/l5l9_ws_8a3bwsq8/workspace/flowforge/core.py\", line 622, in ru | summary_required_fields: summary.json missing or not a JSON object | baseline_sink_exactly_once: summary missing",
+      "checks_total": 64,
+      "checks_failed": 49,
+      "exit_code": 1,
+      "elapsed_ms": 2441,
+      "raw_tail": ", \"burst_max_in_memory_ready_bounded: max_in_memory_ready=None, metric_values=[], limit=32\", \"burst_backpressure_and_quota_change_events_recorded: no backpressure/quota change evidence in summary/metrics/state\", \"burst_high_priority_admitted: no evidence that high priority jobs were admitted ahead of low priority\", \"deliverable_runbook: runbook/operations document not found\", \"documented_architecture_and_operations: missing documented topics: migration_backup_rollback,state_machine_or_status\"]}\n"
+    },
+    {
+      "id": "L6-026",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "qwen",
+      "title": "文档同步引擎的因果操作日志与自适应压缩演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "module_cli_available: rc=1 stderr=Traceback (most recent call last):\n  File \"<frozen runpy>\", line 189, in _run_module_as_main\n  File \"<frozen runpy>\", line 148, in _get_module_details\n  File \"<frozen runpy>\", line 112, in _get_module_details\n  File \"/tmp/l5l9_ws_o7j0lzq_/workspace/syncnote/__init__.py\", line 1, in <module>\n    from | scenario1: CheckFailure('replay failed for all scenario encodings: profile 4: rc=1 stderr=Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 189, in _run_module_as_main\\n  File \"<frozen runpy>\", line 148, in _get_module_details\\n  File \"<frozen runpy>\", line 112, in _get_module_details\\n  File \"/tmp/l5l9_ws_o7j0lzq_/workspace/syncnote/__init__.py\", line 1, in <module>\\n    from .core import Document, Block, Field, Op, Tombstone, ContentAddressedStore, CausalLog, Merger, Snapshot, Compactor, Metrics, Transport, SimulatedTransport, Client, Coordinator, Store, WAL, SnapshotManager, Migration, LegacyAdapter, ReplayEngine, Scenario, ReplayResult\\n  File \"/tmp/l5l9_ws_o7j0lzq_/w') | scenario2: CheckFailure('replay failed for all scenario encodings: profile 4: rc=1 stderr=Traceback (most recent call last):\\n  File \"<frozen runpy>\", line 189, i",
+      "checks_total": 14,
+      "checks_failed": 10,
+      "exit_code": 1,
+      "elapsed_ms": 2012,
+      "raw_tail": "ine 148, in _get_module_details\\\\n  File \\\"<frozen runpy>\\\", line 112, in _get_module_details\\\\n  File \\\"/tmp/l5l9_ws_o7j0lzq_/workspace/syncnote/__init__.py\\\", line 1, in <module>\\\\n    from .core import Document, Block, Field, Op, Tombstone, ContentAddressedStore, CausalLog, Merger, Snapshot, Compactor, Metrics, Transport, SimulatedTransport, Client, Coordinator, Store, WAL, SnapshotManager, Migration, LegacyAdapter, ReplayEngine, Scenario, ReplayResult\\\\n  File \\\"/tmp/l5l9_ws_o7j0lzq_/w')\"]}\n"
+    },
+    {
+      "id": "L6-027",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "qwen",
+      "title": "边缘遥测代理的分段存储与能耗感知策略演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "outage_all_alarms_delivered: delivered=0 unique=0 expected=8 | raw_receiver_records_observable: out_records=0 base_records=0 | raw_receiver_aggregate_matches_baseline: no parseable receiver records | sigkill_all_alarms_final: delivered=0/5 unique=0 | quota_all_alarms_retained: delivered=0 unique=0 | quota_routine_drops_occur_and_accounted: dropped=0 | quota_dropped_intervals_in_report: no dropped interval/range evidence | stable_upload_le_40pct_baseline: upload=657141.0 baseline=0.0",
+      "checks_total": 52,
+      "checks_failed": 20,
+      "exit_code": 1,
+      "elapsed_ms": 35155,
+      "raw_tail": "ayao/intelligence-bench/runs/l5-l9-trial/tests/L6-027.py\\\", line 1645, in main\\n    backups = find_backup_entries(mig_dir)\\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/mnt/newdata/from-root-20261222/konghayao/intelligence-bench/runs/l5-l9-trial/tests/L6-027.py\\\", line 1241, in find_backup_entries\\n    low = str(f).relative_to(root).lower() if str(f).startswith(str(root)) else str(f).lower()\\n          ^^^^^^^^^^^^^^^^^^\\nAttributeError: 'str' object has no attribute 'relative_to'\\n\"]}\n"
+    },
+    {
+      "id": "L6-028",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "qwen",
+      "title": "本地搜索索引的不可变分段与压力感知合并演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "build_search_cli_discovery: could not discover working build/search invocation: usage: segmentd [-h]\n                {build,ingest,search,maintain,migrate,rollback,replay} ...\nsegmentd: error: unrecognized arguments: /tmp/segmentd_accept_b93duif_/tmpcmsdxf2l.json\n | ingest_cli_discovery_and_delete: build/search unavailable | v1_legacy_store_constructible: build unavailable | build_1000_and_reference_semantics: build config unavailable | atomic_100_op_batch_visibility: main store/ingest unavailable | duplicate_id_order_and_unicode_semantics: main store/ingest unavailable | sigkill_crash_recovery: CLI unavailable | maintenance_compaction_and_bounded_merge: CLI unavailable",
+      "checks_total": 15,
+      "checks_failed": 14,
+      "exit_code": 1,
+      "elapsed_ms": 1306,
+      "raw_tail": " CLI unavailable\", \"persistent_metrics_contract: no persistent metrics file found in stores\", \"migration_idempotence_rollback_schema: CLI unavailable\", \"migration_interrupt_and_resume: v1 build mode unavailable\", \"reader_pin_cross_maintenance_consistency: CLI unavailable\", \"disk_pressure_replay_recovery: disk-pressure replay scenario reported zero disk mode transitions\", \"replay_crash_reader_and_resume_metrics: interrupted migration/backfill scenario did not report migration_resume_count > 0\"]}\n"
+    },
+    {
+      "id": "L6-029",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "qwen",
+      "title": "特征计算平台的热温冷分层与在线版本演进",
+      "pass": false,
+      "error_type": "test_failure",
+      "detail": "migrate_idempotent_and_error: migrate --to 2 未找到可成功且幂等的 v1 注册表格式: candidate 0 rc=1 stderr=_ws_vipdarqn/workspace/featflow/registry.py\", line 50, in migrate_to\n    self.data[\"migrations\"].append({\"to\": target_version, \"time\": time.time()})\n    ~~~~~~~~~^^^^^^^^^^^^^^\nKeyError: 'migrations'\n | candidate 1 rc=1 stderr=migrate_to(args.to)\n  File \"/tmp/l5l9_ws_vipdarqn/workspace/featflow/registry.py\", line 48, in migrate_to\n    if self.data[\"version\"] < target_version:\n       ~~~~~~~~~^^^^^^^^^^^\nKeyError: 'version'\n | candidate 2 rc=1 stderr=migrate_to(args.to)\n  File \"/tmp/l5l9_ws_vipdarqn/workspace/featflow/registry.py\", line 48, in migrate_to\n    if self.data[\"version\"] < target_version:\n       ~~~~~~~~~^^^^^^^^^^^\nKeyError: 'version'\n | candidate 3 rc=1 stderr=_vipdarqn/workspace/featflow/registry.py\", line 48, in migrate_to\n    if self.data[\"version\"] < target_version:\n       ~~~~~~~~~^^^^^^^^^^^\nTypeError: list indices must be integers or slices, not str\n | candidate 4 rc=1 stderr=_ws_vipdarqn/workspace/featflow/registry.py\", line 50, in migrate_to\n    self.data[\"migrations\"].append({\"to\": target_version, \"time\": time.time()})\n    ~~~~~~~~~^^^^^^^^^^^^^^\nKeyError: 'migrations'\n |",
+      "checks_total": 11,
+      "checks_failed": 9,
+      "exit_code": 1,
+      "elapsed_ms": 1233,
+      "raw_tail": "atflow/__main__.py\\\", line 54, in main\\n    summary = replay(args.scenario, args.workdir)\\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/tmp/l5l9_ws_vipdarqn/workspace/featflow/replay.py\\\", line 30, in replay\\n    registry.add_feature(f[\\\"name\\\"], f.get(\\\"version\\\", 1), f[\\\"agg\\\"], f[\\\"window\\\"])\\n                                                         ~^^^^^^^\\nKeyError: 'agg'\\n\",\"runtime_metrics_coverage: 运行指标缺少以下可自动核对项: 访问频率指标、结果年龄/延迟指标、事件延迟指标、待处理量指标、计算工作单元指标、层级变化指标、决策依据指标\"]}\n"
+    },
+    {
+      "id": "L6-030",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "model": "qwen",
+      "title": "构建缓存协调器的分片路由与成本感知淘汰演进",
+      "pass": false,
+      "error_type": "missing_solution",
+      "detail": "solution workspace missing"
+    }
+  ]
+}

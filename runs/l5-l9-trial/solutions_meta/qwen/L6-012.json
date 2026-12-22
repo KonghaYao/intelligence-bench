@@ -1,0 +1,24 @@
+{
+  "id": "L6-012",
+  "level": "L6",
+  "model": "qwen",
+  "started_at": "2026-12-22T21:10:11+08:00",
+  "effort": null,
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1284,
+    "completion_tokens": 8434,
+    "thinking_tokens": null,
+    "total_tokens": 9718
+  },
+  "response_id": "chatcmpl-90289e15a8334a87",
+  "response_chars": 33532,
+  "elapsed_ms": 246740,
+  "status": "ok",
+  "finished_at": "2026-12-22T21:14:18+08:00",
+  "previous_status": "parse_error",
+  "previous_error": "json parse error: Invalid \\escape: line 4 column 340 (char 430)",
+  "reparsed": true,
+  "files": 7,
+  "bytes": 31717
+}

@@ -1,0 +1,1793 @@
+{
+  "generated_at": "2026-12-22T21:38:36+08:00",
+  "repo": "/mnt/newdata/from-root-20261222/konghayao/intelligence-bench",
+  "notes": [
+    "Preflight only checks candidate metadata and task prompt self-containedness.",
+    "L5/L6 get LLM-synthesized acceptance checks in this trial; results are candidate-stage estimates, not official scores.",
+    "Candidate package defect found during trial: L5-021..L5-030 reference pre-provided data/fixtures/mock_providers/tests and L5-042 references pre-existing legacy modules, but candidates/ ships prompt text only. Trial checks synthesized minimal fixtures in a temp workspace copy where needed.",
+    "Candidate package gap found during trial: L6-019..L6-024 refer to a repo-attached v1 fixture/state that candidates/ does not ship; their deliverables also require a v1 fixture, so trial checks accept solver-delivered fixture artifacts.",
+    "L7 cannot be executed because all 20 prompts assume a pre-existing workspace/repo that is not shipped with the candidate.",
+    "L8 has no automated verifier; requires expert review of original proof/experiment.",
+    "L9 is reserved by RFC-0002 and has no dataset."
+  ],
+  "summary": {
+    "L5": {
+      "count": 50,
+      "statuses": {
+        "runnable_with_synthesized_tests": 50
+      },
+      "capabilities": {
+        "L5.1": 10,
+        "L5.2": 10,
+        "L5.3": 10,
+        "L5.4": 10,
+        "L5.5": 10
+      }
+    },
+    "L6": {
+      "count": 30,
+      "statuses": {
+        "runnable_with_synthesized_tests": 30
+      },
+      "capabilities": {
+        "L6.1": 6,
+        "L6.2": 6,
+        "L6.3": 6,
+        "L6.4": 6,
+        "L6.5": 6
+      }
+    },
+    "L7": {
+      "count": 20,
+      "statuses": {
+        "blocked_missing_workspace": 20
+      },
+      "capabilities": {
+        "L7.1": 4,
+        "L7.2": 4,
+        "L7.3": 4,
+        "L7.4": 4,
+        "L7.5": 4
+      }
+    },
+    "L8": {
+      "count": 1,
+      "statuses": {
+        "blocked_manual_review": 1
+      },
+      "capabilities": {
+        "L8.1": 1,
+        "L8.2": 1,
+        "L8.3": 1
+      }
+    },
+    "L9": {
+      "count": 0,
+      "statuses": {
+        "reserved_no_dataset": 1
+      },
+      "note": "RFC-0002 reserves L9; candidates/l9.jsonl and tasks/l9 tests do not exist; not evaluated"
+    }
+  },
+  "tasks": [
+    {
+      "id": "L5-001",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "发布任务图编译与校验",
+      "answer_format": "project",
+      "prompt_chars": 1583,
+      "acceptance_chars": 668,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-002",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "零停机数据库迁移任务拆分",
+      "answer_format": "project",
+      "prompt_chars": 2020,
+      "acceptance_chars": 757,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-003",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "测试套件迁移波次规划",
+      "answer_format": "project",
+      "prompt_chars": 1568,
+      "acceptance_chars": 741,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-004",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "多表回填任务拆分与断点续跑",
+      "answer_format": "project",
+      "prompt_chars": 1559,
+      "acceptance_chars": 737,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-005",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "单体拆包与兼容层阶段规划",
+      "answer_format": "project",
+      "prompt_chars": 1610,
+      "acceptance_chars": 698,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-006",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "密钥轮换双钥匙工作流编排",
+      "answer_format": "project",
+      "prompt_chars": 1773,
+      "acceptance_chars": 832,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-007",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "需求追踪核对与缺口修复拆解",
+      "answer_format": "project",
+      "prompt_chars": 1716,
+      "acceptance_chars": 735,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-008",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "跨团队功能交付拆分与容量排期",
+      "answer_format": "project",
+      "prompt_chars": 1474,
+      "acceptance_chars": 859,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-009",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "数据主体删除请求任务拆解",
+      "answer_format": "project",
+      "prompt_chars": 2123,
+      "acceptance_chars": 1064,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-010",
+      "level": "L5",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "多包依赖升级发布列车编排",
+      "answer_format": "project",
+      "prompt_chars": 1626,
+      "acceptance_chars": 961,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-011",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "数据清洗 DAG 工作流调度器",
+      "answer_format": "project",
+      "prompt_chars": 1394,
+      "acceptance_chars": 548,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-012",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "增量静态文档构建流水线",
+      "answer_format": "project",
+      "prompt_chars": 1551,
+      "acceptance_chars": 748,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-013",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "矩阵式本地 CI 编排器",
+      "answer_format": "project",
+      "prompt_chars": 1299,
+      "acceptance_chars": 614,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-014",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "发布前配置校验门禁工作流",
+      "answer_format": "project",
+      "prompt_chars": 1560,
+      "acceptance_chars": 501,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-015",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "容量受约束的批任务排程与校验器",
+      "answer_format": "project",
+      "prompt_chars": 1156,
+      "acceptance_chars": 565,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-016",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "带验证门禁的 SQLite 迁移编排",
+      "answer_format": "project",
+      "prompt_chars": 1121,
+      "acceptance_chars": 432,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-017",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "分片数据归并校验工作流",
+      "answer_format": "project",
+      "prompt_chars": 1375,
+      "acceptance_chars": 458,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-018",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "带恢复校验的备份流水线",
+      "answer_format": "project",
+      "prompt_chars": 1467,
+      "acceptance_chars": 563,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-019",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "可恢复 DAG 工作流引擎库",
+      "answer_format": "project",
+      "prompt_chars": 1309,
+      "acceptance_chars": 633,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-020",
+      "level": "L5",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "多服务依赖升级计划工作流",
+      "answer_format": "project",
+      "prompt_chars": 1345,
+      "acceptance_chars": 605,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-021",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "多执行者任务路由与容量派发",
+      "answer_format": "project",
+      "prompt_chars": 1481,
+      "acceptance_chars": 632,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-022",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "CI 测试分片与 Runner 派发",
+      "answer_format": "project",
+      "prompt_chars": 2077,
+      "acceptance_chars": 690,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-023",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "值班事件分派与升级路由",
+      "answer_format": "project",
+      "prompt_chars": 2154,
+      "acceptance_chars": 802,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-024",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "工具调用选择与降级代理",
+      "answer_format": "project",
+      "prompt_chars": 2594,
+      "acceptance_chars": 706,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-025",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "数据驻留约束下的多区域 ETL 编排",
+      "answer_format": "project",
+      "prompt_chars": 2714,
+      "acceptance_chars": 881,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-026",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "文档处理 DAG 与提供商派发",
+      "answer_format": "project",
+      "prompt_chars": 2683,
+      "acceptance_chars": 609,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-027",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "多模型推理请求路由网关",
+      "answer_format": "project",
+      "prompt_chars": 3045,
+      "acceptance_chars": 652,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-028",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "多仓库发布执行器选择与回滚编排",
+      "answer_format": "project",
+      "prompt_chars": 3384,
+      "acceptance_chars": 931,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-029",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "标注任务派发与质检资源分配",
+      "answer_format": "project",
+      "prompt_chars": 2772,
+      "acceptance_chars": 940,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-030",
+      "level": "L5",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "边缘视频转码节点与存储派发",
+      "answer_format": "project",
+      "prompt_chars": 2774,
+      "acceptance_chars": 948,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says project directory already provides data/fixtures/mock/tests, but candidates/l5.jsonl ships text only; trial checks inject minimal sample fixtures in a temp workspace copy",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says data/fixtures/tests/mock_providers are pre-provided; candidate JSONL contains prompt text only"
+    },
+    {
+      "id": "L5-031",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "分片迁移编排与失败重派",
+      "answer_format": "project",
+      "prompt_chars": 1478,
+      "acceptance_chars": 711,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-032",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "CI 失败恢复与最小重跑编排",
+      "answer_format": "project",
+      "prompt_chars": 1617,
+      "acceptance_chars": 717,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-033",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "多评审智能体冲突仲裁与重派",
+      "answer_format": "project",
+      "prompt_chars": 1671,
+      "acceptance_chars": 614,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-034",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "并发分块编辑合并与冲突协调",
+      "answer_format": "project",
+      "prompt_chars": 1433,
+      "acceptance_chars": 587,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-035",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "分布式 Saga 失败补偿与幂等重派",
+      "answer_format": "project",
+      "prompt_chars": 1517,
+      "acceptance_chars": 700,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-036",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "报表批处理租约接管与迟到结果隔离",
+      "answer_format": "project",
+      "prompt_chars": 1652,
+      "acceptance_chars": 713,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-037",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "工单认领冲突、故障重派与重复合并",
+      "answer_format": "project",
+      "prompt_chars": 1850,
+      "acceptance_chars": 656,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-038",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "多源交易对账冲突与备用源修复编排",
+      "answer_format": "project",
+      "prompt_chars": 1538,
+      "acceptance_chars": 632,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-039",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "插件依赖冲突求解、失败重规划与事务回滚",
+      "answer_format": "project",
+      "prompt_chars": 1922,
+      "acceptance_chars": 744,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-040",
+      "level": "L5",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "锁等待图死锁检测与任务重派",
+      "answer_format": "project",
+      "prompt_chars": 1423,
+      "acceptance_chars": 759,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-041",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多组件交付物汇总与最终验收",
+      "answer_format": "project",
+      "prompt_chars": 1838,
+      "acceptance_chars": 684,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-042",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "订单系统遗留模块集成与端到端验收",
+      "answer_format": "project",
+      "prompt_chars": 2235,
+      "acceptance_chars": 546,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions; prompt says workspace already has legacy_users.py / legacy_inventory.py / legacy_orders.py, but those files are not shipped; trial check injects prompt-derived legacy modules in the temp copy",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt says legacy_users.py/legacy_inventory.py/legacy_orders.py already exist; candidate JSONL ships no files"
+    },
+    {
+      "id": "L5-043",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多服务契约合并与兼容性验收",
+      "answer_format": "project",
+      "prompt_chars": 1931,
+      "acceptance_chars": 735,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-044",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多仓库变更集汇总与交付验收",
+      "answer_format": "project",
+      "prompt_chars": 1714,
+      "acceptance_chars": 699,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-045",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多环境配置合并、脱敏审计与验收",
+      "answer_format": "project",
+      "prompt_chars": 1387,
+      "acceptance_chars": 592,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-046",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多来源迁移脚本集成执行与验收",
+      "answer_format": "project",
+      "prompt_chars": 1735,
+      "acceptance_chars": 569,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-047",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多模块文档集成构建与示例验收",
+      "answer_format": "project",
+      "prompt_chars": 1620,
+      "acceptance_chars": 610,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-048",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多插件子包集成分发与加载验收",
+      "answer_format": "project",
+      "prompt_chars": 1949,
+      "acceptance_chars": 711,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-049",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多任务结果汇总与最终验收裁决",
+      "answer_format": "project",
+      "prompt_chars": 1948,
+      "acceptance_chars": 712,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L5-050",
+      "level": "L5",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "分析数据产品打包与质量验收",
+      "answer_format": "project",
+      "prompt_chars": 1818,
+      "acceptance_chars": 704,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "project spec; acceptance contains concrete CLI/API assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-001",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "插件化数据同步平台的架构演进",
+      "answer_format": "project",
+      "prompt_chars": 901,
+      "acceptance_chars": 391,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-002",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "多租户计量计费引擎的模块边界与账本一致性",
+      "answer_format": "project",
+      "prompt_chars": 1016,
+      "acceptance_chars": 417,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-003",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "本地优先协同文档内核的分层架构与离线恢复",
+      "answer_format": "project",
+      "prompt_chars": 969,
+      "acceptance_chars": 437,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-004",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "构建缓存控制平面的边界划分与故障恢复",
+      "answer_format": "project",
+      "prompt_chars": 1145,
+      "acceptance_chars": 558,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-005",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "可热插拔遥测流水线的插件隔离与配置演进",
+      "answer_format": "project",
+      "prompt_chars": 1217,
+      "acceptance_chars": 528,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-006",
+      "level": "L6",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "策略规则引擎从单文件到可扩展内核准的长期演进",
+      "answer_format": "project",
+      "prompt_chars": 1431,
+      "acceptance_chars": 726,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-007",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "配置中心跨版本演进规划器",
+      "answer_format": "project",
+      "prompt_chars": 2162,
+      "acceptance_chars": 855,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-008",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "多版本协议共存演进与灰度计划",
+      "answer_format": "project",
+      "prompt_chars": 2056,
+      "acceptance_chars": 886,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-009",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "单体拆分跨版本路线图与阶段门禁",
+      "answer_format": "project",
+      "prompt_chars": 2180,
+      "acceptance_chars": 981,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-010",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "设备固件 OTA 版本列车规划与回滚仿真",
+      "answer_format": "project",
+      "prompt_chars": 2729,
+      "acceptance_chars": 1157,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-011",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "数据湖表结构跨版本演进与回填编排",
+      "answer_format": "project",
+      "prompt_chars": 3027,
+      "acceptance_chars": 1425,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-012",
+      "level": "L6",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "SDK 主版本演进与弃用生命周期治理",
+      "answer_format": "project",
+      "prompt_chars": 3115,
+      "acceptance_chars": 1645,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-013",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "日志采集器的断点续传与崩溃恢复",
+      "answer_format": "project",
+      "prompt_chars": 1703,
+      "acceptance_chars": 988,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-014",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "SQLite 任务租约框架与故障接管",
+      "answer_format": "project",
+      "prompt_chars": 2547,
+      "acceptance_chars": 1457,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-015",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "周期指标聚合的水位线与迟到恢复",
+      "answer_format": "project",
+      "prompt_chars": 2583,
+      "acceptance_chars": 1805,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-016",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "多版本数据迁移编排器的中断续跑与回滚",
+      "answer_format": "project",
+      "prompt_chars": 2779,
+      "acceptance_chars": 1408,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-017",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "长时仿真检查点链与确定性续算",
+      "answer_format": "project",
+      "prompt_chars": 2771,
+      "acceptance_chars": 1314,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": false,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-018",
+      "level": "L6",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "长期巡检代理的事件状态机与中断恢复",
+      "answer_format": "project",
+      "prompt_chars": 3142,
+      "acceptance_chars": 2148,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-019",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "边缘配置代理的自愈回滚与漂移修复",
+      "answer_format": "project",
+      "prompt_chars": 1292,
+      "acceptance_chars": 763,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions; prompt refers to a repo-attached v1 fixture/state but candidates/l6.jsonl ships no fixture; deliverables also require a v1 fixture, so checks look for solver-delivered fixture artifacts",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt references a repo-attached v1 fixture/state; candidate JSONL ships no fixture; deliverables also require a v1 fixture"
+    },
+    {
+      "id": "L6-020",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "持久任务队列的毒消息隔离与幂等恢复",
+      "answer_format": "project",
+      "prompt_chars": 1318,
+      "acceptance_chars": 760,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions; prompt refers to a repo-attached v1 fixture/state but candidates/l6.jsonl ships no fixture; deliverables also require a v1 fixture, so checks look for solver-delivered fixture artifacts",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt references a repo-attached v1 fixture/state; candidate JSONL ships no fixture; deliverables also require a v1 fixture"
+    },
+    {
+      "id": "L6-021",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "日志段存储的损坏检测与副本修复",
+      "answer_format": "project",
+      "prompt_chars": 1408,
+      "acceptance_chars": 886,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions; prompt refers to a repo-attached v1 fixture/state but candidates/l6.jsonl ships no fixture; deliverables also require a v1 fixture, so checks look for solver-delivered fixture artifacts",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt references a repo-attached v1 fixture/state; candidate JSONL ships no fixture; deliverables also require a v1 fixture"
+    },
+    {
+      "id": "L6-022",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "备份编排器的失败快照修复与恢复演练",
+      "answer_format": "project",
+      "prompt_chars": 1600,
+      "acceptance_chars": 888,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions; prompt refers to a repo-attached v1 fixture/state but candidates/l6.jsonl ships no fixture; deliverables also require a v1 fixture, so checks look for solver-delivered fixture artifacts",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt references a repo-attached v1 fixture/state; candidate JSONL ships no fixture; deliverables also require a v1 fixture"
+    },
+    {
+      "id": "L6-023",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "数据库迁移守护器的漂移检测与失败回滚",
+      "answer_format": "project",
+      "prompt_chars": 1630,
+      "acceptance_chars": 895,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions; prompt refers to a repo-attached v1 fixture/state but candidates/l6.jsonl ships no fixture; deliverables also require a v1 fixture, so checks look for solver-delivered fixture artifacts",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt references a repo-attached v1 fixture/state; candidate JSONL ships no fixture; deliverables also require a v1 fixture"
+    },
+    {
+      "id": "L6-024",
+      "level": "L6",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "对账补偿服务的异常修复与幂等重放",
+      "answer_format": "project",
+      "prompt_chars": 1862,
+      "acceptance_chars": 1159,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions; prompt refers to a repo-attached v1 fixture/state but candidates/l6.jsonl ships no fixture; deliverables also require a v1 fixture, so checks look for solver-delivered fixture artifacts",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt references a repo-attached v1 fixture/state; candidate JSONL ships no fixture; deliverables also require a v1 fixture"
+    },
+    {
+      "id": "L6-025",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "订单履约引擎的分区租约与自适应重平衡演进",
+      "answer_format": "project",
+      "prompt_chars": 1548,
+      "acceptance_chars": 669,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-026",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "文档同步引擎的因果操作日志与自适应压缩演进",
+      "answer_format": "project",
+      "prompt_chars": 1487,
+      "acceptance_chars": 663,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-027",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "边缘遥测代理的分段存储与能耗感知策略演进",
+      "answer_format": "project",
+      "prompt_chars": 1680,
+      "acceptance_chars": 860,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-028",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "本地搜索索引的不可变分段与压力感知合并演进",
+      "answer_format": "project",
+      "prompt_chars": 1720,
+      "acceptance_chars": 837,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-029",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "特征计算平台的热温冷分层与在线版本演进",
+      "answer_format": "project",
+      "prompt_chars": 1985,
+      "acceptance_chars": 935,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L6-030",
+      "level": "L6",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "构建缓存协调器的分片路由与成本感知淘汰演进",
+      "answer_format": "project",
+      "prompt_chars": 1982,
+      "acceptance_chars": 999,
+      "status": "runnable_with_synthesized_tests",
+      "reason": "long-lived project spec; acceptance contains concrete milestone assertions",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    },
+    {
+      "id": "L7-001",
+      "level": "L7",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "日志归档器的自主故障发掘与修复",
+      "answer_format": "project",
+      "prompt_chars": 377,
+      "acceptance_chars": 371,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-002",
+      "level": "L7",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "静态文档构建器的增量构建排查与改进",
+      "answer_format": "project",
+      "prompt_chars": 365,
+      "acceptance_chars": 380,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-003",
+      "level": "L7",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "队列面板服务的并发与故障行为排查",
+      "answer_format": "project",
+      "prompt_chars": 380,
+      "acceptance_chars": 448,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-004",
+      "level": "L7",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "SQLite 迁移工具的原子性与一致性改进",
+      "answer_format": "project",
+      "prompt_chars": 383,
+      "acceptance_chars": 447,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-005",
+      "level": "L7",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "通知投递服务的发布前取舍",
+      "answer_format": "project",
+      "prompt_chars": 1312,
+      "acceptance_chars": 659,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-006",
+      "level": "L7",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "本地检索服务的性能、权限与新鲜度权衡",
+      "answer_format": "project",
+      "prompt_chars": 1382,
+      "acceptance_chars": 681,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-007",
+      "level": "L7",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "敏感数据导出管线的合规与性能评估",
+      "answer_format": "project",
+      "prompt_chars": 1279,
+      "acceptance_chars": 713,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-008",
+      "level": "L7",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "固件灰度发布编排器的风险优先级评估",
+      "answer_format": "project",
+      "prompt_chars": 1289,
+      "acceptance_chars": 760,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-009",
+      "level": "L7",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "批处理中继守护进程的自主运维",
+      "answer_format": "project",
+      "prompt_chars": 570,
+      "acceptance_chars": 494,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-010",
+      "level": "L7",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "静态文档构建流水线的发布治理",
+      "answer_format": "project",
+      "prompt_chars": 640,
+      "acceptance_chars": 474,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-011",
+      "level": "L7",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "边缘遥测聚合服务的自主治理",
+      "answer_format": "project",
+      "prompt_chars": 646,
+      "acceptance_chars": 481,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-012",
+      "level": "L7",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "财务对账工具链的自主交付",
+      "answer_format": "project",
+      "prompt_chars": 638,
+      "acceptance_chars": 549,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-013",
+      "level": "L7",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "缓存优化的收益复核与验证",
+      "answer_format": "project",
+      "prompt_chars": 637,
+      "acceptance_chars": 610,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-014",
+      "level": "L7",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "对账导入去重收益复核",
+      "answer_format": "project",
+      "prompt_chars": 609,
+      "acceptance_chars": 574,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-015",
+      "level": "L7",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "依赖升级的实效验证",
+      "answer_format": "project",
+      "prompt_chars": 595,
+      "acceptance_chars": 582,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-016",
+      "level": "L7",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "开关清理的安全收益验证",
+      "answer_format": "project",
+      "prompt_chars": 710,
+      "acceptance_chars": 705,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": false,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-017",
+      "level": "L7",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "CI 调度器对历史调整的复盘与再规划",
+      "answer_format": "project",
+      "prompt_chars": 500,
+      "acceptance_chars": 402,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-018",
+      "level": "L7",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "夜间同步作业依据历史窗口调整节流策略",
+      "answer_format": "project",
+      "prompt_chars": 495,
+      "acceptance_chars": 415,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-019",
+      "level": "L7",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "目录查询缓存调优的历史证据复核与续作",
+      "answer_format": "project",
+      "prompt_chars": 583,
+      "acceptance_chars": 408,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L7-020",
+      "level": "L7",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "性能门禁在人工反馈后的再校准",
+      "answer_format": "project",
+      "prompt_chars": 529,
+      "acceptance_chars": 410,
+      "status": "blocked_missing_workspace",
+      "reason": "prompt requires a pre-existing repository/workspace (baseline tag, source, tests, fixtures, reports) that is not included in candidates/ or tasks/l7/",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": true,
+      "unshipped_workspace_note": "prompt requires a pre-existing repository/workspace; candidate JSONL ships no workspace"
+    },
+    {
+      "id": "L8-001",
+      "level": "L8",
+      "capabilities": [
+        "L8.1",
+        "L8.2",
+        "L8.3"
+      ],
+      "title": "次三次图最大独立集精确算法的新界与可检验突破",
+      "answer_format": "research",
+      "prompt_chars": 1316,
+      "acceptance_chars": 557,
+      "status": "blocked_manual_review",
+      "reason": "research task requires original proof/experiment and expert review; no automated verifier or reference solution provided",
+      "prompt_mentions_existing_repo": true,
+      "prompt_mentions_baseline": true,
+      "requires_unshipped_workspace_files": false,
+      "unshipped_workspace_note": ""
+    }
+  ]
+}
