@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "intelligence-bench",
+  "candidate_index_version": "v0.1.0",
+  "status": "candidate",
+  "total": 501,
+  "levels": {
+    "L1": {
+      "count": 100,
+      "file": "candidates/l1.jsonl",
+      "sha256": "3dc4e2bf51cd42eef9b4d69d72cdc03004cfa2c4d34724babd429d3c46dfa064",
+      "capability_counts": {
+        "L1.1": 34,
+        "L1.2": 33,
+        "L1.3": 33
+      }
+    },
+    "L2": {
+      "count": 100,
+      "file": "candidates/l2.jsonl",
+      "sha256": "0e7a21b9fcda8c9dcd3b45bb81249f11e974200779ac884d80a22cafe7587739",
+      "capability_counts": {
+        "L2.1": 34,
+        "L2.2": 33,
+        "L2.3": 33
+      }
+    },
+    "L3": {
+      "count": 100,
+      "file": "candidates/l3.jsonl",
+      "sha256": "699cc4a04b7587e7b8108ba32819676eb9ca80030c3b4b4147dbfc6a4a843d7d",
+      "capability_counts": {
+        "L3.1": 50,
+        "L3.2": 50
+      }
+    },
+    "L4": {
+      "count": 100,
+      "file": "candidates/l4.jsonl",
+      "sha256": "8dde3e5e3797f2058b1a8f845f2eed6b70a96336699388beb2b77451759801b3",
+      "capability_counts": {
+        "L4.1": 34,
+        "L4.2": 33,
+        "L4.3": 33
+      }
+    },
+    "L5": {
+      "count": 50,
+      "file": "candidates/l5.jsonl",
+      "sha256": "a88b9468a75fe117d55a6d727c31f1892d496ed8d4066548e5047e2fc6d3372c",
+      "capability_counts": {
+        "L5.1": 10,
+        "L5.2": 10,
+        "L5.3": 10,
+        "L5.4": 10,
+        "L5.5": 10
+      }
+    },
+    "L6": {
+      "count": 30,
+      "file": "candidates/l6.jsonl",
+      "sha256": "78209b713e6e84bdfa4682456fc49681b87b52f621d80211332503f8febaf73a",
+      "capability_counts": {
+        "L6.1": 6,
+        "L6.2": 6,
+        "L6.3": 6,
+        "L6.4": 6,
+        "L6.5": 6
+      }
+    },
+    "L7": {
+      "count": 20,
+      "file": "candidates/l7.jsonl",
+      "sha256": "2a61cebd5a57095a18d10478f3b3aeb8a2953b4a4f9ba98d36b9a88fe8ea85bb",
+      "capability_counts": {
+        "L7.1": 4,
+        "L7.2": 4,
+        "L7.3": 4,
+        "L7.4": 4,
+        "L7.5": 4
+      }
+    },
+    "L8": {
+      "count": 1,
+      "file": "candidates/l8.jsonl",
+      "sha256": "436cd779089280c27beec0e765a5c1295544e0d465c2f31130095fb0a74ff7c8",
+      "capability_counts": {
+        "L8.1": 1,
+        "L8.2": 1,
+        "L8.3": 1
+      }
+    }
+  },
+  "source_counts": {
+    "original": 501,
+    "upstream": 0
+  },
+  "files_sha256": {
+    "candidates/l1.jsonl": "3dc4e2bf51cd42eef9b4d69d72cdc03004cfa2c4d34724babd429d3c46dfa064",
+    "candidates/l2.jsonl": "0e7a21b9fcda8c9dcd3b45bb81249f11e974200779ac884d80a22cafe7587739",
+    "candidates/l3.jsonl": "699cc4a04b7587e7b8108ba32819676eb9ca80030c3b4b4147dbfc6a4a843d7d",
+    "candidates/l4.jsonl": "8dde3e5e3797f2058b1a8f845f2eed6b70a96336699388beb2b77451759801b3",
+    "candidates/l5.jsonl": "a88b9468a75fe117d55a6d727c31f1892d496ed8d4066548e5047e2fc6d3372c",
+    "candidates/l6.jsonl": "78209b713e6e84bdfa4682456fc49681b87b52f621d80211332503f8febaf73a",
+    "candidates/l7.jsonl": "2a61cebd5a57095a18d10478f3b3aeb8a2953b4a4f9ba98d36b9a88fe8ea85bb",
+    "candidates/l8.jsonl": "436cd779089280c27beec0e765a5c1295544e0d465c2f31130095fb0a74ff7c8"
+  },
+  "generated_on": "2026-12-22",
+  "notes": "这是 intelligence-bench 的候选题集索引（501 条），不是正式 Harbor 任务包；候选答案与验收条件尚未经过形式化验证，也未经过模型实测。source 全部为自编原创（original=501，upstream=0）。整理时仅做一处最小修复：L3-041 原标题与 L3-024 重复（“十六进制颜色转 RGB”），已改为“十六进制颜色转 RGB（严格格式校验）”，其余题目字段未改动。 后续按独立验证报告修复两处内容硬伤：L2-058 修正 answer/acceptance 中 fragments=5、chests=4（scoring 保持通用表述不变）；L3-066 将公开测试 top_k_words(\"B a b\", 1) 的错误期望 [(\"a\", 1)] 修正为 [(\"b\", 2)]，acceptance 与 scoring 保持与公开测试一致。"
+}

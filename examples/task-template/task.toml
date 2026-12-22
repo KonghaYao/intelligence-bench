@@ -1,0 +1,6 @@
+# 示例元数据模板，字段以接入 Harbor 时的版本为准。
+id = "template-000"
+level = "L1"
+capabilities = ["L1.1"]
+domain = "example"
+status = "template"

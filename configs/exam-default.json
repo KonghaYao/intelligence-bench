@@ -1,0 +1,13 @@
+{
+  "protocol": "intelligence-bench-exam-v1",
+  "attempts_per_task": 1,
+  "retake_allowed": false,
+  "pending_state": false,
+  "pass_ratio": 0.9,
+  "task_score": "binary_equal_weight",
+  "strict_cumulative": true,
+  "record_platform_errors_separately": true,
+  "metrics": ["tokens", "steps", "pass_rate"],
+  "highest_awardable_level": "L8",
+  "reserved_levels": ["L9"]
+}
