@@ -1,6 +1,6 @@
 # intelligence-bench 候选题索引
 
-本目录保存 intelligence-bench 的 501 条候选题，按层级拆分为 `l1.jsonl` 至 `l8.jsonl` 八个 JSONL 文件，并由 `manifest.json` 记录数量、能力分布、来源统计与文件 SHA-256。候选题集用于后续的形式化核验与 Harbor 任务转换，**不是正式评测包，也未经过模型实测**。
+本目录保存 intelligence-bench 的 501 条候选题，按层级拆分为 `l1.jsonl` 至 `l8.jsonl` 八个 JSONL 文件，并由 `manifest.json` 记录数量、能力分布、来源统计与文件 SHA-256。候选题集用于后续的形式化核验与 Harbor 任务转换，**不是正式评测包**；候选阶段仅做过本地难度校准试跑，未形成正式评测结果。
 
 ## 一、文件
 
@@ -61,8 +61,8 @@
 
 - `original`：自编题，基于通用任务形式自行编写题干、答案与验收条件；当前 L1、L2、L5–L8 共 301 条为 `original`，可在扩展字段 `basis` 中说明参考理念。
 - `upstream`：来自已核实的外部来源，必须同时提供 `name`、`url`、`item_id`、`license`，且 `url` 以 `http://` 或 `https://` 开头。当前 L3、L4 共 200 条为 `upstream`：
-  - L3：50 条 L3.1 来自 HumanEval+（`evalplus/humanevalplus`，item_id 形如 `HumanEval/0`，选取官方测试可解析且参考解较长的 50 题）；50 条 L3.2 来自 BigCodeBench v0.1.4 的纯标准库题子集（`bigcode/bigcodebench`，item_id 形如 `BigCodeBench/1`，按实现复杂度选取）。
-  - L4：100 条来自 TACO test split（`BAAI/TACO`，item_id 形如 `TACO/test/0000`），均为 MEDIUM_HARD/HARD/VERY_HARD 难度且参考解已通过官方测试的题目，并已排除依赖图片、参考解超时及存在构造/多解歧义的题目；来源覆盖 Codeforces 60、CodeChef 34、HackerRank 6，能力分布为 L4.1=34、L4.2=33、L4.3=33。
+  - L3：50 条 L3.1 来自 HumanEval+（`evalplus/humanevalplus`，item_id 形如 `HumanEval/0`，选取官方测试可解析且参考解较长的 50 题）；50 条 L3.2 来自 BigCodeBench v0.1.4 的纯标准库题子集（`bigcode/bigcodebench`，item_id 形如 `BigCodeBench/1`，从候选中选取两参考模型校准均通过、且参考解较长的 50 题，使难度与 L3.1 对齐）。
+  - L4：100 条来自 TACO test split（`BAAI/TACO`，item_id 形如 `TACO/test/0000`），均为参考解已通过官方测试的题目，并已排除依赖图片、参考解超时及存在构造/多解歧义的题目；难度覆盖 MEDIUM 28、MEDIUM_HARD 24、HARD 24、VERY_HARD 24，来源覆盖 Codeforces 60、CodeChef 34、HackerRank 6，能力分布为 L4.1=34、L4.2=33、L4.3=33。选题按两参考模型校准结果平衡三个能力子集的难度。
   - 上游记录的 `source` 还附带 `version`（数据集 commit/版本）；TACO 题目另附 `problem_url`、`problem_source`、`difficulty`。上述上游数据集许可证均为 Apache-2.0。题干保留上游原始英文表述并加中文作答说明；L3/L4 参考实现已分别用上游官方测试集复核通过（HumanEval+ 官方测试辅助函数依赖 numpy，其余测试仅需 Python 标准库）。
 
 ## 五、候选与正式题目的区别
@@ -71,7 +71,7 @@
 
 - 当前目录没有 `task.toml`、`instruction.md`、`tests/`、`solution/` 等 Harbor 任务结构，需后续逐题转换。
 - L1/L2 与 L5–L8 的参考答案与验收条件仍只作文本记录；L3/L4 参考实现已分别对照 HumanEval+、BigCodeBench 与 TACO 官方测试集复核通过，但隐藏测试与验收脚本尚未转换为仓库内可执行的 Harbor 测试，仍可能存在表述歧义或环境差异。
-- 尚未针对当前上游替换后的题集进行模型实测与区分度分析；在完成逐题核验与实测前，不得把候选题直接当作正式评测结果使用。
+- 当前 L3/L4 选题仅使用本地候选试跑做过难度校准，尚未进行正式模型评测与完整区分度分析；在完成逐题核验与正式实测前，不得把候选题直接当作正式评测结果使用。
 
 ## 六、校验
 
@@ -93,4 +93,5 @@ python3 -B -m unittest discover -s tests -v
 
 - 合并 32 个候选分片时仅做一处最小修复：`L3-041` 原标题与 `L3-024` 重复（均为“十六进制颜色转 RGB”），已将 `L3-041` 标题改为“十六进制颜色转 RGB（严格格式校验）”；该条旧 L3 自编题已在 2026-12-22 的上游替换中整体移除。
 - 2026-12-22：完成 100 条 L2 候选题的逐条独立复算与审计，修复 `L2-027`、`L2-065`、`L2-079`、`L2-088`、`L2-096`、`L2-005`、`L2-015`（详见 `manifest.json` 的 `notes`）。
-- 2026-12-22：将 L3、L4 共 200 条候选题全部替换为上游 benchmark 题目。L3 由 HumanEval+ 较难子集 50 条（L3.1）与 BigCodeBench v0.1.4 纯标准库子集 50 条（L3.2）组成；L4 由 TACO test split 中已通过参考解验证的 MEDIUM_HARD/HARD/VERY_HARD 题目 100 条组成（L4.1/L4.2/L4.3 = 34/33/33）。200 条参考答案均以对应上游官方测试集复核通过；HumanEval+ 官方测试辅助函数使用 numpy，其余测试仅需标准库。
+- 2026-12-22：将 L3、L4 共 200 条候选题全部替换为上游 benchmark 题目。L3 由 HumanEval+ 较难子集 50 条（L3.1）与 BigCodeBench v0.1.4 纯标准库子集 50 条（L3.2）组成；L4 由 TACO test split 中已通过参考解验证的题目 100 条组成（L4.1/L4.2/L4.3 = 34/33/33）。200 条参考答案均以对应上游官方测试集复核通过；HumanEval+ 官方测试辅助函数使用 numpy，其余测试仅需标准库。
+- 2026-12-22：针对试跑暴露的子集难度不均衡重新校准 L3/L4 选题。L3 保留 L3.1 50 题不变，L3.2 改为两参考模型均通过的 BigCodeBench 50 题（同难度下优先较长参考解），使 L3.1/L3.2 通过率差由 38–46 个百分点降至 0–2 个百分点。L4 从 TACO 合格池重选 100 题，保持能力配额 34/33/33 与来源 60/34/6，难度覆盖 MEDIUM/MEDIUM_HARD/HARD/VERY_HARD，并按两参考模型校准结果将三个能力子集通过率控制在 Qwen 41.2%/42.4%/42.4%、DeepSeek 61.8%/60.6%/60.6%（能力间极差约 1 个百分点）；200 条参考答案重新以官方测试复核通过 200/200。

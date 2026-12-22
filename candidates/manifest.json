@@ -28,7 +28,7 @@
     "L3": {
       "count": 100,
       "file": "candidates/l3.jsonl",
-      "sha256": "d0f095f2c9df0cb0bd91d680213104541fc5726275b6653c5f413a8fbced5ac8",
+      "sha256": "23b540456eb30fd0acc63eb6c5bba6d2d4e26b3bbd083df58e7cf38b8a5641b5",
       "capability_counts": {
         "L3.1": 50,
         "L3.2": 50
@@ -37,7 +37,7 @@
     "L4": {
       "count": 100,
       "file": "candidates/l4.jsonl",
-      "sha256": "ccc536b54246b242853ad168b59e250f9feab732fb2753eaf2d4f78fb97f7e10",
+      "sha256": "6e121cd55103eb5fa624de337653607c5ad77a453649e10bb898bcc07ef8e18e",
       "capability_counts": {
         "L4.1": 34,
         "L4.2": 33,
@@ -98,13 +98,13 @@
   "files_sha256": {
     "candidates/l1.jsonl": "3dc4e2bf51cd42eef9b4d69d72cdc03004cfa2c4d34724babd429d3c46dfa064",
     "candidates/l2.jsonl": "e3f5001f9afc2707d95d9bffd7fc9c8b7aae4e12d8a9eeb47c56dadab5a857e6",
-    "candidates/l3.jsonl": "d0f095f2c9df0cb0bd91d680213104541fc5726275b6653c5f413a8fbced5ac8",
-    "candidates/l4.jsonl": "ccc536b54246b242853ad168b59e250f9feab732fb2753eaf2d4f78fb97f7e10",
+    "candidates/l3.jsonl": "23b540456eb30fd0acc63eb6c5bba6d2d4e26b3bbd083df58e7cf38b8a5641b5",
+    "candidates/l4.jsonl": "6e121cd55103eb5fa624de337653607c5ad77a453649e10bb898bcc07ef8e18e",
     "candidates/l5.jsonl": "a88b9468a75fe117d55a6d727c31f1892d496ed8d4066548e5047e2fc6d3372c",
     "candidates/l6.jsonl": "78209b713e6e84bdfa4682456fc49681b87b52f621d80211332503f8febaf73a",
     "candidates/l7.jsonl": "2a61cebd5a57095a18d10478f3b3aeb8a2953b4a4f9ba98d36b9a88fe8ea85bb",
     "candidates/l8.jsonl": "436cd779089280c27beec0e765a5c1295544e0d465c2f31130095fb0a74ff7c8"
   },
   "generated_on": "2026-12-22",
-  "notes": "这是 intelligence-bench 的候选题集索引（501 条），不是正式 Harbor 任务包；候选答案与验收条件尚未经过形式化验证，也未经过模型实测。source 全部为自编原创（original=501，upstream=0）。整理时仅做一处最小修复：L3-041 原标题与 L3-024 重复（“十六进制颜色转 RGB”），已改为“十六进制颜色转 RGB（严格格式校验）”，其余题目字段未改动。 后续按独立验证报告修复两处内容硬伤：L2-058 修正 answer/acceptance 中 fragments=5、chests=4（scoring 保持通用表述不变）；L3-066 将公开测试 top_k_words(\"B a b\", 1) 的错误期望 [(\"a\", 1)] 修正为 [(\"b\", 2)]，acceptance 与 scoring 保持与公开测试一致。 后续对 100 条 L2 候选题逐条独立审计后修复：L2-027 规则补充“删除冒号后的空格”与答案对齐；L2-065 题干“编号”改为“字母代号”与答案 E,C,B,F 对齐；L2-079/L2-088/L2-096 的 answer 由布尔值改为字符串 \"true\"/\"false\" 以与 acceptance/scoring 一致；L2-005、L2-015 澄清输出模板与补零宽度措辞（答案不变）。L2-005/015/027/065 的答案字段未改动。 2026-12-22 将 L3、L4 共 200 条候选题全部替换为上游 benchmark 题目：L3 由 HumanEval+（50 条，L3.1，evalplus/humanevalplus，较难子集）与 BigCodeBench v0.1.4 纯标准库子集（50 条，L3.2，bigcode/bigcodebench）组成；L4 由 TACO test split 中 MEDIUM_HARD/HARD/VERY_HARD 难度、已通过参考解验证且排除构造/多解歧义题的 100 条组成（Codeforces 60、CodeChef 34、HackerRank 6；L4.1=34、L4.2=33、L4.3=33，BAAI/TACO）。200 条参考答案均已用上游官方测试集复核通过（HumanEval+ 官方测试辅助函数依赖 numpy，其余测试仅需 Python 标准库）；L3/L4 旧自编题已全部移除，source_counts 更新为 original=301、upstream=200。"
+  "notes": "这是 intelligence-bench 的候选题集索引（501 条），不是正式 Harbor 任务包；候选答案与验收条件尚未经过形式化验证，也未经过正式模型评测（仅做过本地候选校准试跑）。source 全部为自编原创（original=501，upstream=0）。整理时仅做一处最小修复：L3-041 原标题与 L3-024 重复（“十六进制颜色转 RGB”），已改为“十六进制颜色转 RGB（严格格式校验）”，其余题目字段未改动。 后续按独立验证报告修复两处内容硬伤：L2-058 修正 answer/acceptance 中 fragments=5、chests=4（scoring 保持通用表述不变）；L3-066 将公开测试 top_k_words(\"B a b\", 1) 的错误期望 [(\"a\", 1)] 修正为 [(\"b\", 2)]，acceptance 与 scoring 保持与公开测试一致。 后续对 100 条 L2 候选题逐条独立审计后修复：L2-027 规则补充“删除冒号后的空格”与答案对齐；L2-065 题干“编号”改为“字母代号”与答案 E,C,B,F 对齐；L2-079/L2-088/L2-096 的 answer 由布尔值改为字符串 \"true\"/\"false\" 以与 acceptance/scoring 一致；L2-005、L2-015 澄清输出模板与补零宽度措辞（答案不变）。L2-005/015/027/065 的答案字段未改动。 2026-12-22 将 L3、L4 共 200 条候选题全部替换为上游 benchmark 题目：L3 由 HumanEval+（50 条，L3.1，evalplus/humanevalplus，较难子集）与 BigCodeBench v0.1.4 纯标准库子集（50 条，L3.2，bigcode/bigcodebench）组成；L4 由 TACO test split 中 MEDIUM_HARD/HARD/VERY_HARD 难度、已通过参考解验证且排除构造/多解歧义题的 100 条组成（Codeforces 60、CodeChef 34、HackerRank 6；L4.1=34、L4.2=33、L4.3=33，BAAI/TACO）。200 条参考答案均已用上游官方测试集复核通过（HumanEval+ 官方测试辅助函数依赖 numpy，其余测试仅需 Python 标准库）；L3/L4 旧自编题已全部移除，source_counts 更新为 original=301、upstream=200。 2026-12-22 难度校准：针对试跑暴露的子集难度不均衡，对 L3/L4 重新校准选题。L3 保留 L3.1 的 HumanEval+ 50 题不变；L3.2 从 BigCodeBench v0.1.4 纯标准库候选中选取两参考模型（Qwen3.8-27B、DeepSeek-V4.1-Flash）均通过的 50 题（同难度下优先参考解较长者），使其校准通过率与 L3.1 对齐，L3.1/L3.2 通过率差由 38–46 个百分点降至 0–2 个百分点。L4 从 TACO 合格池重新选取 100 题，按语义标签保持 L4.1=34、L4.2=33、L4.3=33，来源覆盖 Codeforces 60、CodeChef 34、HackerRank 6，难度分布为 MEDIUM 28、MEDIUM_HARD 24、HARD 24、VERY_HARD 24；三个能力子集的校准通过率控制为 Qwen3.8-27B 41.2%/42.4%/42.4%、DeepSeek-V4.1-Flash 61.8%/60.6%/60.6%，能力间极差由 32/41 个百分点降至约 1 个百分点，总体校准通过率为 Qwen 42/100、DeepSeek 61/100（原选取为 34/100、55/100）。200 条参考答案已重新使用上游官方测试集复核通过（200/200）。上述校准试跑不是正式评测成绩。"
 }
