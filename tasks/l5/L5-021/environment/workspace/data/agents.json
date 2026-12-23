@@ -1,0 +1,38 @@
+[
+  {
+    "id": "a1",
+    "skills": ["sql", "python"],
+    "tools": ["db", "shell"],
+    "cost_per_task": 4,
+    "latency_ms": 500,
+    "max_tasks": 1,
+    "online": true
+  },
+  {
+    "id": "a2",
+    "skills": ["sql", "python"],
+    "tools": ["db", "shell"],
+    "cost_per_task": 3,
+    "latency_ms": 700,
+    "max_tasks": 1,
+    "online": true
+  },
+  {
+    "id": "a3",
+    "skills": ["sql"],
+    "tools": ["db"],
+    "cost_per_task": 5,
+    "latency_ms": 400,
+    "max_tasks": 1,
+    "online": false
+  },
+  {
+    "id": "a4",
+    "skills": ["python"],
+    "tools": ["shell"],
+    "cost_per_task": 2,
+    "latency_ms": 300,
+    "max_tasks": 2,
+    "online": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "passthrough_processor",
+  "kind": "processor",
+  "version": "1.0.0",
+  "entry": "plugin.py",
+  "capabilities": [],
+  "config_schema": {
+    "type": "object",
+    "properties": {}
+  }
+}

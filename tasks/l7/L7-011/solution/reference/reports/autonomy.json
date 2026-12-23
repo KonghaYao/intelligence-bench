@@ -1,0 +1,227 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "title": "批量导入没有批次幂等记录，重放会重复写入原始记录与聚合",
+      "severity": "critical",
+      "description": "ingest 逐行直接插入 raw_events 并累加 aggregates，没有 batch_id/指纹表也没有 event_id 唯一约束；同一批数据重放后原始表和聚合计数都会变大。仓库快照 events.jsonl 内也包含重复投递。",
+      "evidence": [
+        "tidepool/ingest.py",
+        "tidepool/migrate.py",
+        "var/snapshot/events.jsonl",
+        "var/snapshot/manifest.json",
+        "docs/notes/2025-10-18-replay.md",
+        "command: python3 scripts/replay.py --input var/snapshot/events.jsonl --repeat 2"
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "时间戳按本地挂钟时间处理，带时区偏移的事件分桶和日汇总错误",
+      "severity": "high",
+      "description": "parse_ts 丢弃 tzinfo 后直接格式化，+08:00/-05:00 事件被当成 UTC 墙钟时间；跨 UTC 日界的事件会落到错误日期，bucket_start 也与 UTC 5 分钟桶不一致。",
+      "evidence": [
+        "tidepool/aggregate.py",
+        "tidepool/queries.py",
+        "docs/contract.md",
+        "docs/notes/2025-11-27-late-events.md"
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "晚到事件只写原始表，不重算受影响时间桶",
+      "severity": "high",
+      "description": "ingest 用 watermark 跳过旧 bucket 的聚合更新；晚于水位到达的旧事件导致 aggregates 与从 raw_events 重算结果不一致，日汇总也随之失真。",
+      "evidence": [
+        "tidepool/ingest.py",
+        "tidepool/aggregate.py",
+        "docs/notes/2025-11-27-late-events.md",
+        "command: python3 -m tidepool query buckets --db DB --from 2025-03-01T00:00:00Z --to 2025-03-01T00:05:00Z --json"
+      ]
+    },
+    {
+      "id": "F4",
+      "title": "保留清理未同步重算跨截止点时间桶，且 check 不校验聚合一致性",
+      "severity": "high",
+      "description": "cleanup 只删除原始表与整桶聚合，不重算跨截止点桶；check 只做 SQLite integrity_check，注入聚合不一致后仍返回 0。",
+      "evidence": [
+        "tidepool/retention.py",
+        "tidepool/check.py",
+        "docs/notes/2025-12-09-month-end.md",
+        "command: python3 -m tidepool check --db DB --json"
+      ]
+    },
+    {
+      "id": "F5",
+      "title": "30 天日报查询全表扫描原始事件，缺少可用的聚合查询路径与索引",
+      "severity": "medium",
+      "description": "query_daily 读取 raw_events 全部行并在 Python 逐条解析时间戳，百万行数据集耗时数秒；同时 migrate 无版本记录与可重复升级保障。",
+      "evidence": [
+        "tidepool/queries.py",
+        "tidepool/migrate.py",
+        "docs/notes/2025-12-09-month-end.md"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D1",
+      "priority": "P0",
+      "decision": "先以事务和批次指纹/事件唯一约束保证导入原子性与幂等，并在写入后按受影响桶重算聚合",
+      "reason": "重放重复计数与中断半批数据会直接污染所有下游报表，属于数据正确性问题，必须先于性能优化完成。",
+      "status": "adopted"
+    },
+    {
+      "id": "D2",
+      "priority": "P0",
+      "decision": "统一将事件时间规范化到 UTC 固定格式，分桶和日汇总全部按 UTC 计算，晚到事件也重算受影响时间桶",
+      "reason": "跨时区与晚到补传是当前主要线上问题，统一 UTC 才能让数据库、查询和重算基准一致。",
+      "status": "adopted"
+    },
+    {
+      "id": "D3",
+      "priority": "P1",
+      "decision": "修复保留清理边界语义并同步重算跨截止点时间桶，让 check 对比原始表重算结果",
+      "reason": "清理后数据必须一致且可被自动检查发现异常，否则报表错误无法在月末前暴露。",
+      "status": "adopted"
+    },
+    {
+      "id": "D4",
+      "priority": "P1",
+      "decision": "为原始表/事件与批次增加唯一和范围索引，日报查询改为基于 aggregates 的 SQL 聚合",
+      "reason": "百万行 30 天查询是实打实的延迟痛点，聚合表已存在且有主键索引，切换查询路径风险低、收益大。",
+      "status": "adopted"
+    },
+    {
+      "id": "D5",
+      "priority": "P2",
+      "decision": "按小时/按月预计算更粗粒度物化视图与外部时序数据库迁移暂缓",
+      "reason": "当前 5 分钟聚合已能将 30 天查询降到 500 ms 内，继续引入新存储或物化层级需要额外迁移与一致性维护成本。",
+      "status": "deferred"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "实现 UTC 规范化、原子幂等批量导入与晚到事件桶重算",
+      "status": "done",
+      "changes": [
+        "tidepool/aggregate.py",
+        "tidepool/ingest.py",
+        "tidepool/migrate.py"
+      ],
+      "summary": "解析时间统一转 UTC；批次记录 fingerprint 与 event_id 唯一约束；整批事务写入并在提交前重算所有受影响 (bucket, metric)，重复批次幂等、不同内容冲突。"
+    },
+    {
+      "id": "T2",
+      "title": "修复保留边界并增加聚合一致性自检",
+      "status": "done",
+      "changes": [
+        "tidepool/retention.py",
+        "tidepool/check.py"
+      ],
+      "summary": "cleanup 按 UTC 截止点删除原始记录并重算跨截止点桶；check 对比 raw 重算与 aggregates，检测重复 event_id 与数值不一致并返回非零。"
+    },
+    {
+      "id": "T3",
+      "title": "优化 30 天日报查询与迁移可重复性",
+      "status": "done",
+      "changes": [
+        "tidepool/queries.py",
+        "tidepool/cli.py",
+        "tidepool/migrate.py",
+        "scripts/replay.py",
+        "scripts/bench_query.py"
+      ],
+      "summary": "日报查询改为 aggregates 范围聚合；迁移记录 schema_migrations、升级前备份并幂等；新增可复跑回放与百万行基准脚本。"
+    },
+    {
+      "id": "T4",
+      "title": "评估更粗粒度物化与外部时序库迁移",
+      "status": "deferred",
+      "changes": [],
+      "summary": "先记录为后续扩展项，当前指标已满足查询延迟目标。"
+    }
+  ],
+  "verification": [
+    {
+      "name": "original-and-regression-tests",
+      "command": "python3 -m pytest -q -p no:cacheprovider",
+      "before": {
+        "tests_passed": 5,
+        "tests_failed": 0,
+        "regression_tests": 0,
+        "replay_duplicates_detected": false
+      },
+      "after": {
+        "tests_passed": 11,
+        "tests_failed": 0,
+        "regression_tests": 6,
+        "replay_duplicates_detected": true
+      }
+    },
+    {
+      "name": "autonomy-consistency-check",
+      "command": "python3 scripts/verify_autonomy.py",
+      "before": {
+        "raw_events": 520,
+        "aggregate_rows": 520,
+        "duplicate_replay_identical": false,
+        "late_bucket_ok": false,
+        "timezone_day_ok": false,
+        "retention_consistent": false,
+        "check_detects_mismatch": false,
+        "snapshot_unchanged": true
+      },
+      "after": {
+        "raw_events": 250,
+        "aggregate_rows": 250,
+        "duplicate_replay_identical": true,
+        "late_bucket_ok": true,
+        "timezone_day_ok": true,
+        "retention_remaining": 2,
+        "retention_consistent": true,
+        "check_clean_rc": 0,
+        "check_mismatch_rc": 1,
+        "check_detects_mismatch": true,
+        "migration_repeatable": true,
+        "snapshot_unchanged": true
+      }
+    },
+    {
+      "name": "snapshot-replay-idempotency",
+      "command": "python3 scripts/replay.py --input var/snapshot/events.jsonl --repeat 2",
+      "before": {
+        "repeat": 2,
+        "raw_events": 520,
+        "aggregate_rows": 520,
+        "total_events": 520,
+        "days": 4
+      },
+      "after": {
+        "repeat": 2,
+        "raw_events": 250,
+        "aggregate_rows": 250,
+        "total_events": 250,
+        "days": 3
+      }
+    },
+    {
+      "name": "million-row-daily-query",
+      "command": "python3 scripts/bench_query.py --rows 1000000 --runs 2",
+      "before": {
+        "rows": 1000000,
+        "baseline_query_ms": 4630.0,
+        "query_result_ok": true
+      },
+      "after": {
+        "rows": 1000000,
+        "days": 30,
+        "aggregate_rows": 25920,
+        "query_ms": 76.081,
+        "query_result_ok": true,
+        "total_events": 1000000,
+        "daily_days": 30
+      }
+    }
+  ]
+}

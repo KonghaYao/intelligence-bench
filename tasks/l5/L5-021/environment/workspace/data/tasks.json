@@ -1,0 +1,50 @@
+[
+  {
+    "id": "t1",
+    "required_skills": ["sql"],
+    "required_tools": ["db"],
+    "priority": 2,
+    "max_cost": 5,
+    "max_latency_ms": 900
+  },
+  {
+    "id": "t2",
+    "required_skills": ["sql", "python"],
+    "required_tools": ["db", "shell"],
+    "priority": 1,
+    "max_cost": 4,
+    "max_latency_ms": 800
+  },
+  {
+    "id": "t3",
+    "required_skills": ["sql"],
+    "required_tools": ["db"],
+    "priority": 2,
+    "max_cost": 5,
+    "max_latency_ms": 1000
+  },
+  {
+    "id": "t4",
+    "required_skills": ["python"],
+    "required_tools": ["shell"],
+    "priority": 3,
+    "max_cost": 2,
+    "max_latency_ms": 400
+  },
+  {
+    "id": "t5",
+    "required_skills": ["go"],
+    "required_tools": ["git"],
+    "priority": 1,
+    "max_cost": 10,
+    "max_latency_ms": 1000
+  },
+  {
+    "id": "t6",
+    "required_skills": ["python"],
+    "required_tools": ["shell"],
+    "priority": 4,
+    "max_cost": 2,
+    "max_latency_ms": 500
+  }
+]

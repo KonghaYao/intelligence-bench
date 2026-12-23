@@ -1,0 +1,6 @@
+{
+  "name": "simple_exporter",
+  "version": "1.0.0",
+  "type": "exporter",
+  "entry": "exporter.py:SimpleExporter"
+}

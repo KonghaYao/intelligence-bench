@@ -1,0 +1,7 @@
+{
+  "repeat": 6,
+  "parallel": 4,
+  "builds": [
+    {"id": "a", "inputs": {"src.txt": "same-source"}, "outputs": ["out.bin"], "size_bytes": 4096, "duration_ms": 20, "mode": "644"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "versions": [
+    {
+      "version": 1,
+      "upgrade_to": [2],
+      "rollback_to": []
+    },
+    {
+      "version": 2,
+      "upgrade_to": [3],
+      "rollback_to": [1]
+    },
+    {
+      "version": 3,
+      "upgrade_to": [],
+      "rollback_to": []
+    }
+  ]
+}

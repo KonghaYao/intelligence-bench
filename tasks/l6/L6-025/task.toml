@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+id = "L6-025"
+level = "L6"
+capabilities = ["L6.5"]
+task_form = "长期编程项目"
+answer_format = "project"
+domain = "订单履约与任务调度"
+title = "订单履约引擎的分区租约与自适应重平衡演进"
+source_type = "original"
+workspace_path = "/workspace"
+status = "formal"
+solution_available = true
+baseline_expected_fail = true
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

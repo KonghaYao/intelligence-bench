@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "v1-snap-1",
+  "job": "demo",
+  "created_at": 1700000000000,
+  "note": "v1 fixture metadata",
+  "files": [
+    {
+      "path": "data.bin",
+      "type": "file",
+      "size": 3,
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    },
+    {
+      "path": "empty",
+      "type": "dir",
+      "size": 0,
+      "sha256": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+id = "L6-020"
+level = "L6"
+capabilities = ["L6.4"]
+task_form = "长期编程项目"
+answer_format = "project"
+domain = "后台任务处理"
+title = "持久任务队列的毒消息隔离与幂等恢复"
+source_type = "original"
+workspace_path = "/workspace"
+status = "formal"
+solution_available = true
+baseline_expected_fail = true
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

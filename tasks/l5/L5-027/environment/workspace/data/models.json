@@ -1,0 +1,72 @@
+[
+  {
+    "id": "m_fast_global",
+    "upstream": "mock-fast",
+    "region": "global",
+    "context_window": 32000,
+    "modalities": ["text", "image"],
+    "supports_tools": true,
+    "input_cost_cents_per_1k": 10,
+    "output_cost_cents_per_1k": 20,
+    "latency_ms": 120,
+    "quality_tier": 3,
+    "rpm_limit": 60,
+    "health": "healthy"
+  },
+  {
+    "id": "m_quality_us",
+    "upstream": "mock-quality",
+    "region": "us",
+    "context_window": 128000,
+    "modalities": ["text"],
+    "supports_tools": true,
+    "input_cost_cents_per_1k": 50,
+    "output_cost_cents_per_1k": 80,
+    "latency_ms": 450,
+    "quality_tier": 5,
+    "rpm_limit": 30,
+    "health": "healthy"
+  },
+  {
+    "id": "m_cheap_eu",
+    "upstream": "mock-cheap",
+    "region": "eu",
+    "context_window": 16000,
+    "modalities": ["text"],
+    "supports_tools": false,
+    "input_cost_cents_per_1k": 5,
+    "output_cost_cents_per_1k": 10,
+    "latency_ms": 300,
+    "quality_tier": 2,
+    "rpm_limit": 40,
+    "health": "degraded"
+  },
+  {
+    "id": "m_longctx",
+    "upstream": "mock-long",
+    "region": "us",
+    "context_window": 200000,
+    "modalities": ["text"],
+    "supports_tools": true,
+    "input_cost_cents_per_1k": 100,
+    "output_cost_cents_per_1k": 150,
+    "latency_ms": 900,
+    "quality_tier": 4,
+    "rpm_limit": 10,
+    "health": "healthy"
+  },
+  {
+    "id": "m_down",
+    "upstream": "mock-down",
+    "region": "global",
+    "context_window": 32000,
+    "modalities": ["text"],
+    "supports_tools": true,
+    "input_cost_cents_per_1k": 1,
+    "output_cost_cents_per_1k": 1,
+    "latency_ms": 10,
+    "quality_tier": 5,
+    "rpm_limit": 100,
+    "health": "down"
+  }
+]

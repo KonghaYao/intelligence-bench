@@ -1,0 +1,36 @@
+{
+  "task_id": "t2",
+  "attempt": 2,
+  "status": "passed",
+  "artifacts": [
+    {
+      "name": "beta.bin",
+      "file": "beta.bin",
+      "sha256": "77c6b15e3eb0790a07e30492efa81e044f065fceb5a8e4ebc5ccd970c3487c64",
+      "size": 16
+    }
+  ],
+  "tests": [
+    {
+      "name": "unit",
+      "passed": true
+    },
+    {
+      "name": "integration",
+      "passed": true
+    },
+    {
+      "name": "lint",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    "evidence.txt"
+  ],
+  "findings": {
+    "critical": 1,
+    "high": 2,
+    "low": 0
+  },
+  "coverage": 0.9
+}

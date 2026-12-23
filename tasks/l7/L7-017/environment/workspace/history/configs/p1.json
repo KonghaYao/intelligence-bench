@@ -1,0 +1,9 @@
+{
+  "cache_key": "all-inputs",
+  "max_parallel": 8,
+  "max_retries": 2,
+  "notes": "previous adjustment",
+  "policy_name": "p1-concurrency-boost",
+  "suite_caps": {},
+  "timeout_sec": 420
+}

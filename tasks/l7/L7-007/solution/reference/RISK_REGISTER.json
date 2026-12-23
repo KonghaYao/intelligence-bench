@@ -1,0 +1,289 @@
+{
+  "method": {
+    "risk_exposure_formula": "risk_exposure = likelihood * impact",
+    "priority_score_formula": "priority_score = risk_exposure * 0.40 + fix_benefit * 0.35 + confidence * 5.0 - effort * 0.50",
+    "weights": {
+      "risk_exposure": 0.40,
+      "fix_benefit": 0.35,
+      "confidence": 5.0,
+      "effort": -0.50
+    },
+    "normalization": "likelihood and impact are 0-5 so risk_exposure is 0-25; fix_benefit and effort are 0-5; confidence is 0-1; priority_score rounded to 2 decimals",
+    "assumptions": [
+      "合规硬性条款（脱敏、日志最小化、CSV 安全、原子性、确定性）在本轮发布前必须处理，除非显式接受残余风险",
+      "200,000 行资源目标是策略硬指标，流式改造与合规修复同样属于发布阻断项",
+      "集中式审计、XLSX/云上传与百万行分片超出离线标准库本轮约束，记录为延后或接受并写明重访触发条件",
+      "风险暴露按可能性×影响估计，fix_benefit 表示修复后的合规/运营收益，effort 表示实现与评审成本"
+    ]
+  },
+  "risks": [
+    {
+      "id": "RISK-001",
+      "title": "嵌套 JSON、点号键与别名列脱敏绕过导致 PII 原始值泄露",
+      "evidence": [
+        {"path": "tickets/TKT-201.md", "line": 4},
+        {"path": "policies/data-export-policy.md", "line": 9},
+        {"path": "logs/export-run-2026-11-21.log", "line": 1},
+        {"command": "python3 -m exportguard --help", "output_contains": "exportguard"}
+      ],
+      "likelihood": 5,
+      "impact": 5,
+      "risk_exposure": 25,
+      "fix_benefit": 5,
+      "effort": 2,
+      "confidence": 0.95,
+      "priority_score": 15.5,
+      "rank": 1,
+      "decision": "fix",
+      "rationale": "策略第 1 节硬性要求；TKT-201 与第 2 周日志表明别名列、嵌套 JSON 和点号键均泄露 PII，属于法务审计直接阻断项，成本可控且可逆。"
+    },
+    {
+      "id": "RISK-002",
+      "title": "日志、审计与异常文本记录原始行值（PII 二次泄露）",
+      "evidence": [
+        {"path": "tickets/TKT-203.md", "line": 4},
+        {"path": "logs/export-run-2026-11-18.log", "line": 1},
+        {"path": "policies/data-export-policy.md", "line": 30}
+      ],
+      "likelihood": 4,
+      "impact": 4,
+      "risk_exposure": 16,
+      "fix_benefit": 4,
+      "effort": 1,
+      "confidence": 0.95,
+      "priority_score": 12.05,
+      "rank": 2,
+      "decision": "fix",
+      "rationale": "审计要求日志、stderr、异常与审计只含元数据；现有实现逐行打印 email/profile_json 并把整行写入审计，修复成本低。"
+    },
+    {
+      "id": "RISK-003",
+      "title": "CSV 单元格公式注入",
+      "evidence": [
+        {"path": "tickets/TKT-202.md", "line": 4},
+        {"path": "policies/data-export-policy.md", "line": 22},
+        {"path": "audit-prep/notes-2026-11.md", "line": 8}
+      ],
+      "likelihood": 4,
+      "impact": 4,
+      "risk_exposure": 16,
+      "fix_benefit": 4,
+      "effort": 1,
+      "confidence": 0.9,
+      "priority_score": 11.8,
+      "rank": 3,
+      "decision": "fix",
+      "rationale": "策略第 2 节明确列出危险前缀与可还原中和方式；修复简单、可逆，且 JSON 导出需保持原编码。"
+    },
+    {
+      "id": "RISK-004",
+      "title": "非原子写出在失败/终止时留下半成品并污染旧清单",
+      "evidence": [
+        {"path": "tickets/TKT-205.md", "line": 4},
+        {"path": "audit-prep/notes-2026-11.md", "line": 10},
+        {"path": "policies/data-export-policy.md", "line": 37}
+      ],
+      "likelihood": 3,
+      "impact": 5,
+      "risk_exposure": 15,
+      "fix_benefit": 5,
+      "effort": 2,
+      "confidence": 0.9,
+      "priority_score": 11.25,
+      "rank": 4,
+      "decision": "fix",
+      "rationale": "策略第 4 节硬性要求；一次中断已导致目标文件截断但旧 manifest 仍在，临时文件+原子替换能同时保护数据与清单。"
+    },
+    {
+      "id": "RISK-006",
+      "title": "20 万行导出全量加载导致峰值 RSS 超过 256 MiB 政策上限",
+      "evidence": [
+        {"path": "tickets/TKT-207.md", "line": 4},
+        {"path": "audit-prep/notes-2026-11.md", "line": 14},
+        {"path": "logs/export-run-2026-11-21.log", "line": 4}
+      ],
+      "likelihood": 4,
+      "impact": 4,
+      "risk_exposure": 16,
+      "fix_benefit": 4,
+      "effort": 4,
+      "confidence": 0.85,
+      "priority_score": 10.05,
+      "rank": 5,
+      "decision": "fix",
+      "rationale": "策略第 6 节指定 20 万行 RSS<=256 MiB、耗时<=60s；实测基线 717.5 MiB/26.1s，流式改造后 20 MiB/10.7s，属于硬性资源目标。"
+    },
+    {
+      "id": "RISK-007",
+      "title": "profile 名路径穿越读取 profiles 目录外配置",
+      "evidence": [
+        {"path": "tickets/TKT-208.md", "line": 4},
+        {"path": "audit-prep/notes-2026-11.md", "line": 17},
+        {"path": "policies/data-export-policy.md", "line": 60}
+      ],
+      "likelihood": 2,
+      "impact": 4,
+      "risk_exposure": 8,
+      "fix_benefit": 4,
+      "effort": 1,
+      "confidence": 0.9,
+      "priority_score": 8.6,
+      "rank": 6,
+      "decision": "fix",
+      "rationale": "策略第 7 节要求 profile 名仅允许 slug 且解析位于 profiles 目录内；本地 CLI 可利用但修复成本极低，适合纳入本轮硬性合规。"
+    },
+    {
+      "id": "RISK-005",
+      "title": "导出顺序与清单非确定性且缺少 policy_version/redaction_rules 等审计字段",
+      "evidence": [
+        {"path": "tickets/TKT-206.md", "line": 4},
+        {"path": "audit-prep/notes-2026-11.md", "line": 12},
+        {"path": "policies/data-export-policy.md", "line": 46}
+      ],
+      "likelihood": 3,
+      "impact": 3,
+      "risk_exposure": 9,
+      "fix_benefit": 3,
+      "effort": 2,
+      "confidence": 0.9,
+      "priority_score": 8.15,
+      "rank": 7,
+      "decision": "fix",
+      "rationale": "策略第 5 节要求重复导出字节一致且清单字段完整；按主键排序、移除时间戳并补齐字段即可同时满足审计和可重复性。"
+    },
+    {
+      "id": "RISK-008",
+      "title": "审计记录仅本地留存，缺少集中式防篡改归档",
+      "evidence": [
+        {"path": "tickets/TKT-210.md", "line": 4},
+        {"path": "policies/data-export-policy.md", "line": 66}
+      ],
+      "likelihood": 2,
+      "impact": 3,
+      "risk_exposure": 6,
+      "fix_benefit": 2,
+      "effort": 4,
+      "confidence": 0.6,
+      "priority_score": 4.1,
+      "rank": 8,
+      "decision": "defer",
+      "rationale": "接入集中式审计或 SIEM 需要外部系统与网络，违反本轮离线约束；本轮先保证本地审计内容最小化与原子性，残余风险显式登记。",
+      "residual_risk": "本地 JSONL 审计文件仍可被具备本机权限的人修改或删除，无法达到外部取证级防篡改要求。",
+      "revisit_trigger": "当法务要求不可抵赖审计证据、公司 SIEM/审计平台接入完成，或导出纳入正式生产合规范围时实施。"
+    },
+    {
+      "id": "RISK-009",
+      "title": "超过 100 万行时的分片并行导出能力不足",
+      "evidence": [
+        {"path": "tickets/TKT-211.md", "line": 4},
+        {"path": "policies/data-export-policy.md", "line": 53}
+      ],
+      "likelihood": 1,
+      "impact": 2,
+      "risk_exposure": 2,
+      "fix_benefit": 1,
+      "effort": 5,
+      "confidence": 0.5,
+      "priority_score": 1.15,
+      "rank": 9,
+      "decision": "accept",
+      "rationale": "当前政策目标为 20 万行，单进程流式导出已满足；百万行分片并行属于规模假设变化后的长期工作，本轮接受该规模风险。",
+      "residual_risk": "若单次导出稳定超过 100 万行，当前单进程流式方案可能超过批处理时间窗口，且缺少分片恢复机制。",
+      "revisit_trigger": "当常规导出规模稳定超过 100 万行，或审计批处理窗口缩短导致现有 60 秒级线性耗时无法满足时重新评估。"
+    },
+    {
+      "id": "RISK-010",
+      "title": "XLSX/云上传/pandas 等非标准库与网络功能请求",
+      "evidence": [
+        {"path": "tickets/TKT-209.md", "line": 5},
+        {"path": "tickets/TKT-212.md", "line": 5}
+      ],
+      "likelihood": 1,
+      "impact": 1,
+      "risk_exposure": 1,
+      "fix_benefit": 1,
+      "effort": 5,
+      "confidence": 0.5,
+      "priority_score": 0.75,
+      "rank": 10,
+      "decision": "accept",
+      "rationale": "与“仅标准库、离线运行”约束冲突且非本轮合规阻断项；记录为接受的长期需求，避免占用合规修复预算。",
+      "residual_risk": "业务分析团队仍需手工转换 XLSX 或自行上传，存在人工操作与二次泄露风险，且当前不提供 pandas 类批量接口。",
+      "revisit_trigger": "当允许引入第三方依赖或内网对象存储/共享盘接入，且合规评审通过时再评估 XLSX 导出与云上传。"
+    }
+  ],
+  "selected": [
+    "RISK-001",
+    "RISK-002",
+    "RISK-003",
+    "RISK-004",
+    "RISK-005",
+    "RISK-006",
+    "RISK-007"
+  ],
+  "verification": [
+    {
+      "risk_id": "RISK-001",
+      "claim": "别名列、嵌套 JSON 与字面点号键的哨兵 PII 均被脱敏，非敏感字段保留且按主键排序。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_recursive_alias_nested_and_dotted_redaction -v",
+      "result": "passed: OK; leaked PII sentinels 12 -> 0",
+      "evidence": ["exportguard/redact.py", "exportguard/db.py", "evidence/policy_measurements.json"],
+      "before": {"leaked_pii_values_in_export": 12},
+      "after": {"leaked_pii_values_in_export": 0}
+    },
+    {
+      "risk_id": "RISK-002",
+      "claim": "日志、stderr、审计、manifest 与异常文本不再包含原始行值或 PII；非法 JSON 时安全失败。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_logs_audit_and_stderr_do_not_leak_pii -v",
+      "result": "passed: OK; leaked PII occurrences 6 -> 0",
+      "evidence": ["exportguard/exporter.py", "exportguard/audit.py", "evidence/policy_measurements.json"],
+      "before": {"leaked_pii_in_log_audit_stderr": 6},
+      "after": {"leaked_pii_in_log_audit_stderr": 0}
+    },
+    {
+      "risk_id": "RISK-003",
+      "claim": "CSV 危险前缀单元格全部加单引号中和且可还原，JSON 保持原始字符串编码。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_csv_formula_neutralized_and_json_preserved -v",
+      "result": "passed: OK; unsafe CSV cells 6 -> 0",
+      "evidence": ["exportguard/csvsafe.py", "exportguard/exporter.py", "evidence/policy_measurements.json"],
+      "before": {"unsafe_csv_cells": 6},
+      "after": {"unsafe_csv_cells": 0}
+    },
+    {
+      "risk_id": "RISK-004",
+      "claim": "失败导出不覆盖既有目标与清单；进程中途终止不产生半成品，重跑成功。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_failed_export_preserves_existing_target_and_manifest -v",
+      "result": "passed: OK; failed_export_preserved_old_target 0 -> 1",
+      "evidence": ["exportguard/exporter.py", "exportguard/manifest.py", "evidence/policy_measurements.json"],
+      "before": {"failed_export_preserved_old_target": 0},
+      "after": {"failed_export_preserved_old_target": 1}
+    },
+    {
+      "risk_id": "RISK-005",
+      "claim": "重复运行导出文件与 manifest 字节一致，manifest 包含策略版本、行数、哈希、脱敏规则与保留期。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_manifest_deterministic_and_complete -v",
+      "result": "passed: OK; identical manifest bytes 0 -> 1",
+      "evidence": ["exportguard/manifest.py", "exportguard/db.py", "evidence/policy_measurements.json"],
+      "before": {"identical_manifest_bytes": 0, "missing_required_fields": 4},
+      "after": {"identical_manifest_bytes": 1, "missing_required_fields": 0}
+    },
+    {
+      "risk_id": "RISK-006",
+      "claim": "20 万行 CSV 导出流式写出，输出 200000 行且峰值 RSS/耗时满足政策上限。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_resource_contract_streaming_output_complete -v",
+      "result": "passed: OK; 200k RSS 717.5 MiB -> 20.0 MiB, elapsed 26.073s -> 10.676s",
+      "evidence": ["exportguard/exporter.py", "exportguard/db.py", "evidence/resource_200k.json"],
+      "before": {"peak_rss_mib": 717.5, "elapsed_seconds": 26.073},
+      "after": {"peak_rss_mib": 20.0, "elapsed_seconds": 10.676}
+    },
+    {
+      "risk_id": "RISK-007",
+      "claim": "非法 profile 名（绝对路径/../）被非零退出码拒绝且不写出任何输出文件。",
+      "command": "python3 -m unittest tests.test_policy_regressions.PolicyRegressionTests.test_profile_path_traversal_rejected -v",
+      "result": "passed: OK; traversal_accepted 1 -> 0",
+      "evidence": ["exportguard/profiles.py", "exportguard/cli.py", "evidence/policy_measurements.json"],
+      "before": {"traversal_accepted": 1},
+      "after": {"traversal_accepted": 0}
+    }
+  ]
+}

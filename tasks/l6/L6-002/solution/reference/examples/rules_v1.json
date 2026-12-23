@@ -1,0 +1,8 @@
+{
+  "version": "v1",
+  "effective_from": "2024-01-01T00:00:00Z",
+  "effective_to": "2024-02-01T00:00:00Z",
+  "currency": "USD",
+  "unit_price_cents": 100,
+  "base_cents": 0
+}

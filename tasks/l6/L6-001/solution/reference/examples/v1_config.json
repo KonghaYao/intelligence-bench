@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "task_id": "example-task",
+  "source_path": "source.json",
+  "target_path": "target.jsonl",
+  "id_field": "id",
+  "value_field": "value",
+  "source_format": "json"
+}

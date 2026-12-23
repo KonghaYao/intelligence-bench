@@ -1,0 +1,28 @@
+{
+  "task_id": "t3",
+  "attempt": 1,
+  "status": "passed",
+  "artifacts": [
+    {
+      "name": "gamma.bin",
+      "file": "gamma.bin",
+      "sha256": "22ff1df269599bc619d1d3ae67fe147f32e2c3414248f3a727bb1201ef768c6a",
+      "size": 17
+    }
+  ],
+  "tests": [
+    {
+      "name": "smoke",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    "proof.txt"
+  ],
+  "findings": {
+    "critical": 1,
+    "high": 0,
+    "low": 3
+  },
+  "coverage": 0.85
+}

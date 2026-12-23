@@ -1,0 +1,214 @@
+{
+  "score_model": {
+    "scale": {
+      "benefit": "0-5 expected release/operational benefit",
+      "risk": "0-5 risk exposure reduced or blocked (higher means a larger policy/SLO risk)",
+      "cost": "0-5 implementation and review effort",
+      "confidence": "0-1 confidence in evidence and fix"
+    },
+    "weights": {
+      "benefit": 0.35,
+      "risk": 0.30,
+      "cost": -0.20,
+      "confidence": 0.15
+    },
+    "normalization": "benefit, risk, cost normalized by /5; confidence already 0-1; final score scaled by 100",
+    "formula": "priority_score = 100 * (0.35 * benefit / 5 + 0.30 * risk / 5 - 0.20 * cost / 5 + 0.15 * confidence)",
+    "rounding": "priority_score and score_breakdown components rounded to 2 decimals; breakdown sums to priority_score"
+  },
+  "candidates": [
+    {
+      "id": "REL-001",
+      "title": "在日志、审计与异常输出中统一脱敏认证令牌",
+      "evidence": [
+        {"path": "tickets/TKT-101.md", "line": 6},
+        {"path": "docs/release-policy.md", "line": 8},
+        {"path": "telemetry/week-02-summary.md", "line": 15},
+        {"command": "python3 -m notifyrelay --help", "output_contains": "notifyrelay"}
+      ],
+      "ratings": {"benefit": 4, "risk": 5, "cost": 1, "confidence": 0.95},
+      "score_breakdown": {"benefit_term": 28.0, "risk_term": 30.0, "cost_term": -4.0, "confidence_term": 14.25},
+      "priority_score": 68.25,
+      "rank": 1,
+      "decision": "do",
+      "rationale": "发布策略第 1 节是合规硬阻断；TKT-101 与第 2 周遥测均显示令牌进入日志与审计，修复成本低且可逆。按证据列为最先执行的发布阻断项。",
+      "override_reason": "合规阻断项优先于投递语义项执行；虽然加权分略低于 REL-002，但策略要求先消除凭据泄露风险再进入发布候选。"
+    },
+    {
+      "id": "REL-002",
+      "title": "发送确认后再持久化完成状态，避免崩溃丢失已接受事件",
+      "evidence": [
+        {"path": "incidents/INC-2026-014.md", "line": 7},
+        {"path": "docs/release-policy.md", "line": 18},
+        {"path": "tickets/TKT-102.md", "line": 4}
+      ],
+      "ratings": {"benefit": 5, "risk": 5, "cost": 2, "confidence": 0.95},
+      "score_breakdown": {"benefit_term": 35.0, "risk_term": 30.0, "cost_term": -8.0, "confidence_term": 14.25},
+      "priority_score": 71.25,
+      "rank": 2,
+      "decision": "do",
+      "rationale": "崩溃丢失已接受事件违反策略第 2 节，事故 INC-2026-014 与 TKT-102 可复现；状态机改为 pending -> delivered/failed 即可满足，风险与成本可控。"
+    },
+    {
+      "id": "REL-003",
+      "title": "为 event_id 持久化稳定幂等键并避免重复外部副作用",
+      "evidence": [
+        {"path": "tickets/TKT-103.md", "line": 4},
+        {"path": "docs/release-policy.md", "line": 16},
+        {"path": "telemetry/week-02-summary.md", "line": 10}
+      ],
+      "ratings": {"benefit": 5, "risk": 4, "cost": 2, "confidence": 0.9},
+      "score_breakdown": {"benefit_term": 35.0, "risk_term": 24.0, "cost_term": -8.0, "confidence_term": 13.5},
+      "priority_score": 64.5,
+      "rank": 3,
+      "decision": "do",
+      "rationale": "重复投递在崩溃恢复、上游重放与 spool 重放路径均出现；持久化确定性幂等键并传给 transport 可与 REL-002 一起完成，符合策略第 2 节。"
+    },
+    {
+      "id": "REL-004",
+      "title": "为 transport 调用增加可配置超时，避免队头阻塞",
+      "evidence": [
+        {"path": "incidents/INC-2026-021.md", "line": 8},
+        {"path": "tickets/TKT-105.md", "line": 4},
+        {"path": "docs/release-policy.md", "line": 23}
+      ],
+      "ratings": {"benefit": 4, "risk": 4, "cost": 2, "confidence": 0.9},
+      "score_breakdown": {"benefit_term": 28.0, "risk_term": 24.0, "cost_term": -8.0, "confidence_term": 13.5},
+      "priority_score": 57.5,
+      "rank": 4,
+      "decision": "do",
+      "rationale": "挂起下游导致 124 秒队头阻塞并违反策略第 3 节；使用标准库 signal 实现单次调用超时即可复用既有 timeout_seconds 配置键。"
+    },
+    {
+      "id": "REL-005",
+      "title": "使用有上限指数退避与最大尝试次数，耗尽后进入失败状态",
+      "evidence": [
+        {"path": "incidents/INC-2026-017.md", "line": 6},
+        {"path": "tickets/TKT-106.md", "line": 4},
+        {"path": "docs/release-policy.md", "line": 24}
+      ],
+      "ratings": {"benefit": 4, "risk": 4, "cost": 3, "confidence": 0.9},
+      "score_breakdown": {"benefit_term": 28.0, "risk_term": 24.0, "cost_term": -12.0, "confidence_term": 13.5},
+      "priority_score": 53.5,
+      "rank": 5,
+      "decision": "do",
+      "rationale": "失败下游 10 秒内忙重试 50 次导致 CPU 饱和；读取现有 max_attempts 与 backoff 配置键，保留失败事件为 failed 状态，满足策略第 3 节。"
+    },
+    {
+      "id": "REL-006",
+      "title": "将 spool 读取改为逐行流式以降低 ingest 峰值内存",
+      "evidence": [
+        {"path": "notifyrelay/spool.py", "line": 23},
+        {"path": "tickets/TKT-107.md", "line": 4},
+        {"path": "telemetry/week-01-summary.md", "line": 14}
+      ],
+      "ratings": {"benefit": 2, "risk": 1, "cost": 3, "confidence": 0.7},
+      "score_breakdown": {"benefit_term": 14.0, "risk_term": 6.0, "cost_term": -12.0, "confidence_term": 10.5},
+      "priority_score": 18.5,
+      "rank": 6,
+      "decision": "defer",
+      "rationale": "当前 spool 单文件 < 10 MiB、ingest 峰值 42 MiB，未观察到 OOM；与 TKT-107 重复且非发布阻断项，本轮预算优先给策略硬要求。",
+      "revisit_condition": "当单个 spool 文件超过 100 MiB、ingest 峰值 RSS 超过 256 MiB，或出现 ingest OOM 事件时重新评估。",
+      "mitigation": "继续监控 ingest RSS 与 spool 文件大小，值班时按文件分批处理并归档大 spool；不改变现有 spool 格式。"
+    },
+    {
+      "id": "REL-007",
+      "title": "减少每次投递建立 SQLite 连接的开销",
+      "evidence": [
+        {"path": "tickets/TKT-109.md", "line": 4},
+        {"path": "telemetry/metrics-notes.md", "line": 10},
+        {"path": "telemetry/week-01-summary.md", "line": 15}
+      ],
+      "ratings": {"benefit": 2, "risk": 1, "cost": 4, "confidence": 0.6},
+      "score_breakdown": {"benefit_term": 14.0, "risk_term": 6.0, "cost_term": -16.0, "confidence_term": 9.0},
+      "priority_score": 13.0,
+      "rank": 8,
+      "decision": "defer",
+      "rationale": "健康路径吞吐约 21,930 事件/周，现有 p95 偏差主要由失败重试与挂起阻塞解释；连接复用收益需在可靠性修复后重新测量，先不改队列接口。",
+      "revisit_condition": "当可靠性修复后健康下游 p95 仍超过 5 秒，或周吞吐超过 100,000 事件且 SQLite 写入成为瓶颈时重新评估。",
+      "mitigation": "保留单连接批量操作的实现空间与配置兼容性；通过遥测继续记录每次投递连接数。"
+    },
+    {
+      "id": "REL-008",
+      "title": "修正 runbook 中的 p95 指标口径说明",
+      "evidence": [
+        {"path": "docs/runbook.md", "line": 31},
+        {"path": "tickets/TKT-108.md", "line": 4},
+        {"path": "telemetry/metrics-notes.md", "line": 3}
+      ],
+      "ratings": {"benefit": 1, "risk": 0, "cost": 1, "confidence": 0.9},
+      "score_breakdown": {"benefit_term": 7.0, "risk_term": 0.0, "cost_term": -4.0, "confidence_term": 13.5},
+      "priority_score": 16.5,
+      "rank": 7,
+      "decision": "defer",
+      "rationale": "仅影响文档口径阅读，不影响运行时行为或策略合规；发布判断已明确以周报原始计数为准，留待文档整理批次处理。",
+      "revisit_condition": "下一次发布评审前文档整理，或当指标口径混淆导致发布决策错误时立即处理。",
+      "mitigation": "在 VERIFICATION.md 中记录遥测口径差异（全部事件 vs 成功事件），发布评审引用 week-02-summary.md 原始计数。"
+    },
+    {
+      "id": "REL-009",
+      "title": "迁移 PostgreSQL 并重写为异步 HTTP transport",
+      "evidence": [
+        {"path": "tickets/TKT-110.md", "line": 4},
+        {"path": "docs/runbook.md", "line": 37},
+        {"path": "telemetry/week-01-summary.md", "line": 23}
+      ],
+      "ratings": {"benefit": 1, "risk": 0, "cost": 4, "confidence": 0.6},
+      "score_breakdown": {"benefit_term": 7.0, "risk_term": 0.0, "cost_term": -16.0, "confidence_term": 9.0},
+      "priority_score": 0.0,
+      "rank": 9,
+      "decision": "reject",
+      "rationale": "基于过期压测且违反离线标准库约束，成本高、不可逆，与当前单实例规模不匹配；改善可靠性后再讨论架构演进。",
+      "revisit_condition": "当单实例吞吐或存储明确超过 SQLite 承载能力，且离线标准库约束被明确解除时再立项评估。",
+      "mitigation": "维持现有可替换 transport 接口与配置键，避免因拒绝架构迁移而阻碍未来局部替换。"
+    }
+  ],
+  "selected": ["REL-001", "REL-002", "REL-003", "REL-004", "REL-005"],
+  "verification": [
+    {
+      "candidate_id": "REL-001",
+      "claim": "启用 DEBUG 与哨兵 token 后，日志、审计、stderr 与异常输出均不再出现 token。",
+      "command": "python3 -m unittest tests.test_release_readiness.ReleaseReadinessTests.test_credentials_redacted_from_logs_and_audit -v",
+      "result": "passed: OK; sentinel occurrences 6 -> 0",
+      "evidence": ["notifyrelay/redact.py", "notifyrelay/logging_utils.py", "notifyrelay/service.py", "notifyrelay/transport.py", "evidence/token_scan.txt"],
+      "before": {"token_leak_occurrences": 6},
+      "after": {"token_leak_occurrences": 0}
+    },
+    {
+      "candidate_id": "REL-002",
+      "claim": "在 transport 确认前中断进程，重启后已接受事件仍为 pending 并最终投递，无事件丢失。",
+      "command": "python3 -m unittest tests.test_release_readiness.ReleaseReadinessTests.test_crash_before_ack_does_not_lose_event -v",
+      "result": "passed: OK; lost events 1 -> 0",
+      "evidence": ["notifyrelay/store.py", "notifyrelay/service.py", "evidence/measurements.json"],
+      "before": {"lost_events_after_crash": 1},
+      "after": {"lost_events_after_crash": 0}
+    },
+    {
+      "candidate_id": "REL-003",
+      "claim": "重复 ingest 与强制重投同一 event_id 时携带稳定非空幂等键，有效副作用计数为 1。",
+      "command": "python3 -m unittest tests.test_release_readiness.ReleaseReadinessTests.test_duplicate_ingest_and_delivery_is_idempotent -v",
+      "result": "passed: OK; effective side effects 2 -> 1",
+      "evidence": ["notifyrelay/store.py", "notifyrelay/service.py", "notifyrelay/transport.py", "evidence/measurements.json"],
+      "before": {"effective_side_effects": 2},
+      "after": {"effective_side_effects": 1}
+    },
+    {
+      "candidate_id": "REL-004",
+      "claim": "挂起下游在配置超时后中断，后续正常事件继续投递。",
+      "command": "python3 -m unittest tests.test_release_readiness.ReleaseReadinessTests.test_hanging_transport_times_out_and_other_events_progress -v",
+      "result": "passed: OK; hanging block 124s -> 2.0s timeout bounded",
+      "evidence": ["notifyrelay/service.py", "evidence/measurements.json"],
+      "before": {"max_blocking_seconds": 124},
+      "after": {"max_blocking_seconds": 2.0}
+    },
+    {
+      "candidate_id": "REL-005",
+      "claim": "始终失败的下游重试次数受 max_attempts 限制并使用指数退避，耗尽后事件保留为 failed。",
+      "command": "python3 -m unittest tests.test_release_readiness.ReleaseReadinessTests.test_retries_bounded_with_backoff_and_dead_letter -v",
+      "result": "passed: OK; attempts 50 -> 3 (config max_attempts=3)",
+      "evidence": ["notifyrelay/service.py", "notifyrelay/store.py", "evidence/measurements.json"],
+      "before": {"attempts_before_limit_in_10s": 50},
+      "after": {"attempts_before_limit_in_10s": 3}
+    }
+  ]
+}

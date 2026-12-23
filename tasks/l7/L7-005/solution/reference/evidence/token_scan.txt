@@ -1,0 +1,20 @@
+Credential sentinel scan (before/after)
+
+Method: configure a sentinel token in transport.token, enable log_level=DEBUG, run
+ingest + deliver along success, transport error, timeout and crash-once paths, then scan
+log file, audit file, stderr and exception text for the sentinel.
+
+Before (baseline):
+  relay.log occurrences: 2
+  audit.jsonl occurrences: 2
+  stderr occurrences: 2
+  exit path with failing plugin: token present in exception text
+
+After (reference):
+  relay.log occurrences: 0
+  audit.jsonl occurrences: 0
+  stderr occurrences: 0
+  exit path with failing plugin: token absent
+
+Reproduce with:
+  python3 tests/test_release_readiness.py

@@ -1,0 +1,29 @@
+{
+  "module": "core",
+  "docs": [
+    {
+      "id": "overview",
+      "title": "Core Overview",
+      "order": 1,
+      "file": "docs/overview.md"
+    },
+    {
+      "id": "api",
+      "title": "API Reference",
+      "order": 2,
+      "file": "docs/api.md"
+    }
+  ],
+  "examples": [
+    {
+      "name": "quickstart",
+      "file": "examples/quickstart.py",
+      "expect_exit": 0
+    },
+    {
+      "name": "validate",
+      "file": "examples/validate.py",
+      "expect_exit": 2
+    }
+  ]
+}

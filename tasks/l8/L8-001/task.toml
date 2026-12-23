@@ -1,0 +1,28 @@
+version = "1.0"
+
+[metadata]
+id = "L8-001"
+level = "L8"
+capabilities = ["L8.1", "L8.2", "L8.3"]
+task_form = "原创研究"
+answer_format = "research"
+domain = "精确指数算法与图算法"
+title = "次三次图最大独立集精确算法的新界与可检验突破"
+source_type = "original"
+workspace_path = "/workspace"
+status = "formal"
+solution_available = false
+baseline_expected_fail = true
+manual_review_required = true
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480

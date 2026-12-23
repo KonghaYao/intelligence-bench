@@ -1,0 +1,10 @@
+diff --git a/c/three.md b/c/three.md
+new file mode 100644
+index 0000000..3333333
+--- /dev/null
++++ b/c/three.md
+@@ -0,0 +1,4 @@
++# Change log
++
++- Added report generator
++- Documented usage

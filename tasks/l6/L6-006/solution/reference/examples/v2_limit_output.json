@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "rule_version": "limit-output",
+  "limits": {"max_steps": 100, "max_depth": 20, "max_output_size": 3},
+  "modules": [
+    {
+      "name": "output",
+      "imports": [],
+      "exports": ["too_large"],
+      "rules": [
+        {
+          "id": "too_large",
+          "priority": 1,
+          "when": {
+            "op": "ge",
+            "args": [
+              {"op": "field", "args": ["age"]},
+              {"op": "const", "args": [18]}
+            ]
+          },
+          "then": {"decision": "allow"}
+        }
+      ]
+    }
+  ]
+}

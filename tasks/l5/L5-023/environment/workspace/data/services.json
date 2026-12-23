@@ -1,0 +1,26 @@
+[
+  {
+    "service": "svc-payments",
+    "team": "payments",
+    "tier": 1,
+    "allowed_tools": ["bash", "db", "kubectl"],
+    "runbook_url": "https://runbooks.example/payments",
+    "escalation": ["team:sre", "manager:alice"]
+  },
+  {
+    "service": "svc-search",
+    "team": "search",
+    "tier": 2,
+    "allowed_tools": ["bash", "logs"],
+    "runbook_url": "https://runbooks.example/search",
+    "escalation": ["team:sre"]
+  },
+  {
+    "service": "svc-auth",
+    "team": "auth",
+    "tier": 1,
+    "allowed_tools": ["bash"],
+    "runbook_url": "https://runbooks.example/auth",
+    "escalation": ["manager:alice"]
+  }
+]

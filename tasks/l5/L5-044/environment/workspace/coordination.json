@@ -1,0 +1,14 @@
+{
+  "base_commits": {
+    "repo-a": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+    "repo-b": "b2c3d4e5f60718293a4b5c6d7e8f901234567890",
+    "repo-c": "c3d4e5f60718293a4b5c6d7e8f90123456789012"
+  },
+  "required_checks": [
+    "lint",
+    "tests"
+  ],
+  "shared_paths": [
+    "shared/z.txt"
+  ]
+}

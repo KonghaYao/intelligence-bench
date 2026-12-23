@@ -1,0 +1,8 @@
+{
+  "cache_key": "all-inputs",
+  "max_parallel": 4,
+  "max_retries": 2,
+  "policy_name": "p0-baseline",
+  "suite_caps": {},
+  "timeout_sec": 720
+}

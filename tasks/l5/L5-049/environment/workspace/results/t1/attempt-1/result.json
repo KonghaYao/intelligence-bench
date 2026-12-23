@@ -1,0 +1,39 @@
+{
+  "task_id": "t1",
+  "attempt": 1,
+  "status": "passed",
+  "artifacts": [
+    {
+      "name": "zeta.txt",
+      "file": "files/zeta.txt",
+      "sha256": "74d7c23a17b75ca15e694f334be72b8245a70b88a928388b6b2e81c24f45f309",
+      "size": 16
+    },
+    {
+      "name": "alpha.bin",
+      "file": "dist/alpha.bin",
+      "sha256": "7811f0866ad31396fdd0ba7eeaf89d87b5f937e71bf99a87ab565c80dd03dbe7",
+      "size": 18
+    }
+  ],
+  "tests": [
+    {
+      "name": "unit",
+      "passed": true
+    },
+    {
+      "name": "e2e",
+      "passed": true
+    }
+  ],
+  "evidence": [
+    "evidence.txt",
+    "log.txt"
+  ],
+  "findings": {
+    "critical": 0,
+    "high": 1,
+    "low": 2
+  },
+  "coverage": 0.95
+}

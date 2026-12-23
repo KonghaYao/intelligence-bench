@@ -1,0 +1,16 @@
+[
+  {
+    "account": "acct-3003",
+    "amount": "310.75",
+    "currency": "USD",
+    "occurred_at": "2026-02-02T16:00:00+00:00",
+    "description": "cloud usage"
+  },
+  {
+    "account": "acct-3003",
+    "amount": "0.99",
+    "currency": "USD",
+    "occurred_at": "2026-02-02T16:01:00+00:00",
+    "description": "adjustment"
+  }
+]

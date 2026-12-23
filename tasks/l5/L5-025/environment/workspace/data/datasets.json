@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ds_sales_eu",
+    "home_region": "eu",
+    "size_gb": 10,
+    "classification": "internal",
+    "allowed_regions": ["eu"]
+  },
+  {
+    "id": "ds_pii_eu",
+    "home_region": "eu",
+    "size_gb": 5,
+    "classification": "pii",
+    "allowed_regions": ["eu"]
+  },
+  {
+    "id": "ds_public_us",
+    "home_region": "us",
+    "size_gb": 20,
+    "classification": "public",
+    "allowed_regions": ["us", "eu"]
+  },
+  {
+    "id": "ds_out_eu",
+    "home_region": "eu",
+    "size_gb": 8,
+    "classification": "internal",
+    "allowed_regions": ["eu"]
+  },
+  {
+    "id": "ds_out_public",
+    "home_region": "us",
+    "size_gb": 2,
+    "classification": "public",
+    "allowed_regions": ["us", "eu"]
+  },
+  {
+    "id": "ds_pii_us",
+    "home_region": "us",
+    "size_gb": 4,
+    "classification": "pii",
+    "allowed_regions": ["us"]
+  },
+  {
+    "id": "ds_big_eu",
+    "home_region": "eu",
+    "size_gb": 100,
+    "classification": "internal",
+    "allowed_regions": ["eu"]
+  },
+  {
+    "id": "ds_out_big_eu",
+    "home_region": "eu",
+    "size_gb": 100,
+    "classification": "internal",
+    "allowed_regions": ["eu"]
+  }
+]

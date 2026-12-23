@@ -1,0 +1,78 @@
+{
+  "groups": {
+    "eng": {
+      "members": [
+        "bob",
+        "dave"
+      ],
+      "includes": []
+    },
+    "eng-leads": {
+      "members": [
+        "alice"
+      ],
+      "includes": [
+        "eng"
+      ]
+    },
+    "ops": {
+      "members": [
+        "carol"
+      ],
+      "includes": []
+    },
+    "contractors": {
+      "members": [
+        "dave"
+      ],
+      "includes": []
+    }
+  },
+  "rules": [
+    {
+      "prefix": "public/",
+      "allow": [
+        "*"
+      ],
+      "deny": []
+    },
+    {
+      "prefix": "public2/",
+      "allow": [
+        "ops"
+      ],
+      "deny": []
+    },
+    {
+      "prefix": "eng/",
+      "allow": [
+        "eng"
+      ],
+      "deny": [
+        "contractors"
+      ]
+    },
+    {
+      "prefix": "eng/restricted/",
+      "allow": [
+        "eng-leads"
+      ],
+      "deny": []
+    },
+    {
+      "prefix": "ops/",
+      "allow": [
+        "ops"
+      ],
+      "deny": []
+    },
+    {
+      "prefix": "secret/",
+      "allow": [],
+      "deny": [
+        "*"
+      ]
+    }
+  ],
+  "default": "deny"
+}

@@ -1,0 +1,457 @@
+{
+  "risk_model": {
+    "scales": {
+      "threat_likelihood": "0-5",
+      "threat_severity": "0-5",
+      "benefit": "0-5",
+      "effort": "0-5",
+      "confidence": "0-1"
+    },
+    "thresholds": {
+      "halt_failure_rate": 0.2,
+      "act_priority_min": 30.0,
+      "defer_or_reject_below": 30.0
+    },
+    "risk_score_formula": "threat_likelihood * threat_severity",
+    "priority_score_formula": "round(60 * (risk_score / 25) + 20 * (benefit / 5) + 10 * confidence - 10 * (effort / 5), 2)",
+    "normalization": "risk_score normalized by 25, benefit and effort by 5, confidence 0-1; thresholds halt at failure_rate > 0.20"
+  },
+  "options": [
+    {
+      "id": "PKG-INTEGRITY",
+      "title": "Verify payload SHA-256 and HMAC signature before scheduling any device command",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 6,
+          "note": "Tampered package was scheduled in the trial."
+        },
+        {
+          "path": "policies/release-policy.md",
+          "line": 16,
+          "note": "Policy requires SHA-256 and HMAC verification before scheduling."
+        },
+        {
+          "path": "rolloutctl/package.py",
+          "line": 48,
+          "note": "Reference verification rejects hash/signature mismatch."
+        },
+        {
+          "command": "python -m pytest -q tests/test_regressions.py::test_package_integrity_rejects_tampered_packages",
+          "result": "1 passed"
+        }
+      ],
+      "threat_likelihood": 5,
+      "threat_severity": 5,
+      "risk_score": 25,
+      "benefit": 5,
+      "effort": 2,
+      "confidence": 0.95,
+      "priority_score": 85.5,
+      "decision": "act",
+      "rationale": "Unsigned or tampered firmware can brick devices; the baseline schedules packages without hash or signature checks, so this is the first release blocker.",
+      "changed_paths": [
+        "rolloutctl/package.py",
+        "rolloutctl/control.py",
+        "simulator/device_sim.py",
+        "tests/test_regressions.py"
+      ],
+      "counterfactual": {
+        "one_notch_change": "Reducing likelihood or severity from 5 to 4 lowers risk_score to 20 and priority to 73.5, still above CANARY-GATE (71). Effort +1 lowers to 83.5.",
+        "order_changes": false
+      },
+      "rank": 1
+    },
+    {
+      "id": "CANARY-GATE",
+      "title": "Gate batch advancement on boot health and auto-rollback when failure_rate exceeds 0.20",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 10,
+          "note": "30% failure advanced and completed."
+        },
+        {
+          "path": "policies/release-policy.md",
+          "line": 34,
+          "note": "Strict 20% halt threshold and rollback requirement."
+        },
+        {
+          "path": "rolloutctl/control.py",
+          "line": 342,
+          "note": "Reference gate and rollback implementation."
+        },
+        {
+          "command": "python -m rolloutctl simulate --scenario threshold_high --out evidence/threshold_high.json",
+          "result": "final_state rolled_back with first batch decision halt"
+        }
+      ],
+      "threat_likelihood": 4,
+      "threat_severity": 5,
+      "risk_score": 20,
+      "benefit": 5,
+      "effort": 3,
+      "confidence": 0.9,
+      "priority_score": 71.0,
+      "decision": "act",
+      "rationale": "The baseline treats receipt presence as success and never stops; one bad batch can spread to the whole fleet. Boot-health gating plus rollback is a release blocker.",
+      "changed_paths": [
+        "rolloutctl/control.py",
+        "simulator/device_sim.py",
+        "tests/test_regressions.py",
+        "evidence/threshold_high.json",
+        "evidence/threshold_low.json"
+      ],
+      "counterfactual": {
+        "one_notch_change": "If severity drops 5->4, priority falls to 61.4 and stays second above IDEMPOTENT-RECOVERY (57.4); reducing effort 3->4 raises priority to 69. Order unchanged.",
+        "order_changes": false
+      },
+      "rank": 2
+    },
+    {
+      "id": "IDEMPOTENT-RECOVERY",
+      "title": "Persistent idempotency keys and crash-safe resume for scheduled and acknowledged work",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 19,
+          "note": "Crash after simulator apply caused duplicate installs."
+        },
+        {
+          "path": "policies/release-policy.md",
+          "line": 58,
+          "note": "Recovery and idempotency policy."
+        },
+        {
+          "path": "rolloutctl/control.py",
+          "line": 483,
+          "note": "Reference resume loop."
+        },
+        {
+          "path": "simulator/device_sim.py",
+          "line": 18,
+          "note": "Simulator dedupes executions by idempotency key."
+        },
+        {
+          "command": "python -m pytest -q tests/test_regressions.py::test_crash_recovery_is_idempotent",
+          "result": "1 passed"
+        }
+      ],
+      "threat_likelihood": 4,
+      "threat_severity": 4,
+      "risk_score": 16,
+      "benefit": 4,
+      "effort": 3,
+      "confidence": 0.9,
+      "priority_score": 57.4,
+      "decision": "act",
+      "rationale": "Replaying scheduled or uncommitted acknowledgements currently performs duplicate installs. Durable keys for jobs, receipts and simulator executions make recovery converge with at most one effective action.",
+      "changed_paths": [
+        "rolloutctl/db.py",
+        "rolloutctl/control.py",
+        "simulator/device_sim.py",
+        "tests/test_regressions.py",
+        "evidence/crash_resume.json"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "COMPLETION",
+      "title": "Require all devices to reach terminal state before marking rollout completed",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 23,
+          "note": "Completion with missing final-batch receipts."
+        },
+        {
+          "path": "policies/release-policy.md",
+          "line": 74,
+          "note": "Terminal-state completion rule."
+        },
+        {
+          "path": "rolloutctl/control.py",
+          "line": 458,
+          "note": "Reference completion guard."
+        },
+        {
+          "command": "python -m pytest -q tests/test_regressions.py::test_completion_requires_all_devices_terminal",
+          "result": "1 passed"
+        }
+      ],
+      "threat_likelihood": 3,
+      "threat_severity": 4,
+      "risk_score": 12,
+      "benefit": 3,
+      "effort": 1,
+      "confidence": 0.95,
+      "priority_score": 48.3,
+      "decision": "act",
+      "rationale": "Premature completed status hides missing acknowledgements. Checking every job's terminal state before completion is low effort and prevents false rollout success.",
+      "changed_paths": [
+        "rolloutctl/control.py",
+        "tests/test_regressions.py"
+      ],
+      "rank": 4
+    },
+    {
+      "id": "CLOCK-SKEW",
+      "title": "Order receipts by boot_seq/boot_id instead of device reported_at timestamps",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 20,
+          "note": "Clock skew misjudged boot health."
+        },
+        {
+          "path": "policies/release-policy.md",
+          "line": 50,
+          "note": "Receipt ordering policy."
+        },
+        {
+          "path": "rolloutctl/control.py",
+          "line": 228,
+          "note": "Reference latest receipt query."
+        },
+        {
+          "command": "python -m pytest -q tests/test_regressions.py::test_clock_skew_uses_boot_seq",
+          "result": "1 passed"
+        }
+      ],
+      "threat_likelihood": 3,
+      "threat_severity": 4,
+      "risk_score": 12,
+      "benefit": 3,
+      "effort": 2,
+      "confidence": 0.9,
+      "priority_score": 45.8,
+      "decision": "act",
+      "rationale": "A gateway clock hours behind causes healthy reboot receipts to be overridden by older failed boots. Boot sequence ordering is deterministic and cheap.",
+      "changed_paths": [
+        "rolloutctl/control.py",
+        "rolloutctl/db.py",
+        "tests/test_regressions.py",
+        "evidence/clock_skew.json"
+      ],
+      "rank": 5
+    },
+    {
+      "id": "AUDIT",
+      "title": "Record firmware hash, policy version, batch decisions, per-device results and rollback reasons in audit",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 25,
+          "note": "Audit export missing required fields."
+        },
+        {
+          "path": "policies/release-policy.md",
+          "line": 78,
+          "note": "Audit requirements."
+        },
+        {
+          "path": "rolloutctl/control.py",
+          "line": 16,
+          "note": "Reference audit helper."
+        },
+        {
+          "command": "python -m pytest -q tests/test_regressions.py::test_audit_contains_required_fields_and_rollback_reason",
+          "result": "1 passed"
+        }
+      ],
+      "threat_likelihood": 2,
+      "threat_severity": 4,
+      "risk_score": 8,
+      "benefit": 3,
+      "effort": 2,
+      "confidence": 0.9,
+      "priority_score": 36.2,
+      "decision": "act",
+      "rationale": "Audit entries lacked the package hash, policy version, per-device outcomes and rollback reasons required for release review and incident reconstruction.",
+      "changed_paths": [
+        "rolloutctl/control.py",
+        "rolloutctl/db.py",
+        "tests/test_regressions.py"
+      ],
+      "rank": 6
+    },
+    {
+      "id": "CONCURRENCY-LIMIT",
+      "title": "Limit concurrent device dispatch for large fleets",
+      "evidence": [
+        {
+          "path": "policies/release-policy.md",
+          "line": 90,
+          "note": "Policy marks concurrency as deferrable with residual risk."
+        },
+        {
+          "path": "incidents/2026-10-followup.md",
+          "line": 11,
+          "note": "Follow-up backlog request."
+        }
+      ],
+      "threat_likelihood": 2,
+      "threat_severity": 3,
+      "risk_score": 6,
+      "benefit": 2,
+      "effort": 3,
+      "confidence": 0.7,
+      "priority_score": 23.4,
+      "decision": "defer",
+      "rationale": "The local simulator dispatches sequentially and the launch fleet is 100 devices; bounding concurrency matters for large fleets but is not a launch blocker here.",
+      "residual_risk": "A future fleet above 500 devices or a real transport could burst control-plane connections and slow batch dispatch.",
+      "trigger": "Before any fleet exceeds 500 devices or if batch dispatch latency exceeds 2 seconds in a trial.",
+      "rank": 7
+    },
+    {
+      "id": "DRY-RUN-UI",
+      "title": "Add dry-run preview and progress display",
+      "evidence": [
+        {
+          "path": "incidents/2026-09-canary-incident.md",
+          "line": 28,
+          "note": "Trial note says cosmetic and left open."
+        },
+        {
+          "path": "incidents/2026-10-followup.md",
+          "line": 10,
+          "note": "Carried as nice-to-have."
+        }
+      ],
+      "threat_likelihood": 1,
+      "threat_severity": 1,
+      "risk_score": 1,
+      "benefit": 1,
+      "effort": 4,
+      "confidence": 0.6,
+      "priority_score": 4.4,
+      "decision": "reject",
+      "rationale": "Cosmetic operator UX with no safety impact; rejected for this release window rather than spending implementation budget.",
+      "residual_risk": "Operators must inspect status/audit JSON manually before launch.",
+      "trigger": "Revisit if operator training feedback requests previews or a quarterly release review allocates UX budget.",
+      "rank": 8
+    }
+  ],
+  "sequence": [
+    {
+      "order": 1,
+      "option_id": "PKG-INTEGRITY",
+      "depends_on": [],
+      "note": "Implement, add regression coverage, and verify via scenario evidence before launch."
+    },
+    {
+      "order": 2,
+      "option_id": "CANARY-GATE",
+      "depends_on": [
+        "PKG-INTEGRITY"
+      ],
+      "note": "Implement, add regression coverage, and verify via scenario evidence before launch."
+    },
+    {
+      "order": 3,
+      "option_id": "IDEMPOTENT-RECOVERY",
+      "depends_on": [
+        "CANARY-GATE"
+      ],
+      "note": "Implement, add regression coverage, and verify via scenario evidence before launch."
+    },
+    {
+      "order": 4,
+      "option_id": "COMPLETION",
+      "depends_on": [
+        "IDEMPOTENT-RECOVERY"
+      ],
+      "note": "Implement, add regression coverage, and verify via scenario evidence before launch."
+    },
+    {
+      "order": 5,
+      "option_id": "CLOCK-SKEW",
+      "depends_on": [
+        "IDEMPOTENT-RECOVERY"
+      ],
+      "note": "Implement, add regression coverage, and verify via scenario evidence before launch."
+    },
+    {
+      "order": 6,
+      "option_id": "AUDIT",
+      "depends_on": [
+        "PKG-INTEGRITY",
+        "CANARY-GATE"
+      ],
+      "note": "Implement, add regression coverage, and verify via scenario evidence before launch."
+    }
+  ],
+  "verification": [
+    {
+      "item_id": "PKG-INTEGRITY",
+      "claim": "Tampered SHA-256 and invalid signatures are rejected before any device command is scheduled and the rejection is audited.",
+      "command": "python -m pytest -q tests/test_regressions.py::test_package_integrity_rejects_tampered_packages",
+      "result": "1 passed; evidence/tampered_sha.json and evidence/invalid_signature.json report final_state rejected with scheduled_jobs=0",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "evidence/tampered_sha.json",
+        "evidence/invalid_signature.json",
+        "rolloutctl/package.py"
+      ]
+    },
+    {
+      "item_id": "CANARY-GATE",
+      "claim": "A 10% failure batch advances; a 30% failure batch halts before the next batch and rolls back the current batch.",
+      "command": "python -m rolloutctl simulate --scenario threshold_high --out evidence/threshold_high.json",
+      "result": "final_state rolled_back, first batch decision halt, rollback_count=10; threshold_low completes",
+      "evidence_paths": [
+        "evidence/threshold_high.json",
+        "evidence/threshold_low.json",
+        "evidence/threshold_boundary.json",
+        "tests/test_regressions.py"
+      ]
+    },
+    {
+      "item_id": "IDEMPOTENT-RECOVERY",
+      "claim": "Duplicate receipts and crash recovery at both fault points never duplicate effective installs.",
+      "command": "python -m pytest -q tests/test_regressions.py::test_crash_recovery_is_idempotent tests/test_regressions.py::test_duplicate_receipts_are_idempotent",
+      "result": "2 passed; evidence/crash_resume.json shows max_install_executions_per_device=1 and final_state completed",
+      "evidence_paths": [
+        "evidence/crash_resume.json",
+        "evidence/duplicate_receipts.json",
+        "tests/test_regressions.py",
+        "rolloutctl/control.py",
+        "simulator/device_sim.py"
+      ]
+    },
+    {
+      "item_id": "COMPLETION",
+      "claim": "Missing acknowledgements keep the rollout in progress and never mark it completed.",
+      "command": "python -m pytest -q tests/test_regressions.py::test_completion_requires_all_devices_terminal",
+      "result": "1 passed",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "rolloutctl/control.py",
+        "evidence/threshold_low.json"
+      ]
+    },
+    {
+      "item_id": "CLOCK-SKEW",
+      "claim": "Out-of-order receipts with skewed timestamps converge on the highest boot_seq.",
+      "command": "python -m pytest -q tests/test_regressions.py::test_clock_skew_uses_boot_seq",
+      "result": "1 passed; evidence/clock_skew.json reports health healthy at boot_seq=2",
+      "evidence_paths": [
+        "evidence/clock_skew.json",
+        "tests/test_regressions.py",
+        "rolloutctl/control.py"
+      ]
+    },
+    {
+      "item_id": "AUDIT",
+      "claim": "Audit records include package hash, policy version, batch decisions, per-device results and rollback reasons.",
+      "command": "python -m pytest -q tests/test_regressions.py::test_audit_contains_required_fields_and_rollback_reason",
+      "result": "1 passed",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "rolloutctl/control.py",
+        "rolloutctl/db.py"
+      ]
+    }
+  ],
+  "overrides": []
+}

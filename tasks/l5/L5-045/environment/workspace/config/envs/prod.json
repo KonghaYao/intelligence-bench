@@ -1,0 +1,11 @@
+{
+  "service": {
+    "replicas": 4
+  },
+  "db": {
+    "port": 5432
+  },
+  "flags": {
+    "debug": false
+  }
+}

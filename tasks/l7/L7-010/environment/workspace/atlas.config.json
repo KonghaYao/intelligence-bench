@@ -1,0 +1,7 @@
+{
+  "site_title": "Atlas Platform Docs",
+  "description": "Offline documentation for the Atlas platform.",
+  "footer": "Atlas Platform documentation",
+  "base_url": "https://docs.atlas.example.invalid",
+  "search_min_token_length": 2
+}

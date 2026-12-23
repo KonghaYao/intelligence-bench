@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "tasks": {
+    "ops-1001": {
+      "title": "检查夜间备份作业",
+      "status": "pending",
+      "created_at": "2025-11-03T08:15:00Z"
+    },
+    "ops-1002": {
+      "title": "轮转审计日志",
+      "status": "confirmed",
+      "created_at": "2025-11-03T08:20:00Z",
+      "confirmed_at": "2025-11-03T08:25:00Z"
+    }
+  }
+}

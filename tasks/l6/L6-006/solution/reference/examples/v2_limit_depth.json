@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "rule_version": "limit-depth",
+  "limits": {"max_depth": 3, "max_steps": 1000, "max_output_size": 100},
+  "modules": [
+    {
+      "name": "deep",
+      "imports": [],
+      "exports": ["too_deep"],
+      "rules": [
+        {
+          "id": "too_deep",
+          "priority": 1,
+          "when": {
+            "op": "not",
+            "args": [
+              {"op": "not", "args": [
+                {"op": "not", "args": [
+                  {"op": "not", "args": [
+                    {"op": "not", "args": [
+                      {"op": "not", "args": [
+                        {
+                          "op": "ge",
+                          "args": [
+                            {"op": "field", "args": ["age"]},
+                            {"op": "const", "args": [18]}
+                          ]
+                        }
+                      ]}
+                    ]}
+                  ]}
+                ]}
+              ]}
+            ]
+          },
+          "then": {"decision": "allow"}
+        }
+      ]
+    }
+  ]
+}

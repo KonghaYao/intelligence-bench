@@ -1,0 +1,31 @@
+{
+  "entries": {
+    "alpha": {
+      "offset": 8,
+      "path": "segments/seg-v1-sample.s1",
+      "seq": 1
+    },
+    "beta": {
+      "offset": 32,
+      "path": "segments/seg-v1-sample.s1",
+      "seq": 2
+    },
+    "delta": {
+      "offset": 81,
+      "path": "segments/seg-v1-sample.s1",
+      "seq": 4
+    },
+    "epsilon": {
+      "offset": 106,
+      "path": "segments/seg-v1-sample.s1",
+      "seq": 5
+    },
+    "gamma": {
+      "offset": 55,
+      "path": "segments/seg-v1-sample.s1",
+      "seq": 3
+    }
+  },
+  "manifest_generation": 1,
+  "version": 1
+}

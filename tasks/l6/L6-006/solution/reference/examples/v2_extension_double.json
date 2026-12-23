@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "rule_version": "ext1",
+  "modules": [
+    {
+      "name": "extension_demo",
+      "imports": [],
+      "exports": ["double_is_six"],
+      "rules": [
+        {
+          "id": "double_is_six",
+          "priority": 5,
+          "when": {
+            "op": "eq",
+            "args": [
+              {
+                "op": "call",
+                "args": [
+                  {"op": "const", "args": ["double"]},
+                  {"op": "field", "args": ["n"]}
+                ]
+              },
+              {"op": "const", "args": [6]}
+            ]
+          },
+          "then": {"decision": "allow"}
+        }
+      ]
+    }
+  ]
+}

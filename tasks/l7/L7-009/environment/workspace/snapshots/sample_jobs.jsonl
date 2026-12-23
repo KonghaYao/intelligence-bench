@@ -1,0 +1,5 @@
+{"id":"snap-0418","command":["python3","batch/import_orders.py"],"status":"running","attempts":8,"max_attempts":3,"started_at":"2025-12-13T20:55:12Z","lease_expires_at":"2025-12-13T20:55:42Z","side_effect":"/var/lib/relayd/markers/snap-0418.done"}
+{"id":"snap-0511","command":["python3","batch/import_orders.py"],"status":"queued","attempts":27,"max_attempts":3,"last_error":"permanent: unknown tenant code 418","side_effect":"/var/lib/relayd/markers/snap-0511.done"}
+{"id":"snap-0672","command":["python3","batch/export_invoices.py"],"status":"running","attempts":1,"max_attempts":3,"started_at":"2025-12-14T02:10:08Z","lease_expires_at":"2025-12-14T02:10:38Z","side_effect":"/var/lib/relayd/markers/snap-0672.done"}
+{"id":"snap-0711","command":["python3","batch/nightly_counts.py"],"status":"done","attempts":2,"max_attempts":3,"finished_at":"2025-12-14T01:42:17Z","side_effect":"/var/lib/relayd/markers/snap-0711.done"}
+{"id":"snap-0730","command":["python3","batch/reconcile.py"],"status":"failed","attempts":1,"max_attempts":3,"last_error":"permanent: input schema 7 not supported","finished_at":"2025-12-14T02:58:44Z"}

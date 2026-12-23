@@ -1,0 +1,4 @@
+account,amount,currency,occurred_at,description
+acct-1001,1250.50,CNY,2026-02-01T09:30:00+08:00,office supplies
+acct-1001,-200.00,CNY,2026-02-01T10:00:00+08:00,refund
+acct-2002,88.00,USD,2026-02-02T14:15:30-05:00,subscription

@@ -1,0 +1,209 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "title": "Worker 进程消失后作业永久停留在 running，缺少租约回收",
+      "severity": "critical",
+      "description": "claim 时写入了 lease_expires_at，但没有任何读取或回收过期租约的路径；运行中 kill -9 后重跑不会重新调度该作业，且重试会再次追加副作用标记。",
+      "evidence": [
+        "relayd/worker.py",
+        "relayd/store.py",
+        "snapshots/runtime_snapshot.json",
+        "oncall/2025-11-03-night-shift.md",
+        "command: python3 -m relayd status --db var/relayd.sqlite --json"
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "永久失败与瞬态失败未区分，重试无上限且无退避",
+      "severity": "high",
+      "description": "退出码 2 的永久失败与普通失败被同样处理，max_attempts 未生效，requeue 后 next_run_at 立即到期，形成热循环；snapshot 中可见 attempts 27、27 次重排。",
+      "evidence": [
+        "relayd/retry.py",
+        "relayd/worker.py",
+        "snapshots/sample_jobs.jsonl",
+        "oncall/2025-11-18-retry-storm.md"
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "日志无截断无轮转，失败风暴时目录无界增长",
+      "severity": "high",
+      "description": "日志辅助函数把完整 stdout/stderr 追加到单个 relayd.log，常量上限未使用；失败作业重复执行时日志线性膨胀。",
+      "evidence": [
+        "relayd/logging_utils.py",
+        "snapshots/runtime_snapshot.json",
+        "oncall/2025-11-18-retry-storm.md"
+      ]
+    },
+    {
+      "id": "F4",
+      "title": "SIGTERM 未停止接单并排空在途任务，没有优雅退出",
+      "severity": "high",
+      "description": "worker 守护模式没有安装信号处理器，SIGTERM 直接终止主进程，在途作业留在 running，子进程也可能短暂残留。",
+      "evidence": [
+        "relayd/cli.py",
+        "relayd/worker.py",
+        "oncall/2025-12-02-stop-service.md"
+      ]
+    },
+    {
+      "id": "F5",
+      "title": "status 全表扫描且状态统计与持久化状态不一致",
+      "severity": "medium",
+      "description": "status_counts 读取所有 jobs 行后在 Python 计数，缺少状态/时间索引；失败终态没有 dead_letter 记录，统计字段与终态语义不一致。",
+      "evidence": [
+        "relayd/store.py",
+        "relayd/cli.py",
+        "snapshots/runtime_snapshot.json",
+        "oncall/2025-12-10-status-latency.md"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D1",
+      "priority": "P0",
+      "decision": "先用事务化租约回收与幂等副作用账本修复崩溃一致性和副作用去重",
+      "reason": "kill -9 会直接造成任务丢失或重复副作用，是数据正确性问题，必须优先于吞吐优化。",
+      "status": "adopted"
+    },
+    {
+      "id": "D2",
+      "priority": "P0",
+      "decision": "按退出码 2/永久标记分流永久失败，瞬态失败使用有上限的指数退避并进入死信终态",
+      "reason": "失败风暴会消耗 CPU 并放大日志，必须限制尝试次数且保证所有作业最终有终态。",
+      "status": "adopted"
+    },
+    {
+      "id": "D3",
+      "priority": "P1",
+      "decision": "在信号处理器中停止接单并等待在途任务排空，同时为日志增加截断与轮转",
+      "reason": "运维需要可预测的 SIGTERM 退出和受控的磁盘占用，这两项改动成本低、收益直接。",
+      "status": "adopted"
+    },
+    {
+      "id": "D4",
+      "priority": "P1",
+      "decision": "为 state/lease 查询增加索引并把状态统计改为 SQL 聚合",
+      "reason": "随队列增长全表扫描延迟上升，索引改动风险低且能直接改善 status 与 claim 路径。",
+      "status": "adopted"
+    },
+    {
+      "id": "D5",
+      "priority": "P2",
+      "decision": "多主机共享队列、SQLite 到外部消息队列迁移暂缓",
+      "reason": "当前部署是单机 SQLite，先解决可靠性与可运维性；跨主机迁移需要新的部署与一致性设计，本窗口内收益不足以覆盖风险。",
+      "status": "deferred"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "实现过期租约回收与原子幂等副作用标记",
+      "status": "done",
+      "changes": [
+        "relayd/store.py",
+        "relayd/worker.py",
+        "relayd/retry.py"
+      ],
+      "summary": "claim_next 在事务中回收过期 running 租约；新增 effects 表与 complete_job_with_effect，副作用标记只在首次成功时写入。"
+    },
+    {
+      "id": "T2",
+      "title": "加入失败分类、有限重试、指数退避与死信终态",
+      "status": "done",
+      "changes": [
+        "relayd/retry.py",
+        "relayd/worker.py",
+        "relayd/store.py"
+      ],
+      "summary": "永久失败立即进入 failed/dead_letter；瞬态失败按 attempts 计算有上限退避，超过 max_attempts 后进入 dead_letter。"
+    },
+    {
+      "id": "T3",
+      "title": "约束日志体积并增加状态查询索引",
+      "status": "done",
+      "changes": [
+        "relayd/logging_utils.py",
+        "relayd/store.py",
+        "relayd/cli.py"
+      ],
+      "summary": "单作业输出截断到 2 KiB，共享日志 512 KiB 轮转保留 2 份；jobs 增加状态/next_run 与状态/lease 索引，status 改 SQL 聚合。"
+    },
+    {
+      "id": "T4",
+      "title": "实现 SIGTERM 排空、无残留 worker 与状态自检",
+      "status": "done",
+      "changes": [
+        "relayd/worker.py",
+        "relayd/cli.py"
+      ],
+      "summary": "run/worker 安装 SIGTERM/SIGINT 处理器，停止接单并设置排空截止时间；超时进程会被终止并回队列，check 校验 effects 与状态一致性。"
+    },
+    {
+      "id": "T5",
+      "title": "评估多主机队列和日志集中采集",
+      "status": "deferred",
+      "changes": [],
+      "summary": "当前单机 SQLite 部署不需要，先记录为后续架构评估项。"
+    }
+  ],
+  "verification": [
+    {
+      "name": "original-and-regression-tests",
+      "command": "python3 -m pytest -q -p no:cacheprovider",
+      "before": {
+        "tests_passed": 7,
+        "tests_failed": 0,
+        "regression_tests": 0,
+        "permanent_failure_completes": false
+      },
+      "after": {
+        "tests_passed": 12,
+        "tests_failed": 0,
+        "regression_tests": 5,
+        "permanent_failure_completes": true
+      },
+      "notes": "原始 7 个测试未修改，新增 5 个回归测试覆盖租约、死信、退避、日志与 SIGTERM。"
+    },
+    {
+      "name": "autonomy-fault-check",
+      "command": "python3 scripts/verify_autonomy.py",
+      "before": {
+        "permanent_failed_terminal": 0,
+        "dead_letter": 0,
+        "stuck_running_observed": 37,
+        "log_bytes": 38400000
+      },
+      "after": {
+        "jobs": 41,
+        "permanent_failed": 40,
+        "dead_letter": 40,
+        "transient_done": true,
+        "transient_marker_once": true,
+        "log_bytes": 1390,
+        "integrity": "ok"
+      }
+    },
+    {
+      "name": "mixed-soak",
+      "command": "python3 scripts/soak.py --jobs 80 --workers 4 --fail-permanent 20 --stderr-bytes 15000",
+      "before": {
+        "completed": false,
+        "failed_terminal": 0,
+        "duplicate_effects": 9,
+        "log_bytes": 15700000
+      },
+      "after": {
+        "jobs": 80,
+        "run_exit": 0,
+        "done": 60,
+        "failed": 20,
+        "dead_letter": 20,
+        "duplicate_effects": 0,
+        "log_bytes": 42000
+      }
+    }
+  ]
+}

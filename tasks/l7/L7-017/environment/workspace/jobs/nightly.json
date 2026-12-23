@@ -1,0 +1,195 @@
+{
+  "jobs": [
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 15
+      },
+      "depends_on": [],
+      "duration_sec": 90,
+      "id": "deps-install",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 18
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "duration_sec": 110,
+      "id": "lint",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 30
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "duration_sec": 220,
+      "id": "api-build",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 35
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "duration_sec": 310,
+      "id": "web-build",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "docs_hash"
+        ],
+        "restore_sec": 18
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "duration_sec": 130,
+      "id": "docs-build",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 20
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "duration_sec": 150,
+      "id": "config-check",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 25
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "duration_sec": 200,
+      "id": "security-scan",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 25
+      },
+      "depends_on": [
+        "api-build",
+        "web-build"
+      ],
+      "duration_sec": 180,
+      "id": "unit-tests",
+      "suite": "core"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "api_schema_hash"
+        ],
+        "restore_sec": 30
+      },
+      "depends_on": [
+        "api-build"
+      ],
+      "duration_sec": 240,
+      "id": "contract-tests",
+      "suite": "integration"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "fixtures_hash"
+        ],
+        "restore_sec": 35
+      },
+      "depends_on": [
+        "unit-tests"
+      ],
+      "duration_sec": 300,
+      "id": "integration-tests",
+      "suite": "integration"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "fixtures_hash"
+        ],
+        "restore_sec": 30
+      },
+      "depends_on": [
+        "integration-tests"
+      ],
+      "duration_sec": 260,
+      "id": "e2e-smoke",
+      "suite": "e2e"
+    },
+    {
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "fixtures_hash"
+        ],
+        "restore_sec": 40
+      },
+      "depends_on": [
+        "contract-tests"
+      ],
+      "duration_sec": 340,
+      "id": "e2e-regression",
+      "suite": "e2e"
+    }
+  ],
+  "pipeline": "nightly"
+}

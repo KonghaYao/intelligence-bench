@@ -1,0 +1,12 @@
+{
+  "initial_documents": 200,
+  "query_workers": 2,
+  "query_interval": 0.02,
+  "query": "alpha",
+  "batches": [
+    {"generate": {"add": 40, "update": 10, "delete": 5}},
+    {"generate": {"add": 10, "update": 5, "delete": 3}, "fault": "manifest_switch"}
+  ],
+  "maintenance_rounds": 1,
+  "v1": false
+}

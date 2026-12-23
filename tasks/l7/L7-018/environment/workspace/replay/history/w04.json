@@ -1,0 +1,969 @@
+{
+  "window_id": "w04",
+  "night": "2026-01-08",
+  "budget_seconds": 9,
+  "upstream": {
+    "max_concurrency": 8,
+    "throttle_latency_ms": 20,
+    "throttle_retry_after_ms": 240
+  },
+  "pages": [
+    {
+      "page": 1,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 416,
+          "records": [
+            {
+              "key": "w04-p001-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 1,
+                "seq": 1,
+                "region": "us",
+                "amount": 107
+              }
+            },
+            {
+              "key": "w04-p001-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 1,
+                "seq": 2,
+                "region": "ap",
+                "amount": 108
+              }
+            },
+            {
+              "key": "w04-p001-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 1,
+                "seq": 3,
+                "region": "eu",
+                "amount": 109
+              }
+            },
+            {
+              "key": "w04-p001-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 1,
+                "seq": 4,
+                "region": "us",
+                "amount": 110
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 384,
+          "records": [
+            {
+              "key": "w04-p002-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 1,
+                "region": "ap",
+                "amount": 114
+              }
+            },
+            {
+              "key": "w04-p002-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 2,
+                "region": "eu",
+                "amount": 115
+              }
+            },
+            {
+              "key": "w04-p002-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 3,
+                "region": "us",
+                "amount": 116
+              }
+            },
+            {
+              "key": "w04-p002-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 4,
+                "region": "ap",
+                "amount": 117
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 373,
+          "records": [
+            {
+              "key": "w04-p003-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 1,
+                "region": "eu",
+                "amount": 121
+              }
+            },
+            {
+              "key": "w04-p003-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 2,
+                "region": "us",
+                "amount": 122
+              }
+            },
+            {
+              "key": "w04-p003-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 3,
+                "region": "ap",
+                "amount": 123
+              }
+            },
+            {
+              "key": "w04-p003-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 4,
+                "region": "eu",
+                "amount": 124
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 323,
+          "records": [
+            {
+              "key": "w04-p004-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 1,
+                "region": "us",
+                "amount": 128
+              }
+            },
+            {
+              "key": "w04-p004-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 2,
+                "region": "ap",
+                "amount": 129
+              }
+            },
+            {
+              "key": "w04-p004-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 3,
+                "region": "eu",
+                "amount": 130
+              }
+            },
+            {
+              "key": "w04-p004-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 4,
+                "region": "us",
+                "amount": 131
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 365,
+          "records": [
+            {
+              "key": "w04-p005-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 1,
+                "region": "ap",
+                "amount": 135
+              }
+            },
+            {
+              "key": "w04-p005-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 2,
+                "region": "eu",
+                "amount": 136
+              }
+            },
+            {
+              "key": "w04-p005-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 3,
+                "region": "us",
+                "amount": 137
+              }
+            },
+            {
+              "key": "w04-p005-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 4,
+                "region": "ap",
+                "amount": 138
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 341,
+          "records": [
+            {
+              "key": "w04-p006-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 1,
+                "region": "eu",
+                "amount": 142
+              }
+            },
+            {
+              "key": "w04-p006-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 2,
+                "region": "us",
+                "amount": 143
+              }
+            },
+            {
+              "key": "w04-p006-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 3,
+                "region": "ap",
+                "amount": 144
+              }
+            },
+            {
+              "key": "w04-p006-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 4,
+                "region": "eu",
+                "amount": 145
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 402,
+          "records": [
+            {
+              "key": "w04-p007-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 1,
+                "region": "us",
+                "amount": 149
+              }
+            },
+            {
+              "key": "w04-p007-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 2,
+                "region": "ap",
+                "amount": 150
+              }
+            },
+            {
+              "key": "w04-p007-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 3,
+                "region": "eu",
+                "amount": 151
+              }
+            },
+            {
+              "key": "w04-p007-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 4,
+                "region": "us",
+                "amount": 152
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "responses": [
+        {
+          "status": 404,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 347,
+          "records": [
+            {
+              "key": "w04-p009-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 1,
+                "region": "eu",
+                "amount": 163
+              }
+            },
+            {
+              "key": "w04-p009-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 2,
+                "region": "us",
+                "amount": 164
+              }
+            },
+            {
+              "key": "w04-p009-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 3,
+                "region": "ap",
+                "amount": 165
+              }
+            },
+            {
+              "key": "w04-p009-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 4,
+                "region": "eu",
+                "amount": 166
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "responses": [
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w04-p010-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 1,
+                "region": "us",
+                "amount": 170
+              }
+            },
+            {
+              "key": "w04-p010-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 2,
+                "region": "ap",
+                "amount": 171
+              }
+            },
+            {
+              "key": "w04-p010-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 3,
+                "region": "eu",
+                "amount": 172
+              }
+            },
+            {
+              "key": "w04-p010-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 4,
+                "region": "us",
+                "amount": 173
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "responses": [
+        {
+          "status": 410,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 415,
+          "records": [
+            {
+              "key": "w04-p012-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 1,
+                "region": "eu",
+                "amount": 184
+              }
+            },
+            {
+              "key": "w04-p012-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 2,
+                "region": "us",
+                "amount": 185
+              }
+            },
+            {
+              "key": "w04-p012-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 3,
+                "region": "ap",
+                "amount": 186
+              }
+            },
+            {
+              "key": "w04-p012-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 4,
+                "region": "eu",
+                "amount": 187
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 38,
+          "retry_after_ms": 750
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w04-p013-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 1,
+                "region": "us",
+                "amount": 191
+              }
+            },
+            {
+              "key": "w04-p013-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 2,
+                "region": "ap",
+                "amount": 192
+              }
+            },
+            {
+              "key": "w04-p013-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 3,
+                "region": "eu",
+                "amount": 193
+              }
+            },
+            {
+              "key": "w04-p013-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 4,
+                "region": "us",
+                "amount": 194
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 36,
+          "retry_after_ms": 1100
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w04-p014-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 1,
+                "region": "ap",
+                "amount": 198
+              }
+            },
+            {
+              "key": "w04-p014-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 2,
+                "region": "eu",
+                "amount": 199
+              }
+            },
+            {
+              "key": "w04-p014-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 3,
+                "region": "us",
+                "amount": 200
+              }
+            },
+            {
+              "key": "w04-p014-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 4,
+                "region": "ap",
+                "amount": 201
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w04-p015-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 1,
+                "region": "eu",
+                "amount": 205
+              }
+            },
+            {
+              "key": "w04-p015-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 2,
+                "region": "us",
+                "amount": 206
+              }
+            },
+            {
+              "key": "w04-p015-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 3,
+                "region": "ap",
+                "amount": 207
+              }
+            },
+            {
+              "key": "w04-p015-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 4,
+                "region": "eu",
+                "amount": 208
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 333,
+          "records": [
+            {
+              "key": "w04-p016-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 1,
+                "region": "us",
+                "amount": 212
+              }
+            },
+            {
+              "key": "w04-p016-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 2,
+                "region": "ap",
+                "amount": 213
+              }
+            },
+            {
+              "key": "w04-p016-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 3,
+                "region": "eu",
+                "amount": 214
+              }
+            },
+            {
+              "key": "w04-p016-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 4,
+                "region": "us",
+                "amount": 215
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 438,
+          "records": [
+            {
+              "key": "w04-p017-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 1,
+                "region": "ap",
+                "amount": 219
+              }
+            },
+            {
+              "key": "w04-p017-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 2,
+                "region": "eu",
+                "amount": 220
+              }
+            },
+            {
+              "key": "w04-p017-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 3,
+                "region": "us",
+                "amount": 221
+              }
+            },
+            {
+              "key": "w04-p017-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 4,
+                "region": "ap",
+                "amount": 222
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 330,
+          "records": [
+            {
+              "key": "w04-p018-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 1,
+                "region": "eu",
+                "amount": 226
+              }
+            },
+            {
+              "key": "w04-p018-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 2,
+                "region": "us",
+                "amount": 227
+              }
+            },
+            {
+              "key": "w04-p018-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 3,
+                "region": "ap",
+                "amount": 228
+              }
+            },
+            {
+              "key": "w04-p018-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 4,
+                "region": "eu",
+                "amount": 229
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 430,
+          "records": [
+            {
+              "key": "w04-p019-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 1,
+                "region": "us",
+                "amount": 233
+              }
+            },
+            {
+              "key": "w04-p019-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 2,
+                "region": "ap",
+                "amount": 234
+              }
+            },
+            {
+              "key": "w04-p019-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 3,
+                "region": "eu",
+                "amount": 235
+              }
+            },
+            {
+              "key": "w04-p019-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 4,
+                "region": "us",
+                "amount": 236
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 383,
+          "records": [
+            {
+              "key": "w04-p020-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 1,
+                "region": "ap",
+                "amount": 240
+              }
+            },
+            {
+              "key": "w04-p020-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 2,
+                "region": "eu",
+                "amount": 241
+              }
+            },
+            {
+              "key": "w04-p020-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 3,
+                "region": "us",
+                "amount": 242
+              }
+            },
+            {
+              "key": "w04-p020-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 4,
+                "region": "ap",
+                "amount": 243
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

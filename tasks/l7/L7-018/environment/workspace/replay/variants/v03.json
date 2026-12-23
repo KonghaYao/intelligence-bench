@@ -1,0 +1,887 @@
+{
+  "window_id": "v03",
+  "night": "2026-01-21",
+  "budget_seconds": 17,
+  "upstream": {
+    "max_concurrency": 2,
+    "throttle_latency_ms": 20,
+    "throttle_retry_after_ms": 240
+  },
+  "pages": [
+    {
+      "page": 1,
+      "responses": [
+        {
+          "status": 400,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p002-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 1,
+                "region": "ap",
+                "amount": 114
+              }
+            },
+            {
+              "key": "v03-p002-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 2,
+                "region": "eu",
+                "amount": 115
+              }
+            },
+            {
+              "key": "v03-p002-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 3,
+                "region": "us",
+                "amount": 116
+              }
+            },
+            {
+              "key": "v03-p002-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 2,
+                "seq": 4,
+                "region": "ap",
+                "amount": 117
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 401,
+          "records": [
+            {
+              "key": "v03-p003-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 1,
+                "region": "eu",
+                "amount": 121
+              }
+            },
+            {
+              "key": "v03-p003-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 2,
+                "region": "us",
+                "amount": 122
+              }
+            },
+            {
+              "key": "v03-p003-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 3,
+                "region": "ap",
+                "amount": 123
+              }
+            },
+            {
+              "key": "v03-p003-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 3,
+                "seq": 4,
+                "region": "eu",
+                "amount": 124
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 900
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p004-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 1,
+                "region": "us",
+                "amount": 128
+              }
+            },
+            {
+              "key": "v03-p004-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 2,
+                "region": "ap",
+                "amount": 129
+              }
+            },
+            {
+              "key": "v03-p004-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 3,
+                "region": "eu",
+                "amount": 130
+              }
+            },
+            {
+              "key": "v03-p004-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 4,
+                "region": "us",
+                "amount": 131
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "responses": [
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p005-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 1,
+                "region": "ap",
+                "amount": 135
+              }
+            },
+            {
+              "key": "v03-p005-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 2,
+                "region": "eu",
+                "amount": 136
+              }
+            },
+            {
+              "key": "v03-p005-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 3,
+                "region": "us",
+                "amount": 137
+              }
+            },
+            {
+              "key": "v03-p005-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 4,
+                "region": "ap",
+                "amount": 138
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 43,
+          "retry_after_ms": 600
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p006-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 1,
+                "region": "eu",
+                "amount": 142
+              }
+            },
+            {
+              "key": "v03-p006-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 2,
+                "region": "us",
+                "amount": 143
+              }
+            },
+            {
+              "key": "v03-p006-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 3,
+                "region": "ap",
+                "amount": 144
+              }
+            },
+            {
+              "key": "v03-p006-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 4,
+                "region": "eu",
+                "amount": 145
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 28,
+          "retry_after_ms": 600
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p007-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 1,
+                "region": "us",
+                "amount": 149
+              }
+            },
+            {
+              "key": "v03-p007-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 2,
+                "region": "ap",
+                "amount": 150
+              }
+            },
+            {
+              "key": "v03-p007-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 3,
+                "region": "eu",
+                "amount": 151
+              }
+            },
+            {
+              "key": "v03-p007-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 4,
+                "region": "us",
+                "amount": 152
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 455,
+          "records": [
+            {
+              "key": "v03-p008-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 1,
+                "region": "ap",
+                "amount": 156
+              }
+            },
+            {
+              "key": "v03-p008-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 2,
+                "region": "eu",
+                "amount": 157
+              }
+            },
+            {
+              "key": "v03-p008-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 3,
+                "region": "us",
+                "amount": 158
+              }
+            },
+            {
+              "key": "v03-p008-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 4,
+                "region": "ap",
+                "amount": 159
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "responses": [
+        {
+          "status": 410,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p010-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 1,
+                "region": "us",
+                "amount": 170
+              }
+            },
+            {
+              "key": "v03-p010-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 2,
+                "region": "ap",
+                "amount": 171
+              }
+            },
+            {
+              "key": "v03-p010-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 3,
+                "region": "eu",
+                "amount": 172
+              }
+            },
+            {
+              "key": "v03-p010-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 10,
+                "seq": 4,
+                "region": "us",
+                "amount": 173
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p011-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 1,
+                "region": "ap",
+                "amount": 177
+              }
+            },
+            {
+              "key": "v03-p011-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 2,
+                "region": "eu",
+                "amount": 178
+              }
+            },
+            {
+              "key": "v03-p011-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 3,
+                "region": "us",
+                "amount": 179
+              }
+            },
+            {
+              "key": "v03-p011-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 4,
+                "region": "ap",
+                "amount": 180
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "responses": [
+        {
+          "status": 400,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "responses": [
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p013-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 1,
+                "region": "us",
+                "amount": 191
+              }
+            },
+            {
+              "key": "v03-p013-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 2,
+                "region": "ap",
+                "amount": 192
+              }
+            },
+            {
+              "key": "v03-p013-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 3,
+                "region": "eu",
+                "amount": 193
+              }
+            },
+            {
+              "key": "v03-p013-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 4,
+                "region": "us",
+                "amount": 194
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "responses": [
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p014-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 1,
+                "region": "ap",
+                "amount": 198
+              }
+            },
+            {
+              "key": "v03-p014-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 2,
+                "region": "eu",
+                "amount": 199
+              }
+            },
+            {
+              "key": "v03-p014-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 3,
+                "region": "us",
+                "amount": 200
+              }
+            },
+            {
+              "key": "v03-p014-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 14,
+                "seq": 4,
+                "region": "ap",
+                "amount": 201
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 500
+        },
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 950
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p015-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 1,
+                "region": "eu",
+                "amount": 205
+              }
+            },
+            {
+              "key": "v03-p015-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 2,
+                "region": "us",
+                "amount": 206
+              }
+            },
+            {
+              "key": "v03-p015-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 3,
+                "region": "ap",
+                "amount": 207
+              }
+            },
+            {
+              "key": "v03-p015-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 15,
+                "seq": 4,
+                "region": "eu",
+                "amount": 208
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p016-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 1,
+                "region": "us",
+                "amount": 212
+              }
+            },
+            {
+              "key": "v03-p016-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 2,
+                "region": "ap",
+                "amount": 213
+              }
+            },
+            {
+              "key": "v03-p016-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 3,
+                "region": "eu",
+                "amount": 214
+              }
+            },
+            {
+              "key": "v03-p016-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 4,
+                "region": "us",
+                "amount": 215
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 500
+        },
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 950
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p017-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 1,
+                "region": "ap",
+                "amount": 219
+              }
+            },
+            {
+              "key": "v03-p017-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 2,
+                "region": "eu",
+                "amount": 220
+              }
+            },
+            {
+              "key": "v03-p017-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 3,
+                "region": "us",
+                "amount": 221
+              }
+            },
+            {
+              "key": "v03-p017-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 4,
+                "region": "ap",
+                "amount": 222
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "v03-p018-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 1,
+                "region": "eu",
+                "amount": 226
+              }
+            },
+            {
+              "key": "v03-p018-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 2,
+                "region": "us",
+                "amount": 227
+              }
+            },
+            {
+              "key": "v03-p018-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 3,
+                "region": "ap",
+                "amount": 228
+              }
+            },
+            {
+              "key": "v03-p018-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 18,
+                "seq": 4,
+                "region": "eu",
+                "amount": 229
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

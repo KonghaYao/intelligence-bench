@@ -1,0 +1,13 @@
+{
+  "version": "v4",
+  "max_concurrency": 6,
+  "initial_concurrency": 2,
+  "batch_pages": 1,
+  "max_attempts": 5,
+  "backoff_ms": 200,
+  "max_backoff_ms": 4000,
+  "honor_retry_after": true,
+  "retry_all_errors": false,
+  "backoff_strategy": "exponential+jitter",
+  "note": "v4: adaptive AIMD concurrency, status-classified retries with Retry-After/exponential backoff, idempotent per-page checkpoints"
+}

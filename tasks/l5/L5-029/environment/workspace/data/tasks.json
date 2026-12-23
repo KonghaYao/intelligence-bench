@@ -1,0 +1,51 @@
+[
+  {
+    "id": "task_1",
+    "language": "en",
+    "domain": "general",
+    "priority": 2,
+    "requires_qa": false
+  },
+  {
+    "id": "task_2",
+    "language": "en",
+    "domain": "medical",
+    "priority": 1,
+    "requires_qa": false
+  },
+  {
+    "id": "task_3",
+    "language": "fr",
+    "domain": "general",
+    "priority": 2,
+    "requires_qa": false
+  },
+  {
+    "id": "task_4",
+    "language": "en",
+    "domain": "general",
+    "priority": 3,
+    "requires_qa": true
+  },
+  {
+    "id": "task_5",
+    "language": "en",
+    "domain": "general",
+    "priority": 1,
+    "requires_qa": false
+  },
+  {
+    "id": "task_6",
+    "language": "pt",
+    "domain": "general",
+    "priority": 2,
+    "requires_qa": false
+  },
+  {
+    "id": "task_7",
+    "language": "en",
+    "domain": "medical",
+    "priority": 4,
+    "requires_qa": false
+  }
+]

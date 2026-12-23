@@ -1,0 +1,5 @@
+account,amount,currency,occurred_at,description
+acct-5001,10.00,USD,2026-02-03T00:00:00+00:00,ok
+acct-5002,12.3.4,USD,2026-02-03T00:00:00+00:00,bad amount
+acct-5003,5.00,usd,2026-02-03T00:00:00+00:00,bad currency
+acct-5004,20.25,CNY,2026-02-03T01:00:00+08:00,ok2

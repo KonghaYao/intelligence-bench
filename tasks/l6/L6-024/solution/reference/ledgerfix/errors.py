@@ -1,0 +1,2 @@
+class LedgerfixError(Exception):
+    pass

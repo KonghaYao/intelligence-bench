@@ -1,0 +1,39 @@
+{
+  "captured_at": "2025-12-14T03:20:00Z",
+  "sanitized": true,
+  "service": "relayd",
+  "host_class": "batch-relay-2vcpu",
+  "queue_snapshot": {
+    "jobs_total": 1024,
+    "status_counts": {
+      "done": 842,
+      "queued": 121,
+      "running": 41,
+      "failed": 20
+    },
+    "stuck_running_over_1h": 37,
+    "oldest_running_age_sec": 26880,
+    "max_attempts_observed": 27,
+    "jobs_over_configured_max_attempts": 19,
+    "dead_letter_rows": 0
+  },
+  "retry_activity": {
+    "requeues_last_24h": 4860,
+    "median_requeue_gap_ms": 8,
+    "p99_requeue_gap_ms": 21
+  },
+  "logs": {
+    "directory_mb": 38.4,
+    "oldest_file_age_days": 42,
+    "rotation_configured": false
+  },
+  "shutdown_events": {
+    "sigterm_exit_latency_ms": 1280,
+    "jobs_left_running_after_stop": 12,
+    "duplicate_side_effect_markers_observed": 9
+  },
+  "status_cli": {
+    "p95_ms": 920,
+    "rows_scanned_per_call": 1024
+  }
+}

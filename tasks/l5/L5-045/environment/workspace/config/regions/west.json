@@ -1,0 +1,14 @@
+{
+  "service": {
+    "name": "billing-api-west"
+  },
+  "db": {
+    "host": "west.db.internal"
+  },
+  "features": {
+    "allowed_origins": [
+      "https://app.example.com",
+      "https://partner.example.com"
+    ]
+  }
+}

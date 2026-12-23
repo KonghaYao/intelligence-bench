@@ -1,0 +1,27 @@
+[
+  {
+    "name": "team_count",
+    "sql": "SELECT COUNT(*) FROM teams",
+    "expect": 1
+  },
+  {
+    "name": "user_count",
+    "sql": "SELECT COUNT(*) FROM users",
+    "expect": 2
+  },
+  {
+    "name": "order_total",
+    "sql": "SELECT SUM(amount) FROM orders",
+    "expect": 125.5000005
+  },
+  {
+    "name": "joined_order_count",
+    "sql": "SELECT COUNT(*) FROM orders o JOIN users u ON o.user_id = u.id WHERE u.team_id = 1",
+    "expect": 2
+  },
+  {
+    "name": "audit_payload_length",
+    "sql": "SELECT length(payload) FROM audit WHERE id = 1",
+    "expect": 3
+  }
+]

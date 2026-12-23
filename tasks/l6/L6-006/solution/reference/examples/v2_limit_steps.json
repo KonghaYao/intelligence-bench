@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "rule_version": "limit-steps",
+  "limits": {"max_steps": 2, "max_depth": 20, "max_output_size": 100},
+  "modules": [
+    {
+      "name": "steps",
+      "imports": [],
+      "exports": ["step_limit"],
+      "rules": [
+        {
+          "id": "step_limit",
+          "priority": 1,
+          "when": {
+            "op": "ge",
+            "args": [
+              {"op": "field", "args": ["age"]},
+              {"op": "const", "args": [18]}
+            ]
+          },
+          "then": {"decision": "allow"}
+        }
+      ]
+    }
+  ]
+}

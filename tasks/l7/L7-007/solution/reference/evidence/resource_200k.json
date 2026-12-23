@@ -1,0 +1,27 @@
+{
+  "description": "200k-row CSV export resource measurement on 2-CPU environment using tools/generate_sample_db.py",
+  "policy": {
+    "target_rows": 200000,
+    "max_rss_mib": 256,
+    "max_seconds": 60,
+    "format": "csv",
+    "profile": "analytics_export"
+  },
+  "generator_command": "python3 tools/generate_sample_db.py --out /tmp/bench_200k.db --rows 200000 --seed 42",
+  "dataset": {"rows": 200000, "payload_chars": 300, "sqlite_size_bytes": 168800256},
+  "before": {
+    "peak_rss_mib": 717.5,
+    "elapsed_seconds": 26.073,
+    "row_count": 200000,
+    "output_bytes": 148688984,
+    "passes_policy": false
+  },
+  "after": {
+    "peak_rss_mib": 20.0,
+    "elapsed_seconds": 10.676,
+    "row_count": 200000,
+    "output_bytes": 138000107,
+    "passes_policy": true
+  },
+  "measurement_method": "subprocess.run in a fresh Python helper; resource.getrusage(RUSAGE_CHILDREN).ru_maxrss converted from KiB to MiB; wall elapsed via time.monotonic"
+}

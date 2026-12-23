@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+id = "L5-027"
+level = "L5"
+capabilities = ["L5.3"]
+task_form = "编程项目"
+answer_format = "project"
+domain = "模型服务平台"
+title = "多模型推理请求路由网关"
+source_type = "original"
+workspace_path = "/workspace/model-gateway"
+status = "formal"
+solution_available = true
+baseline_expected_fail = true
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

@@ -1,0 +1,18 @@
+{
+  "db_path": "var/notifyrelay.sqlite3",
+  "spool_dir": "samples/spool",
+  "log_file": "var/notifyrelay.log",
+  "audit_file": "var/audit.jsonl",
+  "log_level": "INFO",
+  "transport": {
+    "kind": "file",
+    "plugin": "",
+    "outbox_path": "var/outbox.jsonl",
+    "endpoint": "local-file",
+    "token": "",
+    "timeout_seconds": 2.0,
+    "max_attempts": 5,
+    "backoff_base_seconds": 0.2,
+    "backoff_max_seconds": 2.0
+  }
+}

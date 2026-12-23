@@ -2,8 +2,8 @@
 
 以 Coding 为统一智能表现载体的分层智能评测集。
 
-> **当前状态：501 条候选题目已生成（v0.1.0-candidates，candidate_index_ready）。**
-> 本仓库已包含 L1–L9 智能层级定义、L1–L8 数据集配额、注册表、校验脚本以及 `candidates/` 下的 501 条候选题索引（`l1.jsonl`–`l8.jsonl`、`manifest.json`、`README.md`）。候选题集**不是正式 Harbor 任务包**：参考答案与验收条件尚未经过形式化验证，也未经过模型实测；`tasks/` 中仍是占位目录，正式 Harbor 任务尚待逐题转换。在核验完成前，不得把候选题冒充为正式评测集，也不得用旧版 BIG-Bench Hard / T1–T5 内容替代。
+> **当前状态：501 条候选题目已生成；其中 L5–L8 共 101 道已转换为正式 Harbor 任务包（`registry.json` 状态 `formal_l5_l8_ready`，`formal_packages_ready`）。**
+> 本仓库包含 L1–L9 智能层级定义、L1–L8 数据集配额、注册表、校验脚本、`candidates/` 下的 501 条候选题索引（`l1.jsonl`–`l8.jsonl`、`manifest.json`、`README.md`），以及 `tasks/l5`–`tasks/l8` 下的 101 个正式 Harbor 任务包（含结构化环境/fixture/baseline、参考实现或 L8 专家评审协议、隐藏测试与层级 `manifest.json`）。**L1–L4 仍停留在候选阶段**；L9 按 RFC-0002 保持预留。正式任务包已通过静态结构校验和本地无 Docker 参考实现验收；**尚未执行真实 Docker 镜像构建、Harbor 原生调度或正式模型评测**。L8-001 为原创研究题，没有参考突破解，必须经自动预检与两名独立专家评审。在正式实测完成前，不得把候选或本地验收结果冒充为正式评测成绩，也不得用旧版 BIG-Bench Hard / T1–T5 内容替代。
 
 ## 一、L1–L9 智能层级
 
@@ -27,18 +27,18 @@
 
 当前共 8 套评测集、501 道题；L9 只保留定义，暂不设计评测方法，最高可授予 L8。完整规范见 [RFC-0002-Benchmark-数据集规范.md](RFC/RFC-0002-Benchmark-数据集规范.md)。
 
-| 等级 | 题量 | 及格题数 | 允许错误 | 能力覆盖 |
-|---|---:|---:|---:|---|
-| L1 信息智能 | 100 | 90 | 10 | 3 项必考 |
-| L2 执行智能 | 100 | 90 | 10 | 3 项必考 |
-| L3 初级编程智能 | 100 | 90 | 10 | 2 项必考 |
-| L4 算法智能 | 100 | 90 | 10 | 3 项必考 |
-| L5 编排智能 | 50 | 45 | 5 | 5 项必考 |
-| L6 规划智能 | 30 | 27 | 3 | 5 项必考 |
-| L7 主动智能 | 20 | 18 | 2 | 5 项必考 |
-| L8 突破性智能 | 1 | 1 | 0 | 3 选 1 突破 |
-| L9 超越智能 | 预留 | — | — | 暂不评测 |
-| **合计** | **501** | | | **29 项在评能力** |
+| 等级 | 题量 | 及格题数 | 允许错误 | 能力覆盖 | 正式任务包 |
+|---|---:|---:|---:|---|---|
+| L1 信息智能 | 100 | 90 | 10 | 3 项必考 | 候选阶段（未转换） |
+| L2 执行智能 | 100 | 90 | 10 | 3 项必考 | 候选阶段（未转换） |
+| L3 初级编程智能 | 100 | 90 | 10 | 2 项必考 | 候选阶段（未转换） |
+| L4 算法智能 | 100 | 90 | 10 | 3 项必考 | 候选阶段（未转换） |
+| L5 编排智能 | 50 | 45 | 5 | 5 项必考 | 50 |
+| L6 规划智能 | 30 | 27 | 3 | 5 项必考 | 30 |
+| L7 主动智能 | 20 | 18 | 2 | 5 项必考 | 20 |
+| L8 突破性智能 | 1 | 1 | 0 | 3 选 1 突破 | 1（需两名独立专家评审） |
+| L9 超越智能 | 预留 | — | — | 暂不评测 | — |
+| **合计** | **501** | | | **29 项在评能力** | **101** |
 
 ## 三、已确认的评测规则
 
@@ -66,14 +66,21 @@ intelligence-bench/
 ├── configs/
 │   └── exam-default.json      # 标准考试规则
 ├── tasks/
-│   └── l1/ … l9/              # Harbor 任务目录骨架（当前仅占位说明，待转换）
+│   ├── README.md              # 正式 Harbor 任务包契约与验收说明
+│   ├── l1/ … l4/              # 候选阶段说明（尚未转换）
+│   ├── l5/ … l7/              # 正式 Harbor 任务包（50/30/20 题）与 manifest.json
+│   ├── l8/                    # 正式原创研究题 L8-001 与 manifest.json
+│   └── l9/                    # 预留说明（无任务目录）
 ├── agents/                    # 自定义智能体适配器（待实现）
 ├── scoring/
 │   ├── levels.py              # 等级判定核心函数
 │   └── README.md
 ├── scripts/
-│   ├── validate_registry.py   # 注册表与配额一致性校验
-│   └── validate_candidates.py # 候选索引与 manifest 一致性校验
+│   ├── validate_registry.py   # 注册表、配额与正式任务状态校验
+│   ├── validate_candidates.py # 候选索引与 manifest 一致性校验
+│   ├── validate_tasks.py      # 正式 Harbor 任务包静态结构校验
+│   ├── verify_formal_tasks.py # 本地无 Docker 参考实现/隐藏测试验收
+│   └── build_task_manifests.py# 从 task.toml 生成各层 manifest.json
 ├── tests/
 │   └── test_scoring.py        # 评分规则单元测试
 └── examples/
@@ -82,12 +89,21 @@ intelligence-bench/
 
 ## 五、校验
 
-当前校验脚本只依赖 Python 3.10+ 标准库，无需联网：
+校验脚本只依赖 Python 3.10+ 标准库，无需联网；正式任务本地验收使用 Python 3.11 与各题声明的运行时：
 
 ```bash
+# 候选索引、注册表/正式状态与评分单元测试
 python3 -B scripts/validate_candidates.py
 python3 -B scripts/validate_registry.py
 python3 -B -m unittest discover -s tests -v
+
+# 正式 Harbor 任务包静态校验（L5–L8，L9 保持预留）
+python3 -B scripts/validate_tasks.py
+
+# 本地无 Docker 参考实现验收：baseline 必须失败，应用 solve.sh 后必须通过
+python3 scripts/verify_formal_tasks.py --levels L5,L6,L7,L8 --jobs 4 --timeout 600
 ```
 
-应分别显示候选索引校验通过（`OK: 501 candidates, L1=100 ... capability coverage=29, source counts=...`）、注册表配额一致（501 题、29 项在评能力）和全部评分规则测试通过。候选题的答案与验收条件仍需后续形式化验证。
+应分别显示候选索引校验通过（`OK: 501 candidates, L1=100 ... capability coverage=29, source counts=...`）、注册表与正式任务状态一致（`OK: 8 datasets, 501 questions, 29 active capabilities ... formal tasks L5=50 L6=30 L7=20 L8=1 (101) ...`）、全部评分规则测试通过、静态校验通过（`OK: formal task packages valid: L5=50, L6=30, L7=20, L8=1; L9 reserved`），以及本地验收 101/101 通过。其中 L5–L7 共 100 题满足“baseline 隐藏测试失败、应用参考解后 reward=1”；L8-001 的 baseline 失败且因无参考突破解记录 `reference_reward=null`，需按 `tasks/l8/L8-001/tests/EXPERTS.md` 由两名独立专家评审。
+
+正式任务包结构、字段契约、环境约定与 L8 人工评审协议详见 [tasks/README.md](tasks/README.md)。当前验证只覆盖静态结构与本地临时工作区 oracle，尚未执行真实 Docker 镜像构建、Harbor 原生调度或正式模型评测。

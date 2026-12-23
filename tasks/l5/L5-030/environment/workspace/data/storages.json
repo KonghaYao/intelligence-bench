@@ -1,0 +1,34 @@
+[
+  {
+    "id": "stor_eu_a",
+    "region": "eu",
+    "capacity_gb": 100,
+    "used_gb": 20,
+    "price_cents_per_gb": 1,
+    "online": true
+  },
+  {
+    "id": "stor_eu_small",
+    "region": "eu",
+    "capacity_gb": 10,
+    "used_gb": 8,
+    "price_cents_per_gb": 1,
+    "online": true
+  },
+  {
+    "id": "stor_us_a",
+    "region": "us",
+    "capacity_gb": 200,
+    "used_gb": 50,
+    "price_cents_per_gb": 1,
+    "online": true
+  },
+  {
+    "id": "stor_eu_off",
+    "region": "eu",
+    "capacity_gb": 500,
+    "used_gb": 0,
+    "price_cents_per_gb": 0,
+    "online": false
+  }
+]

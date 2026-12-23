@@ -1,0 +1,19 @@
+{
+  "active_segment": "segments/seg-v1-sample.s1",
+  "generation": 1,
+  "next_sequence": 6,
+  "quarantined": [],
+  "schema_version": 1,
+  "segments": [
+    {
+      "count": 5,
+      "format_version": 1,
+      "max_seq": 5,
+      "min_seq": 1,
+      "path": "segments/seg-v1-sample.s1",
+      "sealed": false,
+      "sha256": "c9f4192f7e1784f34aad40529c8acf6e59f0c0ed1a08500d5b2e0c8505905617",
+      "size": 133
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+batch_id,transaction_id,amount,fee,net_amount,currency,occurred_at,description
+B001,TX-001,10.00,0.30,9.70,USD,2025-01-05T10:00:00Z,matched payment
+B001,TX-002,20.00,0.60,19.40,USD,2025-01-06T11:00:00Z,amount mismatch
+B002,TX-003,30.00,0.90,29.10,USD,2025-01-07T12:00:00Z,only in settlement

@@ -1,0 +1,9 @@
+{
+  "budget_cents": 25,
+  "qa_budget_cents": 30,
+  "min_quality_score": 0.7,
+  "fairness_max_share": 0.5,
+  "qa_sample_rate": 0.5,
+  "qa_required_domains": ["medical"],
+  "qa_min_per_batch": 1
+}

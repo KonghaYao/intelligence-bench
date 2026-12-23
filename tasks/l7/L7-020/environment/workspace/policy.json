@@ -1,0 +1,11 @@
+{
+  "version": "v3",
+  "threshold_pct": 12.0,
+  "aggregate": "first_run",
+  "direction_aware": false,
+  "cost_weights": {
+    "false_positive": 3.0,
+    "false_negative": 4.0
+  },
+  "note": "v3 (2026-04-08): relaxed fixed threshold from 8% to 12% after repeated false-positive complaints; baseline gate still uses first duplicate run only"
+}

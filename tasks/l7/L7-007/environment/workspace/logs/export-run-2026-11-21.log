@@ -1,0 +1,5 @@
+2026-11-21T14:30:11Z INFO exporting row c-0000101 email=dave@example.test profile_json={"contact":{"email":"dave@example.test"},"group":"analytics"}
+2026-11-21T14:30:11Z INFO exporting row c-0000102 email=erin@example.test profile_json={"contact":{"email":"erin@example.test"},"group":"analytics"}
+2026-11-21T14:30:12Z INFO exporting row c-0000103 email=frank@example.test profile_json={"contact":{"email":"frank@example.test"},"group":"analytics"}
+2026-11-21T14:30:12Z INFO 15000 rows export in-memory peak estimate ~90 MiB (stale small-sample estimate; not 200k target)
+2026-11-21T14:30:13Z INFO export complete rows=3 sha256=demo-not-real-hash-2

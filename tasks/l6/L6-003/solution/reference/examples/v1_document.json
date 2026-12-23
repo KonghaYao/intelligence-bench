@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "doc_id": "v1-demo",
+  "operations": [
+    {
+      "format_version": 1,
+      "id": "legacy-op-1",
+      "type": "set_title",
+      "data": {"title": "Legacy Note"}
+    },
+    {
+      "format_version": 1,
+      "id": "legacy-op-2",
+      "type": "put_block",
+      "data": {"block_id": "b1", "text": "Hello"}
+    },
+    {
+      "format_version": 1,
+      "id": "legacy-op-3",
+      "type": "append_text",
+      "data": {"block_id": "b1", "text": " legacy"}
+    }
+  ]
+}

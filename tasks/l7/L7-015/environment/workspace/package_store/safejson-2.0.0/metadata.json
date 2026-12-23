@@ -1,0 +1,10 @@
+{
+  "fixed_advisories": [
+    "ADV-SJ-2025-001",
+    "ADV-SJ-2025-002"
+  ],
+  "module": "safejson.py",
+  "name": "safejson",
+  "sha256": "d82149b0b3a430d08895027f832d6c8f01ec903d1972140259529a98c808bc7e",
+  "version": "2.0.0"
+}

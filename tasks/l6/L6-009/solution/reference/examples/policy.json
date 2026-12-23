@@ -1,0 +1,6 @@
+{
+  "releases": ["R1", "R2"],
+  "max_groups_per_release": 1,
+  "release_loc_budget": 10000,
+  "strict_ordering": true
+}

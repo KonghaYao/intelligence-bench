@@ -1,0 +1,7 @@
+{
+  "fixed_advisories": [],
+  "module": "safejson.py",
+  "name": "safejson",
+  "sha256": "14750121c19192f4b65c64309aae6e78dea00bcf41f67c3a83ca1f01c63d6e83",
+  "version": "1.0.0"
+}

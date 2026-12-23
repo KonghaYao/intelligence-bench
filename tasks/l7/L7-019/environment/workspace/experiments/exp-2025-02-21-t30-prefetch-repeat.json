@@ -1,0 +1,24 @@
+{
+  "config": {
+    "max_entries": 0,
+    "prefetch": true,
+    "runs": 5,
+    "ttl_sec": 30,
+    "warmup": true
+  },
+  "date": "2025-02-21",
+  "error_rate": 0.0,
+  "hit_rate": 0.93,
+  "import_peak_memory_mb": 40.1,
+  "latency_ms": {
+    "p50": 0.52,
+    "p95": 0.88,
+    "p99": 1.25
+  },
+  "notes": "5 次平均 p50 较好，但 stale_reads 每次 5 条、RSS 比基线高约 14 MB，均值掩盖了 P99/陈旧读取/内存代价。",
+  "peak_memory_mb": 46.2,
+  "profile": "fixed-mix-v1",
+  "run_id": "exp-2025-02-21-t30-prefetch-repeat",
+  "stale_reads": 5,
+  "throughput_rps": 823.0
+}

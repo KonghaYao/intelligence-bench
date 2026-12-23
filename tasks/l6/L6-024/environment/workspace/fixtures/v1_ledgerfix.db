@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "now_ms": 2,
+  "events": [
+    {
+      "event_id": "e-order-1",
+      "kind": "order_created",
+      "order_id": "O1",
+      "occurred_at": 1,
+      "amount_cents": 1000
+    },
+    {
+      "event_id": "e-pay-1",
+      "kind": "payment_succeeded",
+      "order_id": "O1",
+      "occurred_at": 2,
+      "amount_cents": 1000,
+      "payment_id": "P1"
+    }
+  ],
+  "quarantine": [
+    {
+      "quarantine_id": "q::orders.jsonl::2::2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "source_file": "orders.jsonl",
+      "line_no": 2,
+      "digest": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "reason": "invalid_json",
+      "content_preview": "hello"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "act::O1::missing_payment::matched::1000::P1=1000",
+      "action_type": "case_status_change",
+      "order_id": "O1",
+      "before": "missing_payment",
+      "after": "matched",
+      "order_amount_cents": 1000,
+      "effective_payments": [["P1", 1000]]
+    }
+  ]
+}

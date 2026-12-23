@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "current_version": "1.0.0",
+  "lkg_version": "1.0.0",
+  "files": {
+    "config.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "quarantined_versions": [],
+  "failure_counts": {}
+}

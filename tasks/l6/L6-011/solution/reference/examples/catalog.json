@@ -1,0 +1,25 @@
+{
+  "tables": [
+    {
+      "name": "orders",
+      "columns": [
+        {"name": "id", "type": "int", "nullable": false},
+        {"name": "amount", "type": "int", "nullable": false},
+        {"name": "legacy_code", "type": "string", "nullable": true}
+      ],
+      "readers": ["bi"]
+    },
+    {
+      "name": "events",
+      "columns": [
+        {"name": "id", "type": "int", "nullable": false}
+      ],
+      "readers": ["bi"]
+    }
+  ],
+  "readers": {
+    "bi": {
+      "supported_types": ["int", "string"]
+    }
+  }
+}

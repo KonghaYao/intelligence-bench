@@ -1,0 +1,15 @@
+{
+  "name": "tag_processor",
+  "kind": "processor",
+  "version": "1.0.0",
+  "entry": "plugin.py",
+  "capabilities": [],
+  "config_schema": {
+    "type": "object",
+    "properties": {
+      "key": {"type": "string"},
+      "value": {"type": "string"},
+      "merge": {"type": "object"}
+    }
+  }
+}

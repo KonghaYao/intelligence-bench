@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "packages": {
+    "safejson": {
+      "latest": "2.0.0",
+      "versions": {
+        "1.0.0": "safejson-1.0.0",
+        "2.0.0": "safejson-2.0.0"
+      }
+    }
+  }
+}

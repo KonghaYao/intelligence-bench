@@ -1,0 +1,93 @@
+[
+  {
+    "id": "j_unit",
+    "tests": 6,
+    "required_labels": ["docker"],
+    "os": "linux",
+    "arch": null,
+    "gpu_required": false,
+    "cpu_slots": 2,
+    "mem_mb": 2048,
+    "work_minutes": 6,
+    "max_shards": 3,
+    "depends_on": []
+  },
+  {
+    "id": "j_arm",
+    "tests": 4,
+    "required_labels": ["docker", "arm"],
+    "os": "linux",
+    "arch": "arm64",
+    "gpu_required": true,
+    "cpu_slots": 2,
+    "mem_mb": 4096,
+    "work_minutes": 4,
+    "max_shards": 2,
+    "depends_on": ["j_unit"]
+  },
+  {
+    "id": "j_gpu",
+    "tests": 2,
+    "required_labels": ["linux"],
+    "os": "linux",
+    "arch": null,
+    "gpu_required": true,
+    "cpu_slots": 1,
+    "mem_mb": 1024,
+    "work_minutes": 2,
+    "max_shards": 1,
+    "depends_on": []
+  },
+  {
+    "id": "j_impossible",
+    "tests": 3,
+    "required_labels": ["windows"],
+    "os": "windows",
+    "arch": "x86_64",
+    "gpu_required": false,
+    "cpu_slots": 2,
+    "mem_mb": 1024,
+    "work_minutes": 3,
+    "max_shards": 1,
+    "depends_on": []
+  },
+  {
+    "id": "j_dep_failed",
+    "tests": 2,
+    "required_labels": ["docker"],
+    "os": "linux",
+    "arch": null,
+    "gpu_required": false,
+    "cpu_slots": 1,
+    "mem_mb": 1024,
+    "work_minutes": 2,
+    "max_shards": 1,
+    "depends_on": ["j_impossible"]
+  },
+  {
+    "id": "j_cycle_a",
+    "tests": 1,
+    "required_labels": ["docker"],
+    "os": "linux",
+    "arch": null,
+    "gpu_required": false,
+    "cpu_slots": 1,
+    "mem_mb": 512,
+    "work_minutes": 1,
+    "max_shards": 1,
+    "depends_on": ["j_cycle_b"]
+  },
+  {
+    "id": "j_cycle_b",
+    "tests": 1,
+    "required_labels": ["docker"],
+    "os": "linux",
+    "arch": null,
+    "gpu_required": false,
+    "cpu_slots": 1,
+    "mem_mb": 512,
+    "work_minutes": 1,
+    "max_shards": 1,
+    "depends_on": ["j_cycle_a"]
+  }
+]

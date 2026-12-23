@@ -1,0 +1,4 @@
+2026-11-18T09:12:03Z INFO exporting row c-0000001 email=alice@example.test profile_json={"contact":{"email":"alice@example.test","phone":"+15550100001"},"ssn":"000-00-0001"}
+2026-11-18T09:12:03Z INFO exporting row c-0000002 email=bob@example.test profile_json={"contact":{"email":"bob@example.test","phone":"+15550100002"},"ssn":"000-00-0002"}
+2026-11-18T09:12:04Z WARNING row c-0000003 failed validation: failed processing row: {'customer_id': 'c-0000003', 'email': 'carol@example.test', 'phone': '+15550100003'}
+2026-11-18T09:12:04Z INFO export complete rows=2 sha256=demo-not-real-hash

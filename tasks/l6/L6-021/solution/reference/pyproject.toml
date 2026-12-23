@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "segstore"
+version = "1.0.0"
+description = "Crash-safe local segmented key-value store"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["segstore"]

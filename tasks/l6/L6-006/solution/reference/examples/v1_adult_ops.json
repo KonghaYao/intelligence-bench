@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "rule_version": "2024.1",
+  "rules": [
+    {
+      "id": "adult_ops",
+      "priority": 10,
+      "when": {
+        "all": [
+          {"field": "age", "op": ">=", "value": 18},
+          {"field": "role", "op": "in", "value": ["admin", "ops"]}
+        ]
+      },
+      "then": {"decision": "allow"}
+    }
+  ]
+}

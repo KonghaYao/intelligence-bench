@@ -1,0 +1,17 @@
+--- a/checkout_service/routes.py
++++ b/checkout_service/routes.py
+@@ removed PAYMENTS_NEW_ROUTER branch
+-    if flags.enabled("PAYMENTS_NEW_ROUTER"):
+-        return {"route": "new_router", ...}
+-    return {"route": "fail_closed", ...}
++    return {"route": "new_router", ...}
+@@ removed WEBHOOK_V2_RETRY branch
+-    if flags.enabled("WEBHOOK_V2_RETRY"):
+-        return {"delivery": "retry", "attempts": 3, ...}
+-    return {"delivery": "single", "attempts": 1, ...}
++    return {"delivery": "single", "attempts": 1, ...}
+@@ removed LEGACY_REFUND_FLOW branch
+-    if flags.enabled("LEGACY_REFUND_FLOW"):
+-        return {"path": "legacy_batch_fallback", ...}
++    return {"path": "batch_unavailable", ...}
+@@ removed INVOICE_PDF_V2 / FRAUD_SCORE_STRICT / BULK_EXPORT_V2 branches

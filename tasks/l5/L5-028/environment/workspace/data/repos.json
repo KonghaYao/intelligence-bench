@@ -1,0 +1,14 @@
+[
+  {
+    "repo": "repo_api",
+    "allowed_tools": ["build", "test", "deploy", "migrate", "rollback", "snapshot"]
+  },
+  {
+    "repo": "repo_web",
+    "allowed_tools": ["build", "test", "deploy", "rollback"]
+  },
+  {
+    "repo": "repo_infra",
+    "allowed_tools": ["plan", "apply", "deploy", "rollback"]
+  }
+]

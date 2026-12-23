@@ -1,0 +1,35 @@
+{
+  "releases": ["1.9", "2.0", "2.1", "3.0"],
+  "min_deprecation_gap": 2,
+  "max_changes_per_release": 3,
+  "max_breaking_per_major": 2,
+  "changes": [
+    {
+      "symbol": "NewClient",
+      "action": "add",
+      "kind": "class"
+    },
+    {
+      "symbol": "LegacyClient",
+      "action": "deprecate",
+      "replacement": "NewClient"
+    },
+    {
+      "symbol": "Client.connect",
+      "action": "deprecate"
+    },
+    {
+      "symbol": "LegacyClient",
+      "action": "remove"
+    },
+    {
+      "symbol": "Client.oldConnect",
+      "action": "remove"
+    },
+    {
+      "symbol": "Client.connect",
+      "action": "signature_break",
+      "new_signature": "connect(timeout: int, retries: int = 3)"
+    }
+  ]
+}

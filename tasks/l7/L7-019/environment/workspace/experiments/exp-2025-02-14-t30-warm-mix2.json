@@ -1,0 +1,24 @@
+{
+  "config": {
+    "max_entries": 0,
+    "prefetch": true,
+    "runs": 2,
+    "ttl_sec": 30,
+    "warmup": true
+  },
+  "date": "2025-02-14",
+  "error_rate": 0.0005,
+  "hit_rate": 0.94,
+  "import_peak_memory_mb": 39.2,
+  "latency_ms": {
+    "p50": 0.5,
+    "p95": 0.85,
+    "p99": 1.2
+  },
+  "notes": "profile 改为 fixed-mix-v2，热 SKU 占比更高，与固定 profile 不可直接比较。",
+  "peak_memory_mb": 45.0,
+  "profile": "fixed-mix-v2",
+  "run_id": "exp-2025-02-14-t30-warm-mix2",
+  "stale_reads": 4,
+  "throughput_rps": 812.0
+}

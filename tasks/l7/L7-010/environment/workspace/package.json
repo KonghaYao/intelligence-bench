@@ -1,0 +1,17 @@
+{
+  "name": "atlas-press",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Offline static documentation site builder",
+  "bin": {
+    "atlas-press": "bin/atlas-press.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node bin/atlas-press.js build",
+    "bench": "node scripts/bench.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

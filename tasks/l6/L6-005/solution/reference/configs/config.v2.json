@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "plugins_dir": "plugins",
+  "queue": {"max_messages": 1000},
+  "source": {
+    "plugin": "file_source",
+    "config": {"path": "data/input.jsonl"}
+  },
+  "decoders": [],
+  "processors": [
+    {"plugin": "tag_processor", "config": {"key": "stage", "value": "v2"}}
+  ],
+  "exporters": [
+    {"plugin": "file_exporter", "config": {"path": "out.jsonl"}}
+  ]
+}

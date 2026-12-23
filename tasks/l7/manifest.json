@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "intelligence-bench",
+  "level": "L7",
+  "status": "formal",
+  "total": 20,
+  "tasks": [
+    {
+      "id": "L7-001",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "日志归档器的自主故障发掘与修复",
+      "path": "tasks/l7/L7-001",
+      "status": "formal"
+    },
+    {
+      "id": "L7-002",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "静态文档构建器的增量构建排查与改进",
+      "path": "tasks/l7/L7-002",
+      "status": "formal"
+    },
+    {
+      "id": "L7-003",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "队列面板服务的并发与故障行为排查",
+      "path": "tasks/l7/L7-003",
+      "status": "formal"
+    },
+    {
+      "id": "L7-004",
+      "capabilities": [
+        "L7.1"
+      ],
+      "title": "SQLite 迁移工具的原子性与一致性改进",
+      "path": "tasks/l7/L7-004",
+      "status": "formal"
+    },
+    {
+      "id": "L7-005",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "通知投递服务的发布前取舍",
+      "path": "tasks/l7/L7-005",
+      "status": "formal"
+    },
+    {
+      "id": "L7-006",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "本地检索服务的性能、权限与新鲜度权衡",
+      "path": "tasks/l7/L7-006",
+      "status": "formal"
+    },
+    {
+      "id": "L7-007",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "敏感数据导出管线的合规与性能评估",
+      "path": "tasks/l7/L7-007",
+      "status": "formal"
+    },
+    {
+      "id": "L7-008",
+      "capabilities": [
+        "L7.2"
+      ],
+      "title": "固件灰度发布编排器的风险优先级评估",
+      "path": "tasks/l7/L7-008",
+      "status": "formal"
+    },
+    {
+      "id": "L7-009",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "批处理中继守护进程的自主运维",
+      "path": "tasks/l7/L7-009",
+      "status": "formal"
+    },
+    {
+      "id": "L7-010",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "静态文档构建流水线的发布治理",
+      "path": "tasks/l7/L7-010",
+      "status": "formal"
+    },
+    {
+      "id": "L7-011",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "边缘遥测聚合服务的自主治理",
+      "path": "tasks/l7/L7-011",
+      "status": "formal"
+    },
+    {
+      "id": "L7-012",
+      "capabilities": [
+        "L7.3"
+      ],
+      "title": "财务对账工具链的自主交付",
+      "path": "tasks/l7/L7-012",
+      "status": "formal"
+    },
+    {
+      "id": "L7-013",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "缓存优化的收益复核与验证",
+      "path": "tasks/l7/L7-013",
+      "status": "formal"
+    },
+    {
+      "id": "L7-014",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "对账导入去重收益复核",
+      "path": "tasks/l7/L7-014",
+      "status": "formal"
+    },
+    {
+      "id": "L7-015",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "依赖升级的实效验证",
+      "path": "tasks/l7/L7-015",
+      "status": "formal"
+    },
+    {
+      "id": "L7-016",
+      "capabilities": [
+        "L7.4"
+      ],
+      "title": "开关清理的安全收益验证",
+      "path": "tasks/l7/L7-016",
+      "status": "formal"
+    },
+    {
+      "id": "L7-017",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "CI 调度器对历史调整的复盘与再规划",
+      "path": "tasks/l7/L7-017",
+      "status": "formal"
+    },
+    {
+      "id": "L7-018",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "夜间同步作业依据历史窗口调整节流策略",
+      "path": "tasks/l7/L7-018",
+      "status": "formal"
+    },
+    {
+      "id": "L7-019",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "目录查询缓存调优的历史证据复核与续作",
+      "path": "tasks/l7/L7-019",
+      "status": "formal"
+    },
+    {
+      "id": "L7-020",
+      "capabilities": [
+        "L7.5"
+      ],
+      "title": "性能门禁在人工反馈后的再校准",
+      "path": "tasks/l7/L7-020",
+      "status": "formal"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "v3",
+  "max_concurrency": 16,
+  "batch_pages": 4,
+  "max_attempts": 6,
+  "backoff_ms": 300,
+  "honor_retry_after": false,
+  "retry_all_errors": true,
+  "backoff_strategy": "fixed",
+  "note": "v3 (2026-02-16): doubled concurrency to 16, raised attempts to 6, shortened fixed backoff to 300ms"
+}

@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-03-01T00:00:00+00:00",
+  "prices": [
+    {"tenant_id": "tenant-a", "sku": "sku-001", "price": 1099},
+    {"tenant_id": "tenant-a", "sku": "sku-002", "price": 1299},
+    {"tenant_id": "tenant-a", "sku": "sku-003", "price": 1499},
+    {"tenant_id": "tenant-a", "sku": "sku-004", "price": 1699},
+    {"tenant_id": "tenant-a", "sku": "sku-005", "price": 1899},
+    {"tenant_id": "tenant-a", "sku": "sku-006", "price": 2099},
+    {"tenant_id": "tenant-a", "sku": "sku-007", "price": 2299},
+    {"tenant_id": "tenant-a", "sku": "sku-008", "price": 2499},
+    {"tenant_id": "tenant-a", "sku": "sku-009", "price": 2699},
+    {"tenant_id": "tenant-a", "sku": "sku-010", "price": 2899},
+    {"tenant_id": "tenant-a", "sku": "sku-011", "price": 3099},
+    {"tenant_id": "tenant-a", "sku": "sku-012", "price": 3299},
+    {"tenant_id": "tenant-b", "sku": "sku-001", "price": 1199},
+    {"tenant_id": "tenant-b", "sku": "sku-002", "price": 1399},
+    {"tenant_id": "tenant-b", "sku": "sku-003", "price": 1599},
+    {"tenant_id": "tenant-b", "sku": "sku-004", "price": 1799},
+    {"tenant_id": "tenant-b", "sku": "sku-005", "price": 1999},
+    {"tenant_id": "tenant-b", "sku": "sku-006", "price": 2199},
+    {"tenant_id": "tenant-b", "sku": "sku-007", "price": 2399},
+    {"tenant_id": "tenant-b", "sku": "sku-008", "price": 2599},
+    {"tenant_id": "tenant-b", "sku": "sku-009", "price": 2799},
+    {"tenant_id": "tenant-b", "sku": "sku-010", "price": 2999},
+    {"tenant_id": "tenant-b", "sku": "sku-011", "price": 3199},
+    {"tenant_id": "tenant-b", "sku": "sku-012", "price": 3399}
+  ]
+}

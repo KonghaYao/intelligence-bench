@@ -1,0 +1,33 @@
+from typing import Any, List, Optional, Protocol
+
+
+class StoragePort(Protocol):
+    def create_document(self, doc_id: str, format_version: int = 2) -> bool:
+        ...
+
+    def document_exists(self, doc_id: str) -> bool:
+        ...
+
+    def get_format_version(self, doc_id: str) -> int:
+        ...
+
+    def set_format_version(self, doc_id: str, version: int) -> None:
+        ...
+
+    def read_log_bytes(self, doc_id: str) -> bytes:
+        ...
+
+    def append_log_bytes(self, doc_id: str, data: bytes) -> None:
+        ...
+
+    def replace_log_bytes(self, doc_id: str, data: bytes) -> None:
+        ...
+
+    def read_snapshot(self, doc_id: str) -> Optional[dict]:
+        ...
+
+    def write_snapshot(self, doc_id: str, snapshot: dict) -> None:
+        ...
+
+    def list_documents(self) -> List[str]:
+        ...

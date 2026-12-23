@@ -1,0 +1,14 @@
+{"date": "2025-02-08", "error_rate": 0.002, "hit_rate": 0.86, "p50_ms": 0.6, "p95_ms": 1.1, "p99_ms": 2.1, "peak_rss_mb": 33.0, "stale_reads": 9}
+{"date": "2025-02-09", "error_rate": 0.002, "hit_rate": 0.865, "p50_ms": 0.612, "p95_ms": 1.135, "p99_ms": 2.24, "peak_rss_mb": 34.35, "stale_reads": 10}
+{"date": "2025-02-10", "error_rate": 0.002, "hit_rate": 0.87, "p50_ms": 0.624, "p95_ms": 1.17, "p99_ms": 2.38, "peak_rss_mb": 35.7, "stale_reads": 11}
+{"date": "2025-02-11", "error_rate": 0.002, "hit_rate": 0.875, "p50_ms": 0.636, "p95_ms": 1.205, "p99_ms": 2.52, "peak_rss_mb": 37.05, "stale_reads": 12}
+{"date": "2025-02-12", "error_rate": 0.002, "hit_rate": 0.88, "p50_ms": 0.648, "p95_ms": 1.24, "p99_ms": 2.66, "peak_rss_mb": 38.4, "stale_reads": 13}
+{"date": "2025-02-13", "error_rate": 0.002, "hit_rate": 0.885, "p50_ms": 0.66, "p95_ms": 1.275, "p99_ms": 2.8, "peak_rss_mb": 39.75, "stale_reads": 14}
+{"date": "2025-02-14", "error_rate": 0.002, "hit_rate": 0.89, "p50_ms": 0.672, "p95_ms": 1.31, "p99_ms": 2.94, "peak_rss_mb": 41.1, "stale_reads": 15}
+{"date": "2025-02-15", "error_rate": 0.002, "hit_rate": 0.895, "p50_ms": 0.684, "p95_ms": 1.345, "p99_ms": 3.08, "peak_rss_mb": 42.45, "stale_reads": 16}
+{"date": "2025-02-16", "error_rate": 0.002, "hit_rate": 0.9, "p50_ms": 0.696, "p95_ms": 1.38, "p99_ms": 3.22, "peak_rss_mb": 43.8, "stale_reads": 17}
+{"date": "2025-02-17", "error_rate": 0.002, "hit_rate": 0.9, "p50_ms": 0.708, "p95_ms": 1.415, "p99_ms": 3.36, "peak_rss_mb": 45.15, "stale_reads": 18}
+{"date": "2025-02-18", "error_rate": 0.002, "hit_rate": 0.9, "p50_ms": 0.72, "p95_ms": 1.45, "p99_ms": 3.5, "peak_rss_mb": 46.5, "stale_reads": 19}
+{"date": "2025-02-19", "error_rate": 0.002, "hit_rate": 0.9, "p50_ms": 0.732, "p95_ms": 1.485, "p99_ms": 3.64, "peak_rss_mb": 47.85, "stale_reads": 20}
+{"date": "2025-02-20", "error_rate": 0.002, "hit_rate": 0.9, "p50_ms": 0.744, "p95_ms": 1.52, "p99_ms": 3.78, "peak_rss_mb": 49.2, "stale_reads": 21}
+{"date": "2025-02-21", "error_rate": 0.002, "hit_rate": 0.9, "p50_ms": 0.756, "p95_ms": 1.555, "p99_ms": 3.92, "peak_rss_mb": 50.55, "stale_reads": 22}

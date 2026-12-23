@@ -1,0 +1,12 @@
+{
+  "profiles_dir": "profiles",
+  "policy_version": "1.0",
+  "default_retention_days": 30,
+  "log_level": "INFO",
+  "chunk_size": 1000,
+  "resource_limits": {
+    "max_rss_mib": 256,
+    "max_seconds": 60,
+    "target_rows": 200000
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "inkpress",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Offline static documentation builder",
+  "type": "module",
+  "bin": {
+    "inkpress": "bin/inkpress.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

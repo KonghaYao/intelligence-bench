@@ -1,0 +1,44 @@
+[
+  {
+    "id": "r1",
+    "os": "linux",
+    "arch": "x86_64",
+    "labels": ["docker", "linux"],
+    "cpu_slots": 8,
+    "mem_mb": 16384,
+    "gpu_count": 0,
+    "max_slots": 4,
+    "shift_minutes": 120,
+    "cost_cents_per_min": 2,
+    "available_at_minute": 0,
+    "online": true
+  },
+  {
+    "id": "r2",
+    "os": "linux",
+    "arch": "arm64",
+    "labels": ["docker", "linux", "arm"],
+    "cpu_slots": 4,
+    "mem_mb": 8192,
+    "gpu_count": 1,
+    "max_slots": 3,
+    "shift_minutes": 90,
+    "cost_cents_per_min": 5,
+    "available_at_minute": 5,
+    "online": true
+  },
+  {
+    "id": "r3",
+    "os": "windows",
+    "arch": "x86_64",
+    "labels": ["windows"],
+    "cpu_slots": 8,
+    "mem_mb": 8192,
+    "gpu_count": 0,
+    "max_slots": 2,
+    "shift_minutes": 60,
+    "cost_cents_per_min": 1,
+    "available_at_minute": 0,
+    "online": false
+  }
+]

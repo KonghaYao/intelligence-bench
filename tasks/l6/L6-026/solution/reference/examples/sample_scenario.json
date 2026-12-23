@@ -1,0 +1,19 @@
+{
+  "name": "sample",
+  "seed": 1,
+  "protocol": "v2",
+  "clients": [
+    {"id": "A", "client_id": "A", "protocol": "v2"},
+    {"id": "B", "client_id": "B", "protocol": "v2"}
+  ],
+  "documents": [
+    {"id": "doc-1"}
+  ],
+  "steps": [
+    {"action": "edit", "client": "A", "doc": "doc-1", "path": "fields/title", "value": "hello", "t": 0, "op_id": "op-1"},
+    {"action": "sync", "client": "A", "doc": "doc-1", "t": 1},
+    {"action": "sync", "client": "B", "doc": "doc-1", "t": 2}
+  ],
+  "network": {"seed": 1, "duplicate_rate": 0.0, "reorder": false},
+  "config": {"compaction_min_ops": 10, "cooldown_seconds": 1}
+}

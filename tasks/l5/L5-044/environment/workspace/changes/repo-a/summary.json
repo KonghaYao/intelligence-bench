@@ -1,0 +1,29 @@
+{
+  "repo": "repo-a",
+  "base_commit": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+  "target_commit": "d4e5f60718293a4b5c6d7e8f9012345678901234",
+  "files": [
+    {
+      "path": "a/one.py",
+      "added": 3,
+      "removed": 0,
+      "patch_file": "patches/one.patch"
+    },
+    {
+      "path": "shared/z.txt",
+      "added": 2,
+      "removed": 1,
+      "patch_file": "patches/z.patch"
+    }
+  ],
+  "checks": [
+    {
+      "name": "lint",
+      "status": "passed"
+    },
+    {
+      "name": "tests",
+      "status": "passed"
+    }
+  ]
+}

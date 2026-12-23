@@ -1,0 +1,67 @@
+[
+  {
+    "id": "node_eu_a",
+    "region": "eu",
+    "supported_codecs": ["h264", "hevc"],
+    "max_resolution": "4k",
+    "gpu_count": 1,
+    "cpu_cores": 16,
+    "bandwidth_mbps": 500,
+    "speed_factor": 2.0,
+    "max_concurrent_jobs": 2,
+    "price_cents_per_min": 5,
+    "online": true
+  },
+  {
+    "id": "node_eu_b",
+    "region": "eu",
+    "supported_codecs": ["h264"],
+    "max_resolution": "1080p",
+    "gpu_count": 0,
+    "cpu_cores": 8,
+    "bandwidth_mbps": 200,
+    "speed_factor": 1.0,
+    "max_concurrent_jobs": 1,
+    "price_cents_per_min": 2,
+    "online": true
+  },
+  {
+    "id": "node_eu_off",
+    "region": "eu",
+    "supported_codecs": ["h264", "hevc"],
+    "max_resolution": "4k",
+    "gpu_count": 2,
+    "cpu_cores": 32,
+    "bandwidth_mbps": 1000,
+    "speed_factor": 4.0,
+    "max_concurrent_jobs": 4,
+    "price_cents_per_min": 1,
+    "online": false
+  },
+  {
+    "id": "node_us_a",
+    "region": "us",
+    "supported_codecs": ["h264", "vp9"],
+    "max_resolution": "1080p",
+    "gpu_count": 0,
+    "cpu_cores": 8,
+    "bandwidth_mbps": 300,
+    "speed_factor": 1.5,
+    "max_concurrent_jobs": 2,
+    "price_cents_per_min": 3,
+    "online": true
+  },
+  {
+    "id": "node_us_gpu",
+    "region": "us",
+    "supported_codecs": ["hevc", "av1"],
+    "max_resolution": "4k",
+    "gpu_count": 1,
+    "cpu_cores": 16,
+    "bandwidth_mbps": 600,
+    "speed_factor": 2.5,
+    "max_concurrent_jobs": 1,
+    "price_cents_per_min": 7,
+    "online": true
+  }
+]

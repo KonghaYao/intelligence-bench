@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+id = "L6-029"
+level = "L6"
+capabilities = ["L6.5"]
+task_form = "长期编程项目"
+answer_format = "project"
+domain = "特征平台与实时计算"
+title = "特征计算平台的热温冷分层与在线版本演进"
+source_type = "original"
+workspace_path = "/workspace"
+status = "formal"
+solution_available = true
+baseline_expected_fail = true
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

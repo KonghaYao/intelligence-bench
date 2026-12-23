@@ -1,0 +1,1 @@
+{"audit_missing_fields_events": 5, "avg_advance_ms": 17, "date": "2026-11-05", "devices_simulated": 100, "duplicate_receipts_seen": 1, "max_batch_failure_rate": 0.3, "premature_completed_events": 1, "trial_rollouts": 5}

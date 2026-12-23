@@ -1,9 +1,24 @@
 {
   "schema_version": "1.0",
   "benchmark": "intelligence-bench",
-  "registry_version": "v0.1.0-candidates",
-  "status": "candidate_index_ready",
+  "registry_version": "v0.1.1-formal-l5-l8",
+  "status": "formal_l5_l8_ready",
   "candidate_index": "candidates/manifest.json",
+  "formal_tasks": {
+    "spec": "tasks/README.md",
+    "validator": "scripts/validate_tasks.py",
+    "local_verifier": "scripts/verify_formal_tasks.py",
+    "levels": ["L5", "L6", "L7", "L8"],
+    "total": 101,
+    "manifests": {
+      "L5": "tasks/l5/manifest.json",
+      "L6": "tasks/l6/manifest.json",
+      "L7": "tasks/l7/manifest.json",
+      "L8": "tasks/l8/manifest.json"
+    },
+    "status": "formal_packages_ready",
+    "notes": "L5–L8 共 101 道题已转换为 Harbor 正式任务包；L1–L4 仍停留在候选阶段；L8-001 无参考突破解，需自动预检与两名独立专家评审；L9 保持预留。"
+  },
   "rules": {
     "single_attempt": true,
     "retake_allowed": false,
@@ -79,7 +94,9 @@
       "capabilities": ["L5.1", "L5.2", "L5.3", "L5.4", "L5.5"],
       "required_capabilities": ["L5.1", "L5.2", "L5.3", "L5.4", "L5.5"],
       "substitutable_groups": [],
-      "status": "candidates_ready"
+      "formal_manifest": "tasks/l5/manifest.json",
+      "formal_status": "formal",
+      "status": "formal_ready"
     },
     {
       "id": "intelligence-l6",
@@ -92,7 +109,9 @@
       "capabilities": ["L6.1", "L6.2", "L6.3", "L6.4", "L6.5"],
       "required_capabilities": ["L6.1", "L6.2", "L6.3", "L6.4", "L6.5"],
       "substitutable_groups": [],
-      "status": "candidates_ready"
+      "formal_manifest": "tasks/l6/manifest.json",
+      "formal_status": "formal",
+      "status": "formal_ready"
     },
     {
       "id": "intelligence-l7",
@@ -105,7 +124,9 @@
       "capabilities": ["L7.1", "L7.2", "L7.3", "L7.4", "L7.5"],
       "required_capabilities": ["L7.1", "L7.2", "L7.3", "L7.4", "L7.5"],
       "substitutable_groups": [],
-      "status": "candidates_ready"
+      "formal_manifest": "tasks/l7/manifest.json",
+      "formal_status": "formal",
+      "status": "formal_ready"
     },
     {
       "id": "intelligence-l8",
@@ -118,7 +139,9 @@
       "capabilities": ["L8.1", "L8.2", "L8.3"],
       "required_capabilities": [],
       "substitutable_groups": [["L8.1", "L8.2", "L8.3"]],
-      "status": "candidates_ready"
+      "formal_manifest": "tasks/l8/manifest.json",
+      "formal_status": "formal",
+      "status": "formal_ready"
     }
   ],
   "reserved": [

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "plugins_dir": "plugins",
+  "queue_limit": 1000,
+  "source": {
+    "type": "file_source",
+    "config": {"path": "data/input.jsonl"}
+  },
+  "processors": [
+    {"type": "passthrough_processor", "config": {}}
+  ],
+  "exporter": {
+    "type": "file_exporter",
+    "config": {"path": "out.jsonl"}
+  }
+}

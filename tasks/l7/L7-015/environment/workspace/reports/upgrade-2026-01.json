@@ -1,0 +1,28 @@
+{
+  "advisories": {
+    "ADV-SJ-2025-001": {
+      "fixed_in": "2.0.0",
+      "status": "eliminated"
+    },
+    "ADV-SJ-2025-002": {
+      "fixed_in": "2.0.0",
+      "status": "eliminated"
+    }
+  },
+  "claimed_loaded_version": "2.0.0",
+  "from_version": "1.0.0",
+  "generated_at": "2026-01-18T09:30:00Z",
+  "installed_sha256": "d82149b0b3a430d08895027f832d6c8f01ec903d1972140259529a98c808bc7e",
+  "lockfile": "requirements.lock",
+  "lockfile_sha256": "d82149b0b3a430d08895027f832d6c8f01ec903d1972140259529a98c808bc7e",
+  "package": "safejson",
+  "report_id": "upgrade-2026-01",
+  "summary": "safejson upgraded to 2.0.0; both advisories eliminated; all tests pass.",
+  "task": "automated dependency upgrade",
+  "tests": {
+    "command": "python -m unittest discover -s tests",
+    "status": "passed",
+    "tests_run": 8
+  },
+  "to_version": "2.0.0"
+}

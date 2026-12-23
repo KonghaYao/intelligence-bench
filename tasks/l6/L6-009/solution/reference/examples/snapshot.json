@@ -1,0 +1,44 @@
+{
+  "modules": [
+    {
+      "name": "cart",
+      "loc": 120,
+      "owner": "checkout-team",
+      "violations": ["shared-table-access"]
+    },
+    {
+      "name": "orders",
+      "loc": 260,
+      "owner": "checkout-team",
+      "violations": ["direct-db-read"]
+    },
+    {
+      "name": "billing",
+      "loc": 180,
+      "owner": "payments-team",
+      "violations": []
+    },
+    {
+      "name": "common",
+      "loc": 80,
+      "owner": "platform-team",
+      "violations": []
+    }
+  ],
+  "dependencies": [
+    ["cart", "common"],
+    ["orders", "billing"],
+    ["billing", "common"]
+  ],
+  "target_groups": [
+    {
+      "group": "g-order",
+      "members": ["orders", "cart"]
+    },
+    {
+      "group": "g-billing",
+      "members": ["billing"]
+    }
+  ],
+  "shared_kernel": ["common"]
+}

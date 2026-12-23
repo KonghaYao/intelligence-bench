@@ -1,0 +1,9 @@
+diff --git a/shared/z.txt b/shared/z.txt
+index 1a2b3c4..5d6e7f8 100644
+--- a/shared/z.txt
++++ b/shared/z.txt
+@@ -1,2 +1,3 @@
+ line one
+-line two
++line two updated
++line three

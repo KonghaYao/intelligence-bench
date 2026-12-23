@@ -1,0 +1,7 @@
+{
+  "tenants": {
+    "tenant_alpha": {"budget_cents": 5000, "rpm_limit": 100},
+    "tenant_beta": {"budget_cents": 50, "rpm_limit": 20},
+    "tenant_tiny": {"budget_cents": 1, "rpm_limit": 5}
+  }
+}

@@ -33,6 +33,9 @@ EXPECTED_CAPABILITY_COUNTS: dict[str, int] = {
     "L9": 3,
 }
 
+FORMAL_LEVELS = ("L5", "L6", "L7", "L8")
+CANDIDATE_ONLY_LEVELS = ("L1", "L2", "L3", "L4")
+
 
 def require(condition: bool, message: str) -> None:
     if not condition:
@@ -44,8 +47,11 @@ def main() -> int:
     require(registry_path.is_file(), "registry.json is missing")
     registry = json.loads(registry_path.read_text(encoding="utf-8"))
 
-    require(registry.get("registry_version") == "v0.1.0-candidates", "registry_version must be v0.1.0-candidates")
-    require(registry.get("status") == "candidate_index_ready", "status must be candidate_index_ready")
+    require(
+        registry.get("registry_version") == "v0.1.1-formal-l5-l8",
+        "registry_version must be v0.1.1-formal-l5-l8",
+    )
+    require(registry.get("status") == "formal_l5_l8_ready", "status must be formal_l5_l8_ready")
     require(
         registry.get("candidate_index") == "candidates/manifest.json",
         "candidate_index must be candidates/manifest.json",
@@ -100,7 +106,17 @@ def main() -> int:
         require(ds.get("pass_count") == pass_count, f"{level} pass_count must be {pass_count}")
         require(ds.get("allowed_errors") == allowed_errors, f"{level} allowed_errors must be {allowed_errors}")
         require((9 * count + 9) // 10 == pass_count, f"{level} pass_count is not ceil(90% of count)")
-        require(ds.get("status") == "candidates_ready", f"{level} status must be candidates_ready")
+        expected_status = "formal_ready" if level in FORMAL_LEVELS else "candidates_ready"
+        require(ds.get("status") == expected_status, f"{level} status must be {expected_status}")
+        if level in FORMAL_LEVELS:
+            require(
+                ds.get("formal_manifest") == f"tasks/{level.lower()}/manifest.json",
+                f"{level} formal_manifest must be tasks/{level.lower()}/manifest.json",
+            )
+            require(ds.get("formal_status") == "formal", f"{level} formal_status must be formal")
+        else:
+            require("formal_manifest" not in ds, f"{level} must not declare formal_manifest")
+            require("formal_status" not in ds, f"{level} must not declare formal_status")
 
         ds_caps = ds.get("capabilities", [])
         require(ds_caps == level_caps[level], f"{level} capabilities must match registry definitions")
@@ -133,13 +149,54 @@ def main() -> int:
     require(all_covered == set(cap_by_id), "not all capability definitions are assigned")
     require(len(active_caps) == 29, "active datasets must cover 29 capability slots")
 
+    formal = registry.get("formal_tasks", {})
+    require(formal.get("status") == "formal_packages_ready", "formal_tasks.status must be formal_packages_ready")
+    require(formal.get("spec") == "tasks/README.md", "formal_tasks.spec must be tasks/README.md")
+    require(formal.get("validator") == "scripts/validate_tasks.py", "formal_tasks.validator mismatch")
+    require(formal.get("local_verifier") == "scripts/verify_formal_tasks.py", "formal_tasks.local_verifier mismatch")
+    require(formal.get("levels") == list(FORMAL_LEVELS), "formal_tasks.levels must be L5..L8")
+    manifests = formal.get("manifests", {})
+    require(isinstance(manifests, dict), "formal_tasks.manifests must be an object")
+    formal_total = 0
+    for level in FORMAL_LEVELS:
+        rel = f"tasks/{level.lower()}/manifest.json"
+        require(manifests.get(level) == rel, f"formal_tasks.manifests.{level} must be {rel}")
+        manifest_path = ROOT / rel
+        require(manifest_path.is_file(), f"missing formal manifest {rel}")
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        require(manifest.get("level") == level, f"{rel}: level mismatch")
+        require(manifest.get("status") == "formal", f"{rel}: status must be formal")
+        tasks = manifest.get("tasks", [])
+        require(isinstance(tasks, list), f"{rel}: tasks must be a list")
+        expected_count = EXPECTED_QUOTAS[level][0]
+        require(manifest.get("total") == expected_count, f"{rel}: total must be {expected_count}")
+        require(len(tasks) == expected_count, f"{rel}: task count must be {expected_count}")
+        ids = [t.get("id") for t in tasks]
+        require(len(set(ids)) == len(ids), f"{rel}: duplicate task ids")
+        for tid in ids:
+            require(
+                isinstance(tid, str) and tid.startswith(f"{level}-"),
+                f"{rel}: invalid task id {tid!r}",
+            )
+            task_dir = ROOT / "tasks" / level.lower() / tid
+            require(task_dir.is_dir(), f"missing formal task directory {task_dir.relative_to(ROOT)}")
+        formal_total += expected_count
+    require(formal.get("total") == formal_total == 101, "formal_tasks.total must be 101")
+
     for i in range(1, 10):
         task_dir = ROOT / "tasks" / f"l{i}"
         require(task_dir.is_dir(), f"missing task skeleton directory {task_dir.relative_to(ROOT)}")
 
+    l9_dir = ROOT / "tasks/l9"
+    require(
+        not any(p.is_dir() for p in l9_dir.iterdir()),
+        "tasks/l9 reserved level must not contain task directories",
+    )
+    require(not (ROOT / "candidates/l9.jsonl").exists(), "candidates/l9.jsonl must not exist")
+
     print(
-        "OK: 8 datasets, 501 questions, 29 active capabilities, "
-        "32 capability definitions; highest awardable L8, L9 reserved"
+        "OK: 8 datasets, 501 questions, 29 active capabilities, 32 capability definitions; "
+        "formal tasks L5=50 L6=30 L7=20 L8=1 (101); highest awardable L8, L9 reserved"
     )
     return 0
 

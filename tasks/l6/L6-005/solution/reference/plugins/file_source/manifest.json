@@ -1,0 +1,14 @@
+{
+  "name": "file_source",
+  "kind": "source",
+  "version": "1.0.0",
+  "entry": "plugin.py",
+  "capabilities": ["read:file"],
+  "config_schema": {
+    "type": "object",
+    "required": ["path"],
+    "properties": {
+      "path": {"type": "string"}
+    }
+  }
+}

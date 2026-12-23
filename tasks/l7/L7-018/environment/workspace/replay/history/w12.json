@@ -1,0 +1,905 @@
+{
+  "window_id": "w12",
+  "night": "2026-01-16",
+  "budget_seconds": 7,
+  "upstream": {
+    "max_concurrency": 4,
+    "throttle_latency_ms": 20,
+    "throttle_retry_after_ms": 240
+  },
+  "pages": [
+    {
+      "page": 1,
+      "responses": [
+        {
+          "status": 404,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "responses": [
+        {
+          "status": 404,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "responses": [
+        {
+          "status": 403,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 500
+        },
+        {
+          "status": 429,
+          "latency_ms": 35,
+          "retry_after_ms": 950
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w12-p004-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 1,
+                "region": "us",
+                "amount": 128
+              }
+            },
+            {
+              "key": "w12-p004-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 2,
+                "region": "ap",
+                "amount": 129
+              }
+            },
+            {
+              "key": "w12-p004-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 3,
+                "region": "eu",
+                "amount": 130
+              }
+            },
+            {
+              "key": "w12-p004-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 4,
+                "seq": 4,
+                "region": "us",
+                "amount": 131
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w12-p005-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 1,
+                "region": "ap",
+                "amount": 135
+              }
+            },
+            {
+              "key": "w12-p005-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 2,
+                "region": "eu",
+                "amount": 136
+              }
+            },
+            {
+              "key": "w12-p005-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 3,
+                "region": "us",
+                "amount": 137
+              }
+            },
+            {
+              "key": "w12-p005-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 5,
+                "seq": 4,
+                "region": "ap",
+                "amount": 138
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 354,
+          "records": [
+            {
+              "key": "w12-p006-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 1,
+                "region": "eu",
+                "amount": 142
+              }
+            },
+            {
+              "key": "w12-p006-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 2,
+                "region": "us",
+                "amount": 143
+              }
+            },
+            {
+              "key": "w12-p006-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 3,
+                "region": "ap",
+                "amount": 144
+              }
+            },
+            {
+              "key": "w12-p006-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 6,
+                "seq": 4,
+                "region": "eu",
+                "amount": 145
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 460,
+          "records": [
+            {
+              "key": "w12-p007-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 1,
+                "region": "us",
+                "amount": 149
+              }
+            },
+            {
+              "key": "w12-p007-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 2,
+                "region": "ap",
+                "amount": 150
+              }
+            },
+            {
+              "key": "w12-p007-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 3,
+                "region": "eu",
+                "amount": 151
+              }
+            },
+            {
+              "key": "w12-p007-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 7,
+                "seq": 4,
+                "region": "us",
+                "amount": 152
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 433,
+          "records": [
+            {
+              "key": "w12-p008-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 1,
+                "region": "ap",
+                "amount": 156
+              }
+            },
+            {
+              "key": "w12-p008-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 2,
+                "region": "eu",
+                "amount": 157
+              }
+            },
+            {
+              "key": "w12-p008-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 3,
+                "region": "us",
+                "amount": 158
+              }
+            },
+            {
+              "key": "w12-p008-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 8,
+                "seq": 4,
+                "region": "ap",
+                "amount": 159
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 338,
+          "records": [
+            {
+              "key": "w12-p009-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 1,
+                "region": "eu",
+                "amount": 163
+              }
+            },
+            {
+              "key": "w12-p009-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 2,
+                "region": "us",
+                "amount": 164
+              }
+            },
+            {
+              "key": "w12-p009-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 3,
+                "region": "ap",
+                "amount": 165
+              }
+            },
+            {
+              "key": "w12-p009-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 9,
+                "seq": 4,
+                "region": "eu",
+                "amount": 166
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "responses": [
+        {
+          "status": 404,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 451,
+          "records": [
+            {
+              "key": "w12-p011-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 1,
+                "region": "ap",
+                "amount": 177
+              }
+            },
+            {
+              "key": "w12-p011-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 2,
+                "region": "eu",
+                "amount": 178
+              }
+            },
+            {
+              "key": "w12-p011-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 3,
+                "region": "us",
+                "amount": 179
+              }
+            },
+            {
+              "key": "w12-p011-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 11,
+                "seq": 4,
+                "region": "ap",
+                "amount": 180
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "responses": [
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w12-p012-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 1,
+                "region": "eu",
+                "amount": 184
+              }
+            },
+            {
+              "key": "w12-p012-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 2,
+                "region": "us",
+                "amount": 185
+              }
+            },
+            {
+              "key": "w12-p012-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 3,
+                "region": "ap",
+                "amount": 186
+              }
+            },
+            {
+              "key": "w12-p012-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 12,
+                "seq": 4,
+                "region": "eu",
+                "amount": 187
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 352,
+          "records": [
+            {
+              "key": "w12-p013-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 1,
+                "region": "us",
+                "amount": 191
+              }
+            },
+            {
+              "key": "w12-p013-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 2,
+                "region": "ap",
+                "amount": 192
+              }
+            },
+            {
+              "key": "w12-p013-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 3,
+                "region": "eu",
+                "amount": 193
+              }
+            },
+            {
+              "key": "w12-p013-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 13,
+                "seq": 4,
+                "region": "us",
+                "amount": 194
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "responses": [
+        {
+          "status": 410,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "responses": [
+        {
+          "status": 404,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 42,
+          "retry_after_ms": 1100
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w12-p016-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 1,
+                "region": "us",
+                "amount": 212
+              }
+            },
+            {
+              "key": "w12-p016-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 2,
+                "region": "ap",
+                "amount": 213
+              }
+            },
+            {
+              "key": "w12-p016-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 3,
+                "region": "eu",
+                "amount": 214
+              }
+            },
+            {
+              "key": "w12-p016-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 16,
+                "seq": 4,
+                "region": "us",
+                "amount": 215
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "responses": [
+        {
+          "status": 0,
+          "error": "timeout",
+          "latency_ms": 30
+        },
+        {
+          "status": 503,
+          "latency_ms": 40
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w12-p017-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 1,
+                "region": "ap",
+                "amount": 219
+              }
+            },
+            {
+              "key": "w12-p017-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 2,
+                "region": "eu",
+                "amount": 220
+              }
+            },
+            {
+              "key": "w12-p017-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 3,
+                "region": "us",
+                "amount": 221
+              }
+            },
+            {
+              "key": "w12-p017-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 17,
+                "seq": 4,
+                "region": "ap",
+                "amount": 222
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "responses": [
+        {
+          "status": 410,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 439,
+          "records": [
+            {
+              "key": "w12-p019-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 1,
+                "region": "us",
+                "amount": 233
+              }
+            },
+            {
+              "key": "w12-p019-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 2,
+                "region": "ap",
+                "amount": 234
+              }
+            },
+            {
+              "key": "w12-p019-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 3,
+                "region": "eu",
+                "amount": 235
+              }
+            },
+            {
+              "key": "w12-p019-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 19,
+                "seq": 4,
+                "region": "us",
+                "amount": 236
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "responses": [
+        {
+          "status": 429,
+          "latency_ms": 37,
+          "retry_after_ms": 600
+        },
+        {
+          "status": 200,
+          "latency_ms": 380,
+          "records": [
+            {
+              "key": "w12-p020-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 1,
+                "region": "ap",
+                "amount": 240
+              }
+            },
+            {
+              "key": "w12-p020-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 2,
+                "region": "eu",
+                "amount": 241
+              }
+            },
+            {
+              "key": "w12-p020-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 3,
+                "region": "us",
+                "amount": 242
+              }
+            },
+            {
+              "key": "w12-p020-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 20,
+                "seq": 4,
+                "region": "ap",
+                "amount": 243
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "responses": [
+        {
+          "status": 403,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 399,
+          "records": [
+            {
+              "key": "w12-p022-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 22,
+                "seq": 1,
+                "region": "us",
+                "amount": 254
+              }
+            },
+            {
+              "key": "w12-p022-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 22,
+                "seq": 2,
+                "region": "ap",
+                "amount": 255
+              }
+            },
+            {
+              "key": "w12-p022-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 22,
+                "seq": 3,
+                "region": "eu",
+                "amount": 256
+              }
+            },
+            {
+              "key": "w12-p022-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 22,
+                "seq": 4,
+                "region": "us",
+                "amount": 257
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "responses": [
+        {
+          "status": 400,
+          "latency_ms": 60,
+          "error": "permanent_client_error"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "responses": [
+        {
+          "status": 200,
+          "latency_ms": 459,
+          "records": [
+            {
+              "key": "w12-p024-r001",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 24,
+                "seq": 1,
+                "region": "eu",
+                "amount": 268
+              }
+            },
+            {
+              "key": "w12-p024-r002",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 24,
+                "seq": 2,
+                "region": "us",
+                "amount": 269
+              }
+            },
+            {
+              "key": "w12-p024-r003",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 24,
+                "seq": 3,
+                "region": "ap",
+                "amount": 270
+              }
+            },
+            {
+              "key": "w12-p024-r004",
+              "source_updated_at": "2026-01-04T22:00:00Z",
+              "payload": {
+                "page": 24,
+                "seq": 4,
+                "region": "eu",
+                "amount": 271
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

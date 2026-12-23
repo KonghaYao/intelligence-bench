@@ -1,0 +1,26 @@
+[
+  {
+    "id": "app_low",
+    "scopes": ["repo_api", "repo_web", "repo_infra"],
+    "can_approve": ["low", "medium"],
+    "on_call": true,
+    "max_pending": 3,
+    "current_pending": 1
+  },
+  {
+    "id": "app_backup",
+    "scopes": ["repo_api", "repo_web"],
+    "can_approve": ["medium", "high"],
+    "on_call": true,
+    "max_pending": 2,
+    "current_pending": 0
+  },
+  {
+    "id": "app_off",
+    "scopes": ["repo_api", "repo_web", "repo_infra"],
+    "can_approve": ["low", "medium", "high"],
+    "on_call": false,
+    "max_pending": 1,
+    "current_pending": 0
+  }
+]

@@ -1,0 +1,28 @@
+version = "1.0"
+
+[metadata]
+id = "L7-020"
+level = "L7"
+capabilities = ["L7.5"]
+task_form = "自主运行的软件项目"
+answer_format = "project"
+domain = "software-testing"
+title = "性能门禁在人工反馈后的再校准"
+source_type = "original"
+workspace_path = "/workspace/perfgate"
+status = "formal"
+solution_available = true
+baseline_expected_fail = true
+baseline_git = true
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

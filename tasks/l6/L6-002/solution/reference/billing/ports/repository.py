@@ -1,0 +1,39 @@
+"""Ports used by billing application services.
+
+Concrete SQLite persistence lives under adapters/ and must implement these
+interfaces; domain and service modules never import the adapter directly.
+"""
+
+from typing import Optional, Protocol, Sequence
+
+from ..domain.models import Rule, UsageEvent
+
+
+class RepositoryPort(Protocol):
+    def add_rule(self, tenant_id: str, rule: Rule) -> bool: ...
+
+    def list_rules(self, tenant_id: str) -> Sequence[Rule]: ...
+
+    def insert_event(self, event: UsageEvent) -> bool: ...
+
+    def list_pending_events(
+        self, tenant_id: str, batch_id: Optional[str] = None
+    ) -> Sequence[UsageEvent]: ...
+
+    def record_ledger_entry(self, tenant_id: str, entry: dict) -> bool: ...
+
+    def list_entries(self, tenant_id: str): ...
+
+    def get_balance(self, tenant_id: str): ...
+
+    def list_audit(self, tenant_id: str): ...
+
+    def settle_period(self, tenant_id: str, period: str) -> bool: ...
+
+    def is_period_settled(self, tenant_id: str, period: str) -> bool: ...
+
+    def apply_migration(self, tenant_id: str, from_version: str, target: Rule): ...
+
+
+class RulePort(Protocol):
+    def list_rules(self, tenant_id: str) -> Sequence[Rule]: ...

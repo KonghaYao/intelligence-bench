@@ -1,0 +1,26 @@
+{
+  "component": "billing",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "path": "bin/billing.bin",
+      "required": true,
+      "sha256": "515960627b43b13ed213310db925c25c16b90070a19f01aeb6d0b6a4733d5819"
+    },
+    {
+      "path": "data/rates.json",
+      "required": true,
+      "sha256": "bd0fd541c8013abf3af399718a2ed276378b1614e1c42e9371e5d8576850dd4d"
+    },
+    {
+      "path": "docs/notes.txt",
+      "required": false,
+      "sha256": "bfbddfd421131df2e677acdbb1e4345e60508a9846ef5600ebf58db1de1608a8"
+    }
+  ],
+  "tests": {
+    "passed": 12,
+    "failed": 0,
+    "log": "logs/test.log"
+  }
+}

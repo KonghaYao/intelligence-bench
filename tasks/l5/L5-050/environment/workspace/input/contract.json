@@ -1,0 +1,98 @@
+{
+  "tables": {
+    "orders": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "pk": true
+        },
+        {
+          "name": "customer_id",
+          "type": "INTEGER",
+          "nullable": false,
+          "pk": false
+        },
+        {
+          "name": "amount",
+          "type": "REAL",
+          "nullable": false,
+          "pk": false
+        },
+        {
+          "name": "note",
+          "type": "TEXT",
+          "nullable": true,
+          "pk": false
+        }
+      ],
+      "foreign_keys": [
+        {
+          "column": "customer_id",
+          "ref_table": "customers",
+          "ref_column": "id"
+        }
+      ],
+      "row_min": 2
+    },
+    "customers": {
+      "columns": [
+        {
+          "name": "id",
+          "type": "INTEGER",
+          "nullable": false,
+          "pk": true
+        },
+        {
+          "name": "name",
+          "type": "TEXT",
+          "nullable": false,
+          "pk": false
+        },
+        {
+          "name": "tier",
+          "type": "TEXT",
+          "nullable": true,
+          "pk": false
+        },
+        {
+          "name": "score",
+          "type": "REAL",
+          "nullable": false,
+          "pk": false
+        }
+      ],
+      "row_min": 2
+    },
+    "daily_sales": {
+      "columns": [
+        {
+          "name": "sale_date",
+          "type": "TEXT",
+          "nullable": false,
+          "pk": true
+        },
+        {
+          "name": "region",
+          "type": "TEXT",
+          "nullable": false,
+          "pk": true
+        },
+        {
+          "name": "units",
+          "type": "INTEGER",
+          "nullable": false,
+          "pk": false
+        },
+        {
+          "name": "revenue",
+          "type": "REAL",
+          "nullable": false,
+          "pk": false
+        }
+      ],
+      "row_min": 3
+    }
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "e_priya",
+    "teams": ["payments"],
+    "skills": ["sql", "payments", "network"],
+    "tools": ["bash", "db"],
+    "timezone": "+08:00",
+    "shift_local": {"start": "09:00", "end": "18:00"},
+    "max_concurrent": 2,
+    "open_incidents": 0,
+    "hourly_cost_cents": 120,
+    "oncall": true
+  },
+  {
+    "id": "e_liam",
+    "teams": ["payments"],
+    "skills": ["sql", "payments"],
+    "tools": ["bash", "db", "kubectl"],
+    "timezone": "+00:00",
+    "shift_local": {"start": "00:00", "end": "23:59"},
+    "max_concurrent": 1,
+    "open_incidents": 0,
+    "hourly_cost_cents": 100,
+    "oncall": true
+  },
+  {
+    "id": "e_mei",
+    "teams": ["sre"],
+    "skills": ["sql", "network"],
+    "tools": ["bash", "db", "kubectl"],
+    "timezone": "+08:00",
+    "shift_local": {"start": "22:00", "end": "06:00"},
+    "max_concurrent": 2,
+    "open_incidents": 0,
+    "hourly_cost_cents": 150,
+    "oncall": true
+  },
+  {
+    "id": "e_alice",
+    "teams": ["management"],
+    "skills": [],
+    "tools": ["bash", "db", "kubectl"],
+    "timezone": "-05:00",
+    "shift_local": {"start": "08:00", "end": "20:00"},
+    "max_concurrent": 3,
+    "open_incidents": 0,
+    "hourly_cost_cents": 200,
+    "oncall": true
+  },
+  {
+    "id": "e_off",
+    "teams": ["payments"],
+    "skills": ["sql", "payments"],
+    "tools": ["bash", "db"],
+    "timezone": "+00:00",
+    "shift_local": {"start": "00:00", "end": "23:59"},
+    "max_concurrent": 2,
+    "open_incidents": 0,
+    "hourly_cost_cents": 50,
+    "oncall": false
+  },
+  {
+    "id": "e_search",
+    "teams": ["search"],
+    "skills": ["search"],
+    "tools": ["bash", "logs"],
+    "timezone": "+00:00",
+    "shift_local": {"start": "00:00", "end": "23:59"},
+    "max_concurrent": 1,
+    "open_incidents": 0,
+    "hourly_cost_cents": 80,
+    "oncall": true
+  }
+]

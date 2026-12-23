@@ -1,0 +1,5 @@
+account,amount,currency,occurred_at,description
+acct-7001,150.125,USD,2026-01-15T09:00:00+00:00,legacy one
+acct-7001,-40.50,USD,2026-01-15T09:05:00+00:00,legacy refund
+acct-7002,999.999,CNY,2026-01-16T10:30:00+08:00,legacy high precision
+acct-7003,0.01,CNY,2026-01-16T11:00:00+08:00,legacy cent

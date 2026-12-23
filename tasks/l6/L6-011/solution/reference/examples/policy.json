@@ -1,0 +1,32 @@
+{
+  "versions": ["q1", "q2", "q3", "q4"],
+  "window_capacity": 3,
+  "min_compat_window": 1,
+  "reader_upgrades": [
+    {"id": "up-bi-decimal", "reader": "bi", "add_type": "decimal"}
+  ],
+  "changes": [
+    {
+      "id": "ren-amount",
+      "table": "orders",
+      "op": "rename",
+      "from": "amount",
+      "to": "total_amount",
+      "type": "decimal"
+    },
+    {
+      "id": "drop-code",
+      "table": "orders",
+      "op": "drop",
+      "column": "legacy_code"
+    },
+    {
+      "id": "add-source",
+      "table": "events",
+      "op": "add",
+      "column": "source",
+      "type": "string",
+      "nullable": true
+    }
+  ]
+}

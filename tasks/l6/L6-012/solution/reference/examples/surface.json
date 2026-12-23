@@ -1,0 +1,24 @@
+{
+  "version": "1.8",
+  "symbols": [
+    {
+      "name": "Client.connect",
+      "kind": "method",
+      "since": "1.0",
+      "status": "active"
+    },
+    {
+      "name": "Client.oldConnect",
+      "kind": "method",
+      "since": "1.0",
+      "status": "deprecated",
+      "replacement": "Client.connect"
+    },
+    {
+      "name": "LegacyClient",
+      "kind": "class",
+      "since": "1.0",
+      "status": "active"
+    }
+  ]
+}

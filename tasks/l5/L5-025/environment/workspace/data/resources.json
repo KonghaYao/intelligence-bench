@@ -1,0 +1,108 @@
+[
+  {
+    "id": "c_eu_fast",
+    "kind": "compute",
+    "region": "eu",
+    "cpu": 16,
+    "mem_gb": 64,
+    "gpu_count": 0,
+    "price_cents_per_min": 4,
+    "queue_minutes": 1,
+    "speed": 2.0,
+    "transfer_cents_per_gb": 3,
+    "max_jobs": 2,
+    "online": true
+  },
+  {
+    "id": "c_eu_small",
+    "kind": "compute",
+    "region": "eu",
+    "cpu": 8,
+    "mem_gb": 32,
+    "gpu_count": 0,
+    "price_cents_per_min": 2,
+    "queue_minutes": 2,
+    "speed": 1.0,
+    "transfer_cents_per_gb": 2,
+    "max_jobs": 1,
+    "online": true
+  },
+  {
+    "id": "c_eu_gpu",
+    "kind": "compute",
+    "region": "eu",
+    "cpu": 16,
+    "mem_gb": 64,
+    "gpu_count": 1,
+    "price_cents_per_min": 9,
+    "queue_minutes": 0,
+    "speed": 1.5,
+    "transfer_cents_per_gb": 4,
+    "max_jobs": 1,
+    "online": true
+  },
+  {
+    "id": "c_us_fast",
+    "kind": "compute",
+    "region": "us",
+    "cpu": 16,
+    "mem_gb": 64,
+    "gpu_count": 0,
+    "price_cents_per_min": 3,
+    "queue_minutes": 1,
+    "speed": 2.0,
+    "transfer_cents_per_gb": 2,
+    "max_jobs": 2,
+    "online": true
+  },
+  {
+    "id": "c_eu_off",
+    "kind": "compute",
+    "region": "eu",
+    "cpu": 32,
+    "mem_gb": 128,
+    "gpu_count": 0,
+    "price_cents_per_min": 1,
+    "queue_minutes": 0,
+    "speed": 3.0,
+    "transfer_cents_per_gb": 1,
+    "max_jobs": 5,
+    "online": false
+  },
+  {
+    "id": "s_eu_a",
+    "kind": "storage",
+    "region": "eu",
+    "capacity_gb": 100,
+    "used_gb": 20,
+    "price_cents_per_gb": 1,
+    "online": true
+  },
+  {
+    "id": "s_eu_b",
+    "kind": "storage",
+    "region": "eu",
+    "capacity_gb": 12,
+    "used_gb": 10,
+    "price_cents_per_gb": 1,
+    "online": true
+  },
+  {
+    "id": "s_us_a",
+    "kind": "storage",
+    "region": "us",
+    "capacity_gb": 200,
+    "used_gb": 50,
+    "price_cents_per_gb": 1,
+    "online": true
+  },
+  {
+    "id": "s_eu_off",
+    "kind": "storage",
+    "region": "eu",
+    "capacity_gb": 500,
+    "used_gb": 0,
+    "price_cents_per_gb": 0,
+    "online": false
+  }
+]

@@ -1,0 +1,6 @@
+[project]
+name = "doc-core"
+version = "0.1.0"
+description = "Offline-first document core"
+requires-python = ">=3.8"
+dependencies = []

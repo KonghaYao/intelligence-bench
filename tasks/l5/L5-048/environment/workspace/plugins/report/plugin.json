@@ -1,0 +1,38 @@
+{
+  "id": "report",
+  "version": "1.0.0",
+  "api_version": 1,
+  "provides": [
+    "run_report"
+  ],
+  "config": {
+    "format": "json"
+  },
+  "smoke": {
+    "command": "run_report",
+    "args": {
+      "dry_run": true
+    },
+    "expect": {
+      "plugin": "report",
+      "command": "run_report",
+      "ok": true,
+      "args": {
+        "dry_run": true
+      },
+      "config": {
+        "format": "json"
+      }
+    }
+  },
+  "requires": [
+    {
+      "plugin": "audit",
+      "constraint": ">=1.0.0,<2.0.0"
+    },
+    {
+      "plugin": "metrics",
+      "constraint": ">=1.2.0,<2.0.0"
+    }
+  ]
+}

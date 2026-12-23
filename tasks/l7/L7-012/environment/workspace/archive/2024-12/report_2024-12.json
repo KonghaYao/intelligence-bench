@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "month": "2024-12",
+  "summary": {
+    "settlement_rows": 120,
+    "ledger_rows": 120,
+    "out_of_month_rows": 0,
+    "settlement_transactions": 120,
+    "ledger_transactions": 120,
+    "matched": 120,
+    "only_in_settlement": 0,
+    "only_in_ledger": 0,
+    "amount_mismatch": 0,
+    "currency_mismatch": 0,
+    "time_mismatch": 0,
+    "duplicate_rows_ignored": 0,
+    "duplicate_conflicts": 0,
+    "differences_total": 0,
+    "balanced": true
+  },
+  "differences": []
+}

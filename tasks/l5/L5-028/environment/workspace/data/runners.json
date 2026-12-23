@@ -1,0 +1,32 @@
+[
+  {
+    "id": "run_primary",
+    "tools": ["build", "test", "deploy", "migrate", "plan", "apply", "rollback"],
+    "environments": ["staging", "production"],
+    "regions": ["us", "global"],
+    "secret_scopes": ["repo_api", "repo_web", "repo_infra"],
+    "max_parallel": 2,
+    "cost_cents_per_min": 5,
+    "online": true
+  },
+  {
+    "id": "run_secondary",
+    "tools": ["build", "test", "deploy", "rollback"],
+    "environments": ["staging"],
+    "regions": ["eu"],
+    "secret_scopes": ["repo_api", "repo_web"],
+    "max_parallel": 1,
+    "cost_cents_per_min": 3,
+    "online": true
+  },
+  {
+    "id": "run_offline",
+    "tools": ["build", "deploy"],
+    "environments": ["production"],
+    "regions": ["us"],
+    "secret_scopes": ["repo_api"],
+    "max_parallel": 1,
+    "cost_cents_per_min": 1,
+    "online": false
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "project": "acceptance-demo",
+  "tasks": [
+    {
+      "task_id": "t1",
+      "owner": "alice",
+      "required_evidence": [
+        "evidence.txt"
+      ]
+    },
+    {
+      "task_id": "t2",
+      "owner": "bob",
+      "required_evidence": [
+        "evidence.txt"
+      ]
+    },
+    {
+      "task_id": "t3",
+      "owner": "carol",
+      "required_evidence": [
+        "proof.txt"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "gate-critical",
+      "type": "max_critical_findings",
+      "value": 2
+    },
+    {
+      "id": "gate-coverage",
+      "type": "min_coverage",
+      "value": 0.8
+    }
+  ]
+}

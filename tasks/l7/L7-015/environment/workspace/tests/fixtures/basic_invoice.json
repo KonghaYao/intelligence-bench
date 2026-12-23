@@ -1,0 +1,10 @@
+{
+  "invoice_id": "INV-1001",
+  "customer": "Acme GmbH",
+  "currency": "EUR",
+  "items": [
+    {"sku": "WIDGET", "qty": 2, "unit_price": "12.50"},
+    {"sku": "GADGET", "qty": 1, "unit_price": "5.00"}
+  ],
+  "discount": {"type": "percent", "value": 10}
+}

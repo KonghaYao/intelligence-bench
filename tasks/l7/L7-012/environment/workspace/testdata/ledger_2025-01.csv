@@ -1,0 +1,4 @@
+batch_id,transaction_id,amount,currency,occurred_at,description
+B001,TX-001,9.70,USD,2025-01-05T10:00:00Z,matched payment
+B001,TX-002,19.50,USD,2025-01-06T11:00:00Z,amount mismatch
+B002,TX-004,5.00,USD,2025-01-08T13:00:00Z,only in ledger

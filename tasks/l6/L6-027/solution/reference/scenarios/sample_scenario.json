@@ -1,0 +1,34 @@
+{
+  "name": "sample",
+  "seed": 12345,
+  "duration_s": 60,
+  "sensors": 10,
+  "sample_interval_s": 1.0,
+  "outages": [
+    {
+      "start_s": 20,
+      "duration_s": 5
+    }
+  ],
+  "alarms": [
+    {
+      "event_id": "alarm-001",
+      "type": "alarm",
+      "priority": "high",
+      "time_s": 10,
+      "value": 50.0
+    }
+  ],
+  "battery_curve": [
+    {
+      "time_s": 0,
+      "percent": 100.0
+    }
+  ],
+  "limits": {
+    "max_memory_bytes": 67108864,
+    "max_disk_bytes": 268435456,
+    "retention_bytes": 268435456
+  },
+  "faults": []
+}

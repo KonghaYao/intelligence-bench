@@ -1,0 +1,9 @@
+{
+  "clients": [
+    {"id": "c1", "version": 1, "upgradable": true, "deadline_window": 3},
+    {"id": "c2", "version": 1, "upgradable": true, "deadline_window": 4},
+    {"id": "c3", "version": 2, "upgradable": true, "deadline_window": 3},
+    {"id": "c4", "version": 1, "upgradable": false, "deadline_window": 4},
+    {"id": "c5", "version": 2, "upgradable": true, "deadline_window": 4}
+  ]
+}

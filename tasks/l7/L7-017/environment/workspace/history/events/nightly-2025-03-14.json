@@ -1,0 +1,285 @@
+{
+  "date": "2025-03-14",
+  "jobs": [
+    {
+      "base_duration_sec": 90,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 15
+      },
+      "depends_on": [],
+      "failure": null,
+      "id": "deps-install",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 110,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 18
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "failure": null,
+      "id": "lint",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 220,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 30
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "failure": null,
+      "id": "api-build",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 310,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 35
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "failure": null,
+      "id": "web-build",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 130,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "docs_hash"
+        ],
+        "restore_sec": 18
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "failure": null,
+      "id": "docs-build",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "docs_hash": "docs-2"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 150,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 20
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "failure": null,
+      "id": "config-check",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 200,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 25
+      },
+      "depends_on": [
+        "deps-install"
+      ],
+      "failure": null,
+      "id": "security-scan",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 180,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "deps_hash"
+        ],
+        "restore_sec": 25
+      },
+      "depends_on": [
+        "api-build",
+        "web-build"
+      ],
+      "failure": null,
+      "id": "unit-tests",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "deps_hash": "deps-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "core"
+    },
+    {
+      "base_duration_sec": 240,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "api_schema_hash"
+        ],
+        "restore_sec": 30
+      },
+      "depends_on": [
+        "api-build"
+      ],
+      "failure": null,
+      "id": "contract-tests",
+      "inputs": {
+        "api_schema_hash": "api-2",
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "source_hash": "src-a4"
+      },
+      "suite": "integration"
+    },
+    {
+      "base_duration_sec": 300,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "fixtures_hash"
+        ],
+        "restore_sec": 35
+      },
+      "depends_on": [
+        "unit-tests"
+      ],
+      "failure": null,
+      "id": "integration-tests",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "fixtures_hash": "fx-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "integration"
+    },
+    {
+      "base_duration_sec": 260,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "fixtures_hash"
+        ],
+        "restore_sec": 30
+      },
+      "depends_on": [
+        "integration-tests"
+      ],
+      "failure": null,
+      "id": "e2e-smoke",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "fixtures_hash": "fx-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "e2e"
+    },
+    {
+      "base_duration_sec": 340,
+      "cache": {
+        "enabled": true,
+        "key_inputs": [
+          "source_hash",
+          "fixtures_hash"
+        ],
+        "restore_sec": 40
+      },
+      "depends_on": [
+        "contract-tests"
+      ],
+      "failure": null,
+      "id": "e2e-regression",
+      "inputs": {
+        "ci_build_number": "build-4014",
+        "ci_timestamp": "2025-03-14T02:00:00Z",
+        "fixtures_hash": "fx-2",
+        "source_hash": "src-a4"
+      },
+      "suite": "e2e"
+    }
+  ],
+  "policy_snapshot": "p1",
+  "run_id": "nightly-2025-03-14",
+  "runner_capacity": {
+    "default": 4,
+    "e2e": 1,
+    "integration": 2
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "inc-107",
+    "service": "svc-payments",
+    "severity": "P0",
+    "timestamp": "2025-03-10T18:00:00Z",
+    "required_skills": ["sql"],
+    "required_tools": ["bash"]
+  },
+  {
+    "id": "inc-105",
+    "service": "svc-search",
+    "severity": "P2",
+    "timestamp": "2025-03-10T17:10:00+00:00",
+    "required_skills": ["search"],
+    "required_tools": ["db"]
+  },
+  {
+    "id": "inc-101",
+    "service": "svc-search",
+    "severity": "P2",
+    "timestamp": "2025-03-10T04:30:00Z",
+    "required_skills": ["search"],
+    "required_tools": ["bash", "logs"]
+  },
+  {
+    "id": "inc-104",
+    "service": "svc-auth",
+    "severity": "P1",
+    "timestamp": "2025-03-10T17:05:00+00:00",
+    "required_skills": ["auth"],
+    "required_tools": ["bash"]
+  },
+  {
+    "id": "inc-100",
+    "service": "svc-payments",
+    "severity": "P0",
+    "timestamp": "2025-03-10T04:00:00Z",
+    "required_skills": ["sql"],
+    "required_tools": ["bash", "db", "bash"]
+  },
+  {
+    "id": "inc-106",
+    "service": "svc-unknown",
+    "severity": "P3",
+    "timestamp": "2025-03-10T17:20:00Z",
+    "required_skills": [],
+    "required_tools": []
+  },
+  {
+    "id": "inc-102",
+    "service": "svc-payments",
+    "severity": "P1",
+    "timestamp": "2025-03-10T05:00:00Z",
+    "required_skills": ["sql"],
+    "required_tools": ["bash"]
+  },
+  {
+    "id": "inc-108",
+    "service": "svc-payments",
+    "severity": "P3",
+    "timestamp": "2025-03-10T16:30:00Z",
+    "required_skills": ["network"],
+    "required_tools": ["kubectl"]
+  },
+  {
+    "id": "inc-103",
+    "service": "svc-payments",
+    "severity": "P2",
+    "timestamp": "2025-03-10T17:00:00Z",
+    "required_skills": ["sql"],
+    "required_tools": ["kubectl"]
+  }
+]

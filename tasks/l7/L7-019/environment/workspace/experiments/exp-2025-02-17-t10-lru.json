@@ -1,0 +1,24 @@
+{
+  "config": {
+    "max_entries": 0,
+    "prefetch": false,
+    "runs": 3,
+    "ttl_sec": 10,
+    "warmup": true
+  },
+  "date": "2025-02-17",
+  "error_rate": 0.0,
+  "hit_rate": 0.82,
+  "import_peak_memory_mb": 22.5,
+  "latency_ms": {
+    "p50": 0.58,
+    "p95": 0.9,
+    "p99": 1.3
+  },
+  "notes": "TTL=10 仍超过 2 秒可见延迟上限，monitoring 记录到 2 次陈旧读取。",
+  "peak_memory_mb": 32.1,
+  "profile": "fixed-mix-v1",
+  "run_id": "exp-2025-02-17-t10-lru",
+  "stale_reads": 2,
+  "throughput_rps": 768.0
+}

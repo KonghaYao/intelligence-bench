@@ -1,0 +1,27 @@
+version = "1.0"
+
+[metadata]
+id = "L5-020"
+level = "L5"
+capabilities = ["L5.2"]
+task_form = "编程项目"
+answer_format = "project"
+domain = "依赖治理"
+title = "多服务依赖升级计划工作流"
+source_type = "original"
+workspace_path = "/workspace"
+status = "formal"
+solution_available = true
+baseline_expected_fail = true
+
+[verifier]
+timeout_sec = 300.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

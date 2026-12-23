@@ -1,0 +1,18 @@
+{
+  "module": "cli",
+  "docs": [
+    {
+      "id": "usage",
+      "title": "CLI Usage",
+      "order": 1,
+      "file": "docs/usage.md"
+    }
+  ],
+  "examples": [
+    {
+      "name": "demo",
+      "file": "examples/demo.py",
+      "expect_exit": 0
+    }
+  ]
+}

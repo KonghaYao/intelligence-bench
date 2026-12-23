@@ -1,0 +1,23 @@
+{
+  "cache_evictions": 0,
+  "error_rate": 0.002,
+  "hit_rate": 0.9,
+  "latency_ms": {
+    "p50": 0.78,
+    "p95": 1.62,
+    "p99": 4.1
+  },
+  "memory_growth_mb_per_day": 0.9,
+  "notes": "上线 TTL=30s + 全量预取后 p50 改善，但 stale_reads_total=214、可见延迟最大 27.4s，RSS 持续增长。",
+  "peak_rss_mb": 51.3,
+  "requests_total": 1842300,
+  "rss_at_window_start_mb": 29.0,
+  "stale_read_max_seconds": 27.4,
+  "stale_reads_total": 214,
+  "visibility_sla_seconds": 2.0,
+  "window": {
+    "days": 14,
+    "end": "2025-02-21",
+    "start": "2025-02-08"
+  }
+}

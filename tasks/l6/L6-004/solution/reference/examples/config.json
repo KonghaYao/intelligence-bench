@@ -1,0 +1,12 @@
+{
+  "db_path": ".buildplane/state.sqlite3",
+  "objects_dir": ".buildplane/objects",
+  "clock_file": null,
+  "lease_ttl": 30.0,
+  "retention_seconds": 3600.0,
+  "scheduler": "fifo",
+  "eviction": "lru",
+  "object_quota_bytes": null,
+  "fault_injection": null,
+  "log_events": false
+}

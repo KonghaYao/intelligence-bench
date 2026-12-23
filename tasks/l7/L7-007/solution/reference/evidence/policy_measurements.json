@@ -1,0 +1,23 @@
+{
+  "description": "Collect before/after measurements for L7-007 policy fixes",
+  "redaction_sentinels": {
+    "before": {"leaked_pii_values_in_export": 12, "leaked_in_log_audit_stderr": 6},
+    "after": {"leaked_pii_values_in_export": 0, "leaked_in_log_audit_stderr": 0}
+  },
+  "csv_formula": {
+    "before": {"unsafe_csv_cells": 6},
+    "after": {"unsafe_csv_cells": 0, "recoverable_prefixed_cells": 6}
+  },
+  "atomicity": {
+    "before": {"partial_target_after_kill": 1, "failed_export_preserved_old_target": 0},
+    "after": {"partial_target_after_kill": 0, "failed_export_preserved_old_target": 1}
+  },
+  "determinism_manifest": {
+    "before": {"identical_data_bytes": 1, "identical_manifest_bytes": 0, "missing_required_fields": 4},
+    "after": {"identical_data_bytes": 1, "identical_manifest_bytes": 1, "missing_required_fields": 0}
+  },
+  "profile_traversal": {
+    "before": {"traversal_accepted": 1},
+    "after": {"traversal_accepted": 0}
+  }
+}

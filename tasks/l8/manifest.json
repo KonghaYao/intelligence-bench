@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "intelligence-bench",
+  "level": "L8",
+  "status": "formal",
+  "total": 1,
+  "tasks": [
+    {
+      "id": "L8-001",
+      "capabilities": [
+        "L8.1",
+        "L8.2",
+        "L8.3"
+      ],
+      "title": "次三次图最大独立集精确算法的新界与可检验突破",
+      "path": "tasks/l8/L8-001",
+      "status": "formal"
+    }
+  ]
+}

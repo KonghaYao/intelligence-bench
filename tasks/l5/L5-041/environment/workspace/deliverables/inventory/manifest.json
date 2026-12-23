@@ -1,0 +1,27 @@
+{
+  "component": "inventory",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "path": "assets/schema.json",
+      "required": true,
+      "sha256": "b7c5ab5c2ea517cd8b99b2c55ba516031b5bdf6fcaafa196b93a5096169903a0"
+    },
+    {
+      "path": "lib/inventory.py",
+      "required": true,
+      "sha256": "fb38394e5cbd99b5eb324a6ef606b5794a67fccd44cc2fd8034956b1c7db8897"
+    }
+  ],
+  "tests": {
+    "passed": 8,
+    "failed": 0,
+    "log": "logs/test.log"
+  },
+  "depends_on": [
+    {
+      "component": "billing",
+      "constraint": ">=1.2.3,<2.0.0,=1.9.0"
+    }
+  ]
+}

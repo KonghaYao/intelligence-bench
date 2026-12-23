@@ -1,0 +1,34 @@
+{
+  "id": "metrics",
+  "version": "1.2.0",
+  "api_version": 1,
+  "provides": [
+    "run_metrics"
+  ],
+  "config": {
+    "window": 30
+  },
+  "smoke": {
+    "command": "run_metrics",
+    "args": {
+      "limit": 5
+    },
+    "expect": {
+      "plugin": "metrics",
+      "command": "run_metrics",
+      "ok": true,
+      "args": {
+        "limit": 5
+      },
+      "config": {
+        "window": 30
+      }
+    }
+  },
+  "requires": [
+    {
+      "plugin": "audit",
+      "constraint": ">=1.0.0"
+    }
+  ]
+}

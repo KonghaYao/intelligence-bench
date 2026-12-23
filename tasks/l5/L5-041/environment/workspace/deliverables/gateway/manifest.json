@@ -1,0 +1,21 @@
+{
+  "component": "gateway",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "path": "bin/gateway",
+      "required": true,
+      "sha256": "4e61ae59e31d943ab6dfc06b131b69691d9c9bbcac297933b6351758d16b276c"
+    },
+    {
+      "path": "conf/gateway.json",
+      "required": true,
+      "sha256": "78cb1c589d2e3d07b5646ab028d1b2bb40622bdf6ae51d104185047569f52eef"
+    }
+  ],
+  "tests": {
+    "passed": 5,
+    "failed": 0,
+    "log": "logs/test.log"
+  }
+}

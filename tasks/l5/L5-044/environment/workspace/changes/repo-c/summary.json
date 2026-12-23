@@ -1,0 +1,23 @@
+{
+  "repo": "repo-c",
+  "base_commit": "c3d4e5f60718293a4b5c6d7e8f90123456789012",
+  "target_commit": "f60718293a4b5c6d7e8f9012345678901234567",
+  "files": [
+    {
+      "path": "c/three.md",
+      "added": 4,
+      "removed": 0,
+      "patch_file": "patches/three.patch"
+    }
+  ],
+  "checks": [
+    {
+      "name": "lint",
+      "status": "passed"
+    },
+    {
+      "name": "tests",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "input": {
+    "invoice_id": "INV-LEGACY-7",
+    "customer": "Rhein Handel",
+    "currency": "DEM",
+    "items": [
+      {"sku": "PART-A", "qty": 2, "unit_price": "10.00"},
+      {"sku": "PART-B", "qty": 1, "unit_price": "0.50"}
+    ],
+    "discount": {"type": "fixed", "value": "1.00"}
+  },
+  "expected": {
+    "ok": true,
+    "invoice_id": "INV-LEGACY-7",
+    "customer": "Rhein Handel",
+    "currency": "EUR",
+    "source_currency": "DEM",
+    "fx_rate": "1.95583",
+    "lines": [
+      {"sku": "PART-A", "qty": 2, "unit_price": "5.11", "line_total": "10.22"},
+      {"sku": "PART-B", "qty": 1, "unit_price": "0.26", "line_total": "0.26"}
+    ],
+    "subtotal": "10.48",
+    "discount": "1.00",
+    "total": "9.48"
+  }
+}

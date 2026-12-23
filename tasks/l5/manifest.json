@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "intelligence-bench",
+  "level": "L5",
+  "status": "formal",
+  "total": 50,
+  "tasks": [
+    {
+      "id": "L5-001",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "发布任务图编译与校验",
+      "path": "tasks/l5/L5-001",
+      "status": "formal"
+    },
+    {
+      "id": "L5-002",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "零停机数据库迁移任务拆分",
+      "path": "tasks/l5/L5-002",
+      "status": "formal"
+    },
+    {
+      "id": "L5-003",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "测试套件迁移波次规划",
+      "path": "tasks/l5/L5-003",
+      "status": "formal"
+    },
+    {
+      "id": "L5-004",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "多表回填任务拆分与断点续跑",
+      "path": "tasks/l5/L5-004",
+      "status": "formal"
+    },
+    {
+      "id": "L5-005",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "单体拆包与兼容层阶段规划",
+      "path": "tasks/l5/L5-005",
+      "status": "formal"
+    },
+    {
+      "id": "L5-006",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "密钥轮换双钥匙工作流编排",
+      "path": "tasks/l5/L5-006",
+      "status": "formal"
+    },
+    {
+      "id": "L5-007",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "需求追踪核对与缺口修复拆解",
+      "path": "tasks/l5/L5-007",
+      "status": "formal"
+    },
+    {
+      "id": "L5-008",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "跨团队功能交付拆分与容量排期",
+      "path": "tasks/l5/L5-008",
+      "status": "formal"
+    },
+    {
+      "id": "L5-009",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "数据主体删除请求任务拆解",
+      "path": "tasks/l5/L5-009",
+      "status": "formal"
+    },
+    {
+      "id": "L5-010",
+      "capabilities": [
+        "L5.1"
+      ],
+      "title": "多包依赖升级发布列车编排",
+      "path": "tasks/l5/L5-010",
+      "status": "formal"
+    },
+    {
+      "id": "L5-011",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "数据清洗 DAG 工作流调度器",
+      "path": "tasks/l5/L5-011",
+      "status": "formal"
+    },
+    {
+      "id": "L5-012",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "增量静态文档构建流水线",
+      "path": "tasks/l5/L5-012",
+      "status": "formal"
+    },
+    {
+      "id": "L5-013",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "矩阵式本地 CI 编排器",
+      "path": "tasks/l5/L5-013",
+      "status": "formal"
+    },
+    {
+      "id": "L5-014",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "发布前配置校验门禁工作流",
+      "path": "tasks/l5/L5-014",
+      "status": "formal"
+    },
+    {
+      "id": "L5-015",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "容量受约束的批任务排程与校验器",
+      "path": "tasks/l5/L5-015",
+      "status": "formal"
+    },
+    {
+      "id": "L5-016",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "带验证门禁的 SQLite 迁移编排",
+      "path": "tasks/l5/L5-016",
+      "status": "formal"
+    },
+    {
+      "id": "L5-017",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "分片数据归并校验工作流",
+      "path": "tasks/l5/L5-017",
+      "status": "formal"
+    },
+    {
+      "id": "L5-018",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "带恢复校验的备份流水线",
+      "path": "tasks/l5/L5-018",
+      "status": "formal"
+    },
+    {
+      "id": "L5-019",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "可恢复 DAG 工作流引擎库",
+      "path": "tasks/l5/L5-019",
+      "status": "formal"
+    },
+    {
+      "id": "L5-020",
+      "capabilities": [
+        "L5.2"
+      ],
+      "title": "多服务依赖升级计划工作流",
+      "path": "tasks/l5/L5-020",
+      "status": "formal"
+    },
+    {
+      "id": "L5-021",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "多执行者任务路由与容量派发",
+      "path": "tasks/l5/L5-021",
+      "status": "formal"
+    },
+    {
+      "id": "L5-022",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "CI 测试分片与 Runner 派发",
+      "path": "tasks/l5/L5-022",
+      "status": "formal"
+    },
+    {
+      "id": "L5-023",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "值班事件分派与升级路由",
+      "path": "tasks/l5/L5-023",
+      "status": "formal"
+    },
+    {
+      "id": "L5-024",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "工具调用选择与降级代理",
+      "path": "tasks/l5/L5-024",
+      "status": "formal"
+    },
+    {
+      "id": "L5-025",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "数据驻留约束下的多区域 ETL 编排",
+      "path": "tasks/l5/L5-025",
+      "status": "formal"
+    },
+    {
+      "id": "L5-026",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "文档处理 DAG 与提供商派发",
+      "path": "tasks/l5/L5-026",
+      "status": "formal"
+    },
+    {
+      "id": "L5-027",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "多模型推理请求路由网关",
+      "path": "tasks/l5/L5-027",
+      "status": "formal"
+    },
+    {
+      "id": "L5-028",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "多仓库发布执行器选择与回滚编排",
+      "path": "tasks/l5/L5-028",
+      "status": "formal"
+    },
+    {
+      "id": "L5-029",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "标注任务派发与质检资源分配",
+      "path": "tasks/l5/L5-029",
+      "status": "formal"
+    },
+    {
+      "id": "L5-030",
+      "capabilities": [
+        "L5.3"
+      ],
+      "title": "边缘视频转码节点与存储派发",
+      "path": "tasks/l5/L5-030",
+      "status": "formal"
+    },
+    {
+      "id": "L5-031",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "分片迁移编排与失败重派",
+      "path": "tasks/l5/L5-031",
+      "status": "formal"
+    },
+    {
+      "id": "L5-032",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "CI 失败恢复与最小重跑编排",
+      "path": "tasks/l5/L5-032",
+      "status": "formal"
+    },
+    {
+      "id": "L5-033",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "多评审智能体冲突仲裁与重派",
+      "path": "tasks/l5/L5-033",
+      "status": "formal"
+    },
+    {
+      "id": "L5-034",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "并发分块编辑合并与冲突协调",
+      "path": "tasks/l5/L5-034",
+      "status": "formal"
+    },
+    {
+      "id": "L5-035",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "分布式 Saga 失败补偿与幂等重派",
+      "path": "tasks/l5/L5-035",
+      "status": "formal"
+    },
+    {
+      "id": "L5-036",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "报表批处理租约接管与迟到结果隔离",
+      "path": "tasks/l5/L5-036",
+      "status": "formal"
+    },
+    {
+      "id": "L5-037",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "工单认领冲突、故障重派与重复合并",
+      "path": "tasks/l5/L5-037",
+      "status": "formal"
+    },
+    {
+      "id": "L5-038",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "多源交易对账冲突与备用源修复编排",
+      "path": "tasks/l5/L5-038",
+      "status": "formal"
+    },
+    {
+      "id": "L5-039",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "插件依赖冲突求解、失败重规划与事务回滚",
+      "path": "tasks/l5/L5-039",
+      "status": "formal"
+    },
+    {
+      "id": "L5-040",
+      "capabilities": [
+        "L5.4"
+      ],
+      "title": "锁等待图死锁检测与任务重派",
+      "path": "tasks/l5/L5-040",
+      "status": "formal"
+    },
+    {
+      "id": "L5-041",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多组件交付物汇总与最终验收",
+      "path": "tasks/l5/L5-041",
+      "status": "formal"
+    },
+    {
+      "id": "L5-042",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "订单系统遗留模块集成与端到端验收",
+      "path": "tasks/l5/L5-042",
+      "status": "formal"
+    },
+    {
+      "id": "L5-043",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多服务契约合并与兼容性验收",
+      "path": "tasks/l5/L5-043",
+      "status": "formal"
+    },
+    {
+      "id": "L5-044",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多仓库变更集汇总与交付验收",
+      "path": "tasks/l5/L5-044",
+      "status": "formal"
+    },
+    {
+      "id": "L5-045",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多环境配置合并、脱敏审计与验收",
+      "path": "tasks/l5/L5-045",
+      "status": "formal"
+    },
+    {
+      "id": "L5-046",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多来源迁移脚本集成执行与验收",
+      "path": "tasks/l5/L5-046",
+      "status": "formal"
+    },
+    {
+      "id": "L5-047",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多模块文档集成构建与示例验收",
+      "path": "tasks/l5/L5-047",
+      "status": "formal"
+    },
+    {
+      "id": "L5-048",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多插件子包集成分发与加载验收",
+      "path": "tasks/l5/L5-048",
+      "status": "formal"
+    },
+    {
+      "id": "L5-049",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "多任务结果汇总与最终验收裁决",
+      "path": "tasks/l5/L5-049",
+      "status": "formal"
+    },
+    {
+      "id": "L5-050",
+      "capabilities": [
+        "L5.5"
+      ],
+      "title": "分析数据产品打包与质量验收",
+      "path": "tasks/l5/L5-050",
+      "status": "formal"
+    }
+  ]
+}

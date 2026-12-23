@@ -1,0 +1,6 @@
+{
+  "windows": 4,
+  "target_version": 3,
+  "max_upgrades_per_window": 2,
+  "max_downgrades_per_window": 1
+}

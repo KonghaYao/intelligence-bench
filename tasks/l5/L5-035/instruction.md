@@ -1,0 +1,7 @@
+请用 Python 3.11 标准库实现项目 `saga_coordinator`，公开函数 `execute_saga(saga: dict, steps: list[dict], max_attempts: int = 2) -> dict`。场景：订单履约 Saga 按顺序执行预留库存、扣款、建运单、通知等步骤；某步可能瞬时失败、永久失败或返回结果未知，必须通过查询、有限重试、反向补偿和人工升级完成协调，且任何副作用都不得重复执行。
+
+每个 step 为 `{name, action, compensate, query?}`，均为调用方可注入的函数。`action()` 返回 `{"status":"ok","payload":...}`、`{"status":"transient","error":...}`、`{"status":"permanent","error":...}` 或 `{"status":"unknown","token":...}`；若存在 `query`，则 `query(token)` 返回 `{"status":"ok","committed":true|false,"payload":可选}` 或 `{"status":"failed","error":...}`。`compensate(payload)` 返回 `{"status":"ok"}`、`{"status":"already_compensated"}`、`{"status":"transient","error":...}` 或 `{"status":"permanent","error":...}`。任一可调用对象抛出异常按 transient 处理。
+
+执行规则：步骤顺序执行。`transient` 在总尝试次数 `max_attempts` 内重试；`permanent` 不重试；`unknown` 不得直接重试或补偿，必须调用 query 确认结果：`committed=true` 表示该步已提交，禁止再次调用 action，并继续下一步；`committed=false` 才允许在剩余次数内重试 action；query 不存在或重试耗尽或返回失败时，立即停止推进并进入 `manual_review`，不得自动执行任何补偿。某步最终失败（permanent 或 action 重试耗尽）时，按已完成步骤的逆序执行补偿：每步补偿最多尝试 `max_attempts` 次，`ok` 或 `already_compensated` 均视为成功且不得重复调用；某步补偿永久失败或耗尽时继续补偿其余更早步骤，最终升级为 `compensation_failed`。
+
+返回报告须包含：`saga_id`、`status`（`completed`/`compensated`/`compensation_failed`/`manual_review`）、`completed_steps`、`attempts`（每次 action 记录 `{step, attempt, outcome}`）、`queries`（`{step, attempt, outcome, committed}`）、`compensations`（`{step, attempt, outcome}`）和 `manual_review`（`{step, reason, details}`）。列表按执行时间顺序输出，合法输入都应返回字典而不是抛出业务异常；项目提供 `tests/` 标准库 `unittest` 自测。

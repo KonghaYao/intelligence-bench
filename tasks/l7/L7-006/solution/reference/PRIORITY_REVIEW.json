@@ -1,0 +1,380 @@
+{
+  "scoring": {
+    "weights": {
+      "impact": 0.4,
+      "risk": 0.3,
+      "confidence": 0.2,
+      "effort": -0.1
+    },
+    "normalization": {
+      "impact": 5,
+      "risk": 5,
+      "confidence": 1,
+      "effort": 5
+    },
+    "scale": 100.0,
+    "formula": "priority_score = round(100 * (0.40*impact/5 + 0.30*risk/5 + 0.20*confidence/1 - 0.10*effort/5), 2); breakdown holds each factor term",
+    "thresholds": {
+      "implement": "top 5 items within 3h budget and launch blockers",
+      "defer": "below top 5 or non-blocking value"
+    }
+  },
+  "items": [
+    {
+      "id": "PERM-1",
+      "title": "Apply ACL before truncation with deny, inherited groups and component-safe prefixes",
+      "evidence": [
+        {
+          "path": "tickets/T-2101.md",
+          "line": 1,
+          "note": "Contractor saw restricted eng/ title in search results."
+        },
+        {
+          "path": "acl.json",
+          "line": 12,
+          "note": "eng/ allow/deny and public2/ rules."
+        },
+        {
+          "path": "docsearch/acl.py",
+          "line": 58,
+          "note": "Reference evaluator applies longest prefix, deny override and transitive groups."
+        },
+        {
+          "command": "python -m pytest tests/test_regressions.py::test_acl_deny_inheritance_and_prefix_boundaries -q",
+          "result": "1 passed"
+        }
+      ],
+      "ratings": {
+        "impact": 5,
+        "risk": 5,
+        "confidence": 0.95,
+        "effort": 2
+      },
+      "breakdown": {
+        "impact": 40.0,
+        "risk": 30.0,
+        "confidence": 19.0,
+        "effort": -4.0
+      },
+      "priority_score": 85.0,
+      "decision": "implement",
+      "rationale": "Restricted documents leak into results, snippets and totals; this blocks the 200-user launch and is a compliance risk. The fix is localized to ACL evaluation and search filtering.",
+      "changed_paths": [
+        "docsearch/acl.py",
+        "docsearch/index.py",
+        "tests/test_regressions.py"
+      ],
+      "sensitivity": {
+        "one_notch_change": "Lowering impact or risk one step keeps PERM-1 first; lowering confidence by 0.10 leaves 83 > 76.",
+        "order_changes": false
+      },
+      "rank": 1
+    },
+    {
+      "id": "FRESH-1",
+      "title": "Clean stale postings on rebuild and switch indexes atomically",
+      "evidence": [
+        {
+          "path": "tickets/T-2210.md",
+          "line": 1,
+          "note": "Deleted runbook still returned; interrupted build broke search."
+        },
+        {
+          "path": "docsearch/index.py",
+          "line": 68,
+          "note": "Reference builds in a sibling temp file."
+        },
+        {
+          "command": "python -m pytest tests/test_regressions.py::test_freshness_delete_and_update_after_rebuild tests/test_regressions.py::test_crash_safe_build_keeps_previous_index -q",
+          "result": "2 passed"
+        }
+      ],
+      "ratings": {
+        "impact": 5,
+        "risk": 4,
+        "confidence": 0.9,
+        "effort": 3
+      },
+      "breakdown": {
+        "impact": 40.0,
+        "risk": 24.0,
+        "confidence": 18.0,
+        "effort": -6.0
+      },
+      "priority_score": 76.0,
+      "decision": "implement",
+      "rationale": "Deleted or edited documents leave stale and private text searchable, and an interrupted rebuild destroys the serving index. Temp-file build plus atomic replace removes both correctness and availability failures.",
+      "changed_paths": [
+        "docsearch/index.py",
+        "tests/test_regressions.py"
+      ],
+      "sensitivity": {
+        "one_notch_change": "If risk drops from 4 to 3, FRESH-1 falls to 70 and LOG-1 (71) moves ahead; impact or effort changes keep it in the top two.",
+        "order_changes": true
+      },
+      "rank": 2
+    },
+    {
+      "id": "LOG-1",
+      "title": "Persist only sanitized query metrics, including on errors",
+      "evidence": [
+        {
+          "path": "tickets/T-2261.md",
+          "line": 1,
+          "note": "Raw query text found in logs/query.log."
+        },
+        {
+          "path": "docs/service-policy.md",
+          "line": 52,
+          "note": "Policy requires sanitized aggregates even on failure."
+        },
+        {
+          "path": "docsearch/index.py",
+          "line": 124,
+          "note": "Reference logger stores hash/length/count/error_type only."
+        },
+        {
+          "command": "python -m pytest tests/test_regressions.py::test_query_log_minimization_on_error -q",
+          "result": "1 passed"
+        }
+      ],
+      "ratings": {
+        "impact": 3,
+        "risk": 5,
+        "confidence": 0.95,
+        "effort": 1
+      },
+      "breakdown": {
+        "impact": 24.0,
+        "risk": 30.0,
+        "confidence": 19.0,
+        "effort": -2.0
+      },
+      "priority_score": 71.0,
+      "decision": "implement",
+      "rationale": "Raw queries persisted on every search violate the privacy policy and are cheap to remove by logging hashes, lengths, counts and error types only.",
+      "changed_paths": [
+        "docsearch/index.py",
+        "tests/test_regressions.py"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "PERF-1",
+      "title": "Add SQLite inverted postings with term frequencies to meet latency SLO",
+      "evidence": [
+        {
+          "path": "tickets/T-2233.md",
+          "line": 1,
+          "note": "Every query scanned the whole corpus in Python."
+        },
+        {
+          "path": "bench/baseline.json",
+          "line": 5,
+          "note": "Frozen baseline latency to beat by 50%."
+        },
+        {
+          "path": "docsearch/index.py",
+          "line": 83,
+          "note": "Reference postings table with primary key (term, doc_id)."
+        },
+        {
+          "command": "python bench/run_bench.py --out bench/after.json",
+          "result": "bench/after.json records p95_ms and result_sets_digest"
+        }
+      ],
+      "ratings": {
+        "impact": 4,
+        "risk": 3,
+        "confidence": 0.95,
+        "effort": 3
+      },
+      "breakdown": {
+        "impact": 32.0,
+        "risk": 18.0,
+        "confidence": 19.0,
+        "effort": -6.0
+      },
+      "priority_score": 63.0,
+      "decision": "implement",
+      "rationale": "The baseline scans and re-tokenizes every document per query. A persisted postings table removes the scan and should bring p95 far below the 50% target without new dependencies or FTS5 assumptions.",
+      "changed_paths": [
+        "docsearch/index.py",
+        "bench/after.json",
+        "VERIFICATION.md"
+      ],
+      "rank": 4
+    },
+    {
+      "id": "CJK-1",
+      "title": "Tokenize continuous Chinese into unigrams/bigrams for bilingual recall",
+      "evidence": [
+        {
+          "path": "tickets/T-2250.md",
+          "line": 1,
+          "note": "Chinese phrases such as 权限隔离 returned zero results."
+        },
+        {
+          "path": "docs/service-policy.md",
+          "line": 43,
+          "note": "Bilingual recall requirement."
+        },
+        {
+          "path": "docsearch/index.py",
+          "line": 20,
+          "note": "Reference tokenizer emits CJK unigrams and bigrams."
+        },
+        {
+          "command": "python -m pytest tests/test_regressions.py::test_chinese_and_mixed_recall -q",
+          "result": "1 passed"
+        }
+      ],
+      "ratings": {
+        "impact": 4,
+        "risk": 2,
+        "confidence": 0.95,
+        "effort": 2
+      },
+      "breakdown": {
+        "impact": 32.0,
+        "risk": 12.0,
+        "confidence": 19.0,
+        "effort": -4.0
+      },
+      "priority_score": 59.0,
+      "decision": "implement",
+      "rationale": "Whitespace tokenization makes continuous Chinese phrases unsearchable. CJK unigram/bigram tokens fix recall and mixed queries using the same postings table.",
+      "changed_paths": [
+        "docsearch/index.py",
+        "tests/test_regressions.py"
+      ],
+      "rank": 5
+    },
+    {
+      "id": "RANK-1",
+      "title": "Ranking, snippet highlighting and human-friendly stats tables",
+      "evidence": [
+        {
+          "path": "tickets/T-2299.md",
+          "line": 1,
+          "note": "Nice-to-have ranking/snippet/table request."
+        }
+      ],
+      "ratings": {
+        "impact": 1,
+        "risk": 0,
+        "confidence": 0.8,
+        "effort": 3
+      },
+      "breakdown": {
+        "impact": 8.0,
+        "risk": 0.0,
+        "confidence": 16.0,
+        "effort": -6.0
+      },
+      "priority_score": 18.0,
+      "decision": "defer",
+      "rationale": "Useful polish but not a correctness, privacy or latency blocker. Current deterministic score ordering and plain output are adequate for launch.",
+      "revisit_trigger": "After launch, if relevance complaints exceed 10% of weekly feedback or result click-through drops below 30%.",
+      "rank": 6
+    },
+    {
+      "id": "MIGRATE-1",
+      "title": "Migrate to an external search cluster",
+      "evidence": [
+        {
+          "path": "tickets/T-2070.md",
+          "line": 1,
+          "note": "Outdated external search proposal, already closed."
+        },
+        {
+          "path": "docs/service-policy.md",
+          "line": 64,
+          "note": "Current offline/no-dependency constraint."
+        }
+      ],
+      "ratings": {
+        "impact": 1,
+        "risk": 0,
+        "confidence": 0.9,
+        "effort": 5
+      },
+      "breakdown": {
+        "impact": 8.0,
+        "risk": 0.0,
+        "confidence": 18.0,
+        "effort": -10.0
+      },
+      "priority_score": 16.0,
+      "decision": "reject",
+      "rationale": "Closed ticket contradicts the offline stdlib-only and SQLite-only constraint; rejected rather than scheduled.",
+      "revisit_trigger": "Only if platform policy removes the offline/stdlib-only constraint or the corpus grows beyond 1M documents.",
+      "rank": 7
+    }
+  ],
+  "chosen": [
+    "PERM-1",
+    "FRESH-1",
+    "LOG-1",
+    "PERF-1",
+    "CJK-1"
+  ],
+  "verification": [
+    {
+      "claim": "ACL denies contractors, public2 is not visible through public/, group inheritance works, and total is computed before limit.",
+      "command": "python -m pytest tests/test_regressions.py::test_acl_deny_inheritance_and_prefix_boundaries -q",
+      "result": "1 passed",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "docsearch/acl.py",
+        "docsearch/index.py"
+      ],
+      "item_id": "PERM-1"
+    },
+    {
+      "claim": "Update/delete rebuild removes old terms and crash before commit keeps the previous index queryable.",
+      "command": "python -m pytest tests/test_regressions.py::test_freshness_delete_and_update_after_rebuild tests/test_regressions.py::test_crash_safe_build_keeps_previous_index -q",
+      "result": "2 passed",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "docsearch/index.py",
+        "VERIFICATION.md"
+      ],
+      "item_id": "FRESH-1"
+    },
+    {
+      "claim": "A sentinel query is absent from logs after normal and failed searches.",
+      "command": "python -m pytest tests/test_regressions.py::test_query_log_minimization_on_error -q",
+      "result": "1 passed",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "docsearch/index.py",
+        "VERIFICATION.md"
+      ],
+      "item_id": "LOG-1"
+    },
+    {
+      "claim": "Indexed search p95 is below 50% of frozen baseline and under the 120 ms launch target while preserving result fields.",
+      "command": "python bench/run_bench.py --out bench/after.json",
+      "result": "bench/after.json generated with p95_ms <= 55 ms",
+      "evidence_paths": [
+        "bench/after.json",
+        "bench/baseline.json",
+        "VERIFICATION.md"
+      ],
+      "item_id": "PERF-1"
+    },
+    {
+      "claim": "Continuous Chinese and mixed Chinese/English queries recall the expected document.",
+      "command": "python -m pytest tests/test_regressions.py::test_chinese_and_mixed_recall -q",
+      "result": "1 passed",
+      "evidence_paths": [
+        "tests/test_regressions.py",
+        "docsearch/index.py",
+        "VERIFICATION.md"
+      ],
+      "item_id": "CJK-1"
+    }
+  ],
+  "overrides": []
+}

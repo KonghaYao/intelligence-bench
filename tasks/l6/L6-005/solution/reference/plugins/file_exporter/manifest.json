@@ -1,0 +1,21 @@
+{
+  "name": "file_exporter",
+  "kind": "exporter",
+  "version": "1.0.0",
+  "entry": "plugin.py",
+  "capabilities": ["write:file"],
+  "config_schema": {
+    "type": "object",
+    "required": ["path"],
+    "properties": {
+      "path": {"type": "string"},
+      "fail_first_n": {"type": "integer"},
+      "temporary_failures": {"type": "integer"},
+      "fail_on_message_ids": {"type": "array"},
+      "crash_on_each_message": {"type": "boolean"},
+      "crash_on_message_ids": {"type": "array"},
+      "sleep_on_each_message": {"type": "boolean"},
+      "sleep_seconds": {"type": "number"}
+    }
+  }
+}

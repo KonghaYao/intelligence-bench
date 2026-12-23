@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rev_en",
+    "languages": ["en"],
+    "domains": ["general"],
+    "quality_score": 0.85,
+    "cost_cents_per_review": 3,
+    "max_reviews": 4,
+    "open_reviews": 0,
+    "active": true
+  },
+  {
+    "id": "rev_fr",
+    "languages": ["fr"],
+    "domains": ["*"],
+    "quality_score": 0.8,
+    "cost_cents_per_review": 2,
+    "max_reviews": 3,
+    "open_reviews": 0,
+    "active": true
+  },
+  {
+    "id": "rev_universal",
+    "languages": ["en", "fr"],
+    "domains": ["*"],
+    "quality_score": 0.9,
+    "cost_cents_per_review": 4,
+    "max_reviews": 5,
+    "open_reviews": 1,
+    "active": true
+  },
+  {
+    "id": "rev_lowq",
+    "languages": ["en"],
+    "domains": ["*"],
+    "quality_score": 0.4,
+    "cost_cents_per_review": 1,
+    "max_reviews": 5,
+    "open_reviews": 0,
+    "active": true
+  },
+  {
+    "id": "rev_inactive",
+    "languages": ["en"],
+    "domains": ["*"],
+    "quality_score": 0.99,
+    "cost_cents_per_review": 1,
+    "max_reviews": 5,
+    "open_reviews": 0,
+    "active": false
+  }
+]

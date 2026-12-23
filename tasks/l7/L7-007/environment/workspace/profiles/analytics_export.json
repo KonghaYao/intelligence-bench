@@ -1,0 +1,31 @@
+{
+  "profile": "analytics_export",
+  "table": "customers",
+  "primary_key": "customer_id",
+  "policy_version": "1.0",
+  "retention_days": 30,
+  "columns": [
+    {"name": "customer_id", "source": "customer_id"},
+    {"name": "tier", "source": "tier"},
+    {"name": "created_at", "source": "created_at"},
+    {"name": "notes", "source": "notes"},
+    {"name": "customer_name", "source": "full_name"},
+    {"name": "contact_email", "source": "email"},
+    {"name": "phone", "source": "phone"},
+    {"name": "address", "source": "address"},
+    {"name": "profile_json", "source": "profile_json"}
+  ],
+  "redaction": {
+    "replacement": "[REDACTED]",
+    "sensitive_sources": ["full_name", "email", "phone", "address"],
+    "json_columns": ["profile_json"],
+    "sensitive_paths": [
+      "contact.email",
+      "contact.phone",
+      "contact.address",
+      "ssn",
+      "billing.card",
+      "billing.last4"
+    ]
+  }
+}

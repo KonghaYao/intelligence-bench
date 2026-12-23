@@ -1,0 +1,5 @@
+{
+  "windows": ["2026Q1", "2026Q2", "2026Q3", "2026Q4"],
+  "max_upgrades_per_window_per_region": 2,
+  "require_rollback_for_critical": true
+}

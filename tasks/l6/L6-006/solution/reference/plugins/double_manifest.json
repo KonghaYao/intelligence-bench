@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "name": "double",
+  "version": "1.0.0",
+  "module": "double_plugin.py",
+  "callable": "double",
+  "entrypoint": "double_plugin.py:double",
+  "parameters": [
+    {"name": "value", "type": "number"}
+  ],
+  "returns": {"type": "number"},
+  "whitelisted": true
+}

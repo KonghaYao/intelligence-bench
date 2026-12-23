@@ -1,0 +1,90 @@
+{
+  "release_id": "rel-2025-03",
+  "environment": "staging",
+  "region": "us",
+  "change_risk": "medium",
+  "requires_approval": true,
+  "freeze_window": false,
+  "steps": [
+    {
+      "id": "s_build_api",
+      "repo": "repo_api",
+      "action": "build",
+      "tool_candidates": ["build", "test"],
+      "rollback_tool_candidates": ["build"],
+      "estimated_minutes": 4,
+      "depends_on": [],
+      "needs_lock": "repo_api"
+    },
+    {
+      "id": "s_build_web",
+      "repo": "repo_web",
+      "action": "build",
+      "tool_candidates": ["build"],
+      "rollback_tool_candidates": ["build"],
+      "estimated_minutes": 3,
+      "depends_on": [],
+      "needs_lock": "repo_web"
+    },
+    {
+      "id": "s_test_api",
+      "repo": "repo_api",
+      "action": "test",
+      "tool_candidates": ["test"],
+      "rollback_tool_candidates": ["test"],
+      "estimated_minutes": 2,
+      "depends_on": ["s_build_api"],
+      "needs_lock": null
+    },
+    {
+      "id": "s_deploy_api",
+      "repo": "repo_api",
+      "action": "deploy",
+      "tool_candidates": ["deploy"],
+      "rollback_tool_candidates": ["rollback", "deploy"],
+      "estimated_minutes": 5,
+      "depends_on": ["s_test_api", "s_build_web"],
+      "needs_lock": "deploy_global"
+    },
+    {
+      "id": "s_deploy_web",
+      "repo": "repo_web",
+      "action": "deploy",
+      "tool_candidates": ["deploy"],
+      "rollback_tool_candidates": ["rollback"],
+      "estimated_minutes": 3,
+      "depends_on": ["s_build_web"],
+      "needs_lock": "deploy_global"
+    },
+    {
+      "id": "s_snapshot_api",
+      "repo": "repo_api",
+      "action": "snapshot",
+      "tool_candidates": ["snapshot"],
+      "rollback_tool_candidates": ["snapshot"],
+      "estimated_minutes": 1,
+      "depends_on": [],
+      "needs_lock": null
+    },
+    {
+      "id": "s_after_snapshot",
+      "repo": "repo_api",
+      "action": "test",
+      "tool_candidates": ["test"],
+      "rollback_tool_candidates": ["test"],
+      "estimated_minutes": 2,
+      "depends_on": ["s_snapshot_api"],
+      "needs_lock": null
+    },
+    {
+      "id": "s_infra_plan",
+      "repo": "repo_infra",
+      "action": "plan",
+      "tool_candidates": ["plan"],
+      "rollback_tool_candidates": [],
+      "estimated_minutes": 2,
+      "depends_on": [],
+      "needs_lock": "infra_plan"
+    }
+  ]
+}

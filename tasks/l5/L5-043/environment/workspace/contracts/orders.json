@@ -1,0 +1,54 @@
+{
+  "service": "orders",
+  "version": "2.0.0",
+  "schemas": {
+    "Order": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "note": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/orders/{id}",
+      "request_schema": null,
+      "response_schema": "users#User",
+      "status_codes": [
+        200,
+        404
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/orders",
+      "request_schema": "Order",
+      "response_schema": "Order",
+      "status_codes": [
+        201,
+        400
+      ]
+    }
+  ],
+  "depends_on": [
+    {
+      "service": "users",
+      "constraint": ">=1.0.0,<2.0.0"
+    }
+  ]
+}

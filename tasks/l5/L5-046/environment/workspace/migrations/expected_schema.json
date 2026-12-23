@@ -1,0 +1,85 @@
+{
+  "tables": {
+    "teams": {
+      "columns": {
+        "id": {
+          "type": "INTEGER",
+          "notnull": true,
+          "pk": true
+        },
+        "name": {
+          "type": "TEXT",
+          "notnull": true,
+          "pk": false
+        }
+      },
+      "indexes": []
+    },
+    "users": {
+      "columns": {
+        "id": {
+          "type": "INTEGER",
+          "notnull": true,
+          "pk": true
+        },
+        "team_id": {
+          "type": "INTEGER",
+          "notnull": true,
+          "pk": false
+        },
+        "username": {
+          "type": "TEXT",
+          "notnull": true,
+          "pk": false
+        }
+      },
+      "indexes": [
+        "idx_users_team"
+      ]
+    },
+    "orders": {
+      "columns": {
+        "id": {
+          "type": "INTEGER",
+          "notnull": true,
+          "pk": true
+        },
+        "user_id": {
+          "type": "INTEGER",
+          "notnull": true,
+          "pk": false
+        },
+        "amount": {
+          "type": "REAL",
+          "notnull": true,
+          "pk": false
+        }
+      },
+      "indexes": [
+        "idx_orders_user"
+      ]
+    },
+    "audit": {
+      "columns": {
+        "id": {
+          "type": "INTEGER",
+          "notnull": true,
+          "pk": true
+        },
+        "event": {
+          "type": "TEXT",
+          "notnull": true,
+          "pk": false
+        },
+        "payload": {
+          "type": "BLOB",
+          "notnull": false,
+          "pk": false
+        }
+      },
+      "indexes": [
+        "idx_audit_event"
+      ]
+    }
+  }
+}

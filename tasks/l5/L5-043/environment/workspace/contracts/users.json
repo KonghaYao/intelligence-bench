@@ -1,0 +1,55 @@
+{
+  "service": "users",
+  "version": "1.2.0",
+  "schemas": {
+    "User": {
+      "type": "object",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/users",
+      "request_schema": null,
+      "response_schema": "User",
+      "status_codes": [
+        200
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "request_schema": "User",
+      "response_schema": "User",
+      "status_codes": [
+        201,
+        400
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/users/{id}",
+      "request_schema": null,
+      "response_schema": "User",
+      "status_codes": [
+        200,
+        404
+      ]
+    }
+  ]
+}

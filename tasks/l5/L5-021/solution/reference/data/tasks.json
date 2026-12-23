@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "required_skills": ["sql"],
+    "required_tools": ["db"],
+    "priority": 1,
+    "max_cost": 5,
+    "max_latency_ms": 800
+  },
+  {
+    "id": "t2",
+    "required_skills": ["python"],
+    "required_tools": ["shell"],
+    "priority": 1,
+    "max_cost": 3,
+    "max_latency_ms": 400
+  },
+  {
+    "id": "t3",
+    "required_skills": ["rust"],
+    "required_tools": ["cargo"],
+    "priority": 2,
+    "max_cost": 10,
+    "max_latency_ms": 1000
+  }
+]

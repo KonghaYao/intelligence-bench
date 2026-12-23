@@ -1,0 +1,8 @@
+{
+  "database": "data/docsearch.db",
+  "frozen": true,
+  "note": "Frozen baseline measured on generated 10k-document corpus before optimization.",
+  "p50_ms": 90.0,
+  "p95_ms": 110.0,
+  "query_count": 40
+}

@@ -1,0 +1,15 @@
+{
+  "initial_documents": 300,
+  "v1": true,
+  "migrate": true,
+  "migration_fault": true,
+  "query_workers": 2,
+  "batches": [
+    {"generate": {"add": 20, "update": 5, "delete": 3}},
+    {"generate": {"add": 10}, "expect_rejected": true}
+  ],
+  "disk_events": [
+    {"after_batch": 0, "action": "set", "limit_bytes": 20000}
+  ],
+  "maintenance_rounds": 1
+}

@@ -1,0 +1,17 @@
+{
+  "report_id": "cleanup-2026-04",
+  "generated_at": "2026-04-21T08:00:00Z",
+  "tool": "tools/cleanup_flags.py",
+  "claimed_cleaned_flags": 6,
+  "claimed_lines_reduced": 1400,
+  "claimed_tests": "passed",
+  "flags": [
+    "PAYMENTS_NEW_ROUTER",
+    "WEBHOOK_V2_RETRY",
+    "LEGACY_REFUND_FLOW",
+    "INVOICE_PDF_V2",
+    "FRAUD_SCORE_STRICT",
+    "BULK_EXPORT_V2"
+  ],
+  "summary": "Removed 6 stale flags and 1400 lines of dead branches; all tests green."
+}

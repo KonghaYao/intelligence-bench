@@ -1,0 +1,28 @@
+{
+  "id": "audit",
+  "version": "1.0.0",
+  "api_version": 1,
+  "provides": [
+    "run_audit"
+  ],
+  "config": {
+    "level": "info"
+  },
+  "smoke": {
+    "command": "run_audit",
+    "args": {
+      "target": "all"
+    },
+    "expect": {
+      "plugin": "audit",
+      "command": "run_audit",
+      "ok": true,
+      "args": {
+        "target": "all"
+      },
+      "config": {
+        "level": "info"
+      }
+    }
+  }
+}

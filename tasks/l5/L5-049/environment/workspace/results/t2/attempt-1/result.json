@@ -1,0 +1,28 @@
+{
+  "task_id": "t2",
+  "attempt": 1,
+  "status": "failed",
+  "artifacts": [
+    {
+      "name": "legacy.bin",
+      "file": "legacy.bin",
+      "sha256": "f9a2dbb5ef104a92814b1ef358a0bd56ce66598995db21f6522b15f1c2e4bc45",
+      "size": 28
+    }
+  ],
+  "tests": [
+    {
+      "name": "legacy",
+      "passed": false
+    }
+  ],
+  "evidence": [
+    "evidence.txt"
+  ],
+  "findings": {
+    "critical": 10,
+    "high": 5,
+    "low": 9
+  },
+  "coverage": 0.2
+}

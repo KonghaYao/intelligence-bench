@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generated": "2026-01-10",
+  "advisories": [
+    {
+      "id": "ADV-SJ-2025-001",
+      "package": "safejson",
+      "title": "Non-standard NaN/Infinity constants accepted by parser",
+      "severity": "high",
+      "affected_versions": ["1.0.0"],
+      "fixed_version": "2.0.0"
+    },
+    {
+      "id": "ADV-SJ-2025-002",
+      "package": "safejson",
+      "title": "Legacy canonical encoder does not escape control characters reliably",
+      "severity": "medium",
+      "affected_versions": ["1.0.0"],
+      "fixed_version": "2.0.0"
+    }
+  ]
+}

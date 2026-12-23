@@ -1,0 +1,1 @@
+{"current_version":1,"target_version":5,"release_capacity":3,"changes":[{"id":"a","kind":"api","window":[1,2],"requires":[],"breaking":false,"cost":2,"replacement":null},{"id":"b","kind":"schema","window":[2,4],"requires":["a"],"breaking":true,"cost":2,"replacement":"a"},{"id":"c","kind":"auth","window":[1,5],"requires":["b"],"breaking":false,"cost":1,"replacement":null}]}

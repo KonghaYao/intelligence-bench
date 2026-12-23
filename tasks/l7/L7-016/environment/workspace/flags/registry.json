@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "flags": [
+    {
+      "name": "PAYMENTS_NEW_ROUTER",
+      "description": "Route card payments through the new router; disabling must fail closed",
+      "owner": "payments",
+      "default": true,
+      "safety_critical": true,
+      "risk_category": "fail_closed",
+      "created": "2025-09-01"
+    },
+    {
+      "name": "WEBHOOK_V2_RETRY",
+      "description": "Retry outbound payment webhooks with the v2 delivery pipeline",
+      "owner": "webhooks",
+      "default": false,
+      "safety_critical": true,
+      "risk_category": "delivery_reliability",
+      "created": "2025-10-12"
+    },
+    {
+      "name": "LEGACY_REFUND_FLOW",
+      "description": "Enable batch refund degradation fallback during processor incidents",
+      "owner": "refunds",
+      "default": false,
+      "safety_critical": false,
+      "risk_category": "degradation_path",
+      "created": "2025-11-03"
+    },
+    {
+      "name": "INVOICE_PDF_V2",
+      "description": "Render invoice PDFs with the v2 template",
+      "owner": "billing",
+      "default": false,
+      "safety_critical": false,
+      "risk_category": "ui_format",
+      "created": "2025-11-20"
+    },
+    {
+      "name": "FRAUD_SCORE_STRICT",
+      "description": "Require manual review for borderline fraud scores",
+      "owner": "risk",
+      "default": true,
+      "safety_critical": true,
+      "risk_category": "fraud_control",
+      "created": "2025-12-01"
+    },
+    {
+      "name": "BULK_EXPORT_V2",
+      "description": "Legacy bulk export endpoint (no remaining callers)",
+      "owner": "ops",
+      "default": false,
+      "safety_critical": false,
+      "risk_category": "unused_export",
+      "created": "2025-06-15"
+    },
+    {
+      "name": "EXPRESS_SHIPPING",
+      "description": "Offer express shipping at checkout",
+      "owner": "shipping",
+      "default": false,
+      "safety_critical": false,
+      "risk_category": "shipping_mode",
+      "created": "2025-08-08"
+    },
+    {
+      "name": "GIFT_WRAP",
+      "description": "Offer optional gift wrapping",
+      "owner": "checkout",
+      "default": true,
+      "safety_critical": false,
+      "risk_category": "checkout_option",
+      "created": "2025-08-08"
+    }
+  ]
+}

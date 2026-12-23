@@ -1,0 +1,38 @@
+{
+  "scripts": [
+    {
+      "id": "c_orders",
+      "team": "team-alpha",
+      "depends_on": [
+        "b_users"
+      ],
+      "file": "c_orders.sql",
+      "sha256": "07feb673f74b5b1cced1a05f41e75539c9fc051fafac843e0bf840f614029f0c"
+    },
+    {
+      "id": "d_audit",
+      "team": "team-beta",
+      "depends_on": [
+        "a_init"
+      ],
+      "file": "d_audit.sql",
+      "sha256": "b58b48d8d6d5ed57cb084308b3b448325e4a60266a96ed6c5393c4959a9a64c2"
+    },
+    {
+      "id": "a_init",
+      "team": "team-alpha",
+      "depends_on": [],
+      "file": "a_init.sql",
+      "sha256": "743f6e755fb2c2ef6ebca28cf9fb25405d0e20c0d1e305a3f4dcfcd97b35cb8f"
+    },
+    {
+      "id": "b_users",
+      "team": "team-beta",
+      "depends_on": [
+        "a_init"
+      ],
+      "file": "b_users.sql",
+      "sha256": "6c4b48f4afea6b87a5a8554dbfc37a12f5fcbb2f5f437060e32f082007b73565"
+    }
+  ]
+}

@@ -3,5 +3,5 @@ __pycache__/
 .venv/
 .env
 .env.*
-runs/
+/runs/
 models/

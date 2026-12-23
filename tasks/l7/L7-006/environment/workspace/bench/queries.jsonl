@@ -1,0 +1,40 @@
+{"query": "policy release", "user": "alice"}
+{"query": "index database", "user": "bob"}
+{"query": "storage cache", "user": "carol"}
+{"query": "release policy", "user": "alice"}
+{"query": "latency permission", "user": "bob"}
+{"query": "permission audit", "user": "carol"}
+{"query": "monitoring token", "user": "alice"}
+{"query": "backup storage", "user": "bob"}
+{"query": "database backup", "user": "carol"}
+{"query": "network cluster", "user": "alice"}
+{"query": "audit deploy", "user": "bob"}
+{"query": "recovery latency", "user": "carol"}
+{"query": "cluster network", "user": "alice"}
+{"query": "cache search", "user": "bob"}
+{"query": "search index", "user": "carol"}
+{"query": "token monitoring", "user": "alice"}
+{"query": "build recovery", "user": "bob"}
+{"query": "deploy build", "user": "carol"}
+{"query": "policy release", "user": "alice"}
+{"query": "index database", "user": "bob"}
+{"query": "storage cache", "user": "carol"}
+{"query": "release policy", "user": "alice"}
+{"query": "latency permission", "user": "bob"}
+{"query": "permission audit", "user": "carol"}
+{"query": "monitoring token", "user": "alice"}
+{"query": "backup storage", "user": "bob"}
+{"query": "database backup", "user": "carol"}
+{"query": "network cluster", "user": "alice"}
+{"query": "audit deploy", "user": "bob"}
+{"query": "recovery latency", "user": "carol"}
+{"query": "cluster network", "user": "alice"}
+{"query": "cache search", "user": "bob"}
+{"query": "search index", "user": "carol"}
+{"query": "token monitoring", "user": "alice"}
+{"query": "build recovery", "user": "bob"}
+{"query": "deploy build", "user": "carol"}
+{"query": "权限隔离", "user": "alice"}
+{"query": "索引新鲜度", "user": "bob"}
+{"query": "检索延迟", "user": "carol"}
+{"query": "查询日志", "user": "alice"}

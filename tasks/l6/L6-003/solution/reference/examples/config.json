@@ -1,0 +1,11 @@
+{
+  "backend": "json",
+  "data_dir": "data",
+  "plugins": [
+    {
+      "name": "simple_exporter",
+      "path": "plugins/simple_exporter",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"format_version":1,"id":"legacy-1","doc_id":"legacy-demo","type":"set_title","data":{"title":"Old Log"}}
+{"format_version":1,"id":"legacy-2","doc_id":"legacy-demo","type":"put_block","data":{"block_id":"b1","text":"compatible"}}

@@ -1,0 +1,24 @@
+{
+  "config": {
+    "max_entries": 0,
+    "prefetch": true,
+    "runs": 1,
+    "ttl_sec": 30,
+    "warmup": false
+  },
+  "date": "2025-02-12",
+  "error_rate": 0.0,
+  "hit_rate": 0.91,
+  "import_peak_memory_mb": 38.9,
+  "latency_ms": {
+    "p50": 0.48,
+    "p95": 0.8,
+    "p99": 2.9
+  },
+  "notes": "单次运行且未预热，p50 最低但 p99 含导入冷启动；stale_reads=6。",
+  "peak_memory_mb": 44.5,
+  "profile": "fixed-mix-v1",
+  "run_id": "exp-2025-02-12-t30-prefetch",
+  "stale_reads": 6,
+  "throughput_rps": 861.0
+}

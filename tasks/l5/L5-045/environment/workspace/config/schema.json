@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "required": [
+    "service",
+    "db",
+    "cache"
+  ],
+  "properties": {
+    "service": {
+      "type": "object",
+      "required": [
+        "name",
+        "owner",
+        "replicas"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "owner": {
+          "type": "string"
+        },
+        "replicas": {
+          "type": "integer"
+        }
+      }
+    },
+    "db": {
+      "type": "object",
+      "required": [
+        "host",
+        "port",
+        "password"
+      ],
+      "properties": {
+        "host": {
+          "type": "string"
+        },
+        "port": {
+          "type": "integer"
+        },
+        "pool": {
+          "type": "integer"
+        },
+        "password": {
+          "type": "string"
+        }
+      }
+    },
+    "cache": {
+      "type": "object",
+      "required": [
+        "ttl",
+        "token"
+      ],
+      "properties": {
+        "ttl": {
+          "type": "integer"
+        },
+        "token": {
+          "type": "string"
+        }
+      }
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "debug": {
+          "type": "boolean"
+        }
+      }
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "allowed_origins": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "secret_keys": [
+    "password",
+    "token"
+  ]
+}

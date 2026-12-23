@@ -1,0 +1,3 @@
+{"event_id": "evt-1001", "type": "email", "recipient": "alice@example.invalid", "payload": {"subject": "Welcome", "body": "Account ready"}}
+{"event_id": "evt-1002", "type": "webhook", "recipient": "https://hooks.example.invalid/ops", "payload": {"kind": "deploy", "release": "2026.11.1"}}
+{"event_id": "evt-1003", "type": "email", "recipient": "bob@example.invalid", "payload": {"subject": "Digest", "body": "Weekly summary"}}

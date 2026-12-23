@@ -1,0 +1,16 @@
+{
+  "usages": [
+    {
+      "site": "app/a.py",
+      "symbol": "Client.oldConnect"
+    },
+    {
+      "site": "app/b.py",
+      "symbol": "LegacyClient"
+    },
+    {
+      "site": "app/c.py",
+      "symbol": "Client.connect"
+    }
+  ]
+}

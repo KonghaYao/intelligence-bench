@@ -1,6 +1,6 @@
 # intelligence-bench 候选题索引
 
-本目录保存 intelligence-bench 的 501 条候选题，按层级拆分为 `l1.jsonl` 至 `l8.jsonl` 八个 JSONL 文件，并由 `manifest.json` 记录数量、能力分布、来源统计与文件 SHA-256。候选题集用于后续的形式化核验与 Harbor 任务转换，**不是正式评测包**；候选阶段仅做过本地难度校准试跑，未形成正式评测结果。
+本目录保存 intelligence-bench 的 501 条候选题，按层级拆分为 `l1.jsonl` 至 `l8.jsonl` 八个 JSONL 文件，并由 `manifest.json` 记录数量、能力分布、来源统计与文件 SHA-256。候选题集用于形式化核验与 Harbor 任务转换的源记录：其中 **L5–L8 共 101 题已转换为 `tasks/l5`–`tasks/l8` 下的正式 Harbor 任务包**（见 `tasks/README.md` 与 `registry.json` 的 `formal_tasks`），本目录 JSONL 保持候选源内容不变；L1–L4 仍停留在候选阶段。候选目录本身不是正式评测包，候选阶段仅做过本地难度校准试跑，未形成正式评测结果。
 
 ## 一、文件
 
@@ -69,8 +69,8 @@
 
 候选题索引只保证结构、配额、能力分布与来源标注符合规范，**不等同于正式题目或正式 Harbor 任务包**：
 
-- 当前目录没有 `task.toml`、`instruction.md`、`tests/`、`solution/` 等 Harbor 任务结构，需后续逐题转换。
-- L1/L2 与 L5–L8 的参考答案与验收条件仍只作文本记录；L3/L4 参考实现已分别对照 HumanEval+、BigCodeBench 与 TACO 官方测试集复核通过，但隐藏测试与验收脚本尚未转换为仓库内可执行的 Harbor 测试，仍可能存在表述歧义或环境差异。
+- **L5–L8（101 题）**：已另行转换为 `tasks/l5`–`tasks/l8` 下的正式 Harbor 任务包，每包含 `instruction.md`、`task.toml`、可复现环境与 fixture/baseline、参考实现（L8-001 为原创研究题，无参考突破解）及隐藏验收测试；已通过 `scripts/validate_tasks.py` 静态校验与 `scripts/verify_formal_tasks.py` 本地无 Docker 参考验收。正式任务状态以 `registry.json` 的 `formal_tasks` 与 `tasks/l*/manifest.json` 为准；尚未执行真实 Docker/Harbor 原生运行或正式模型评测，L8-001 最终成绩仍需两名独立专家评审。
+- **L1–L4（400 题）**：仍为候选阶段，本目录没有对应的 `task.toml`、`instruction.md`、`tests/`、`solution/` Harbor 任务结构，需后续逐题转换；L3/L4 参考实现已分别对照 HumanEval+、BigCodeBench 与 TACO 官方测试集复核通过，但隐藏测试与验收脚本尚未转换为仓库内可执行的 Harbor 测试，仍可能存在表述歧义或环境差异。
 - 当前 L3/L4 选题仅使用本地候选试跑做过难度校准，尚未进行正式模型评测与完整区分度分析；在完成逐题核验与正式实测前，不得把候选题直接当作正式评测结果使用。
 
 ## 六、校验
@@ -80,6 +80,7 @@
 ```bash
 python3 -B scripts/validate_candidates.py
 python3 -B scripts/validate_registry.py
+python3 -B scripts/validate_tasks.py
 python3 -B -m unittest discover -s tests -v
 ```
 

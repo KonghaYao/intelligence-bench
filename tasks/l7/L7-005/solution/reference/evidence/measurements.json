@@ -1,0 +1,23 @@
+{
+  "measured_with": "python3 tests/test_release_readiness.py and tools/fault_inject.py",
+  "token_leak": {
+    "before": {"log_occurrences": 2, "audit_occurrences": 2, "stderr_occurrences": 2},
+    "after": {"log_occurrences": 0, "audit_occurrences": 0, "stderr_occurrences": 0}
+  },
+  "crash_recovery": {
+    "before": {"accepted": 2, "delivered_after_restart": 1, "lost": 1},
+    "after": {"accepted": 2, "delivered_after_restart": 2, "lost": 0}
+  },
+  "duplicate_delivery": {
+    "before": {"effective_side_effects": 2, "idempotency_key": null},
+    "after": {"effective_side_effects": 1, "idempotency_key": "stable-sha256"}
+  },
+  "failed_downstream_10s": {
+    "before": {"attempts": 50, "busy_retry": true, "other_event_blocked_seconds": 0},
+    "after": {"attempts": 5, "backoff": "exponential_bounded", "other_event_blocked_seconds": 0}
+  },
+  "hanging_downstream": {
+    "before": {"blocked_seconds": 124, "timeout_used": false},
+    "after": {"timeout_seconds": 2.0, "other_event_blocked_seconds": 0}
+  }
+}

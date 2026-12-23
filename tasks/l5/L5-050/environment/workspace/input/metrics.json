@@ -1,0 +1,10 @@
+{
+  "definitions": {
+    "zeta_customer_count": "SELECT COUNT(*) FROM customers",
+    "alpha_score_total": "SELECT SUM(score) FROM customers"
+  },
+  "expected": {
+    "zeta_customer_count": 3,
+    "alpha_score_total": 24.0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Canonical v1 records used to materialize the bundled v1 fixture",
+  "records": [
+    ["alpha", "one"],
+    ["beta", "two"],
+    ["gamma", "three"],
+    ["alpha", "one-updated"],
+    ["delta", "four"]
+  ]
+}

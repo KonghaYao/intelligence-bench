@@ -1,0 +1,104 @@
+[
+  {
+    "id": "t_summarize",
+    "capabilities": ["summarize"],
+    "input_schema": {
+      "text": {"type": "string", "required": true, "max_length": 500},
+      "max_words": {"type": "integer", "default": 50, "min": 1, "max": 200}
+    },
+    "cost_cents": 4,
+    "timeout_ms": 800,
+    "rate_limit": 5,
+    "health": "healthy",
+    "priority": 1,
+    "regions": ["global"],
+    "retries": 1,
+    "fallback": ["t_summarize_backup"],
+    "simulate_fail_count": 0
+  },
+  {
+    "id": "t_summarize_backup",
+    "capabilities": ["summarize"],
+    "input_schema": {
+      "text": {"type": "string", "required": true},
+      "max_words": {"type": "integer", "default": 40, "min": 1, "max": 100}
+    },
+    "cost_cents": 6,
+    "timeout_ms": 1200,
+    "rate_limit": 5,
+    "health": "degraded",
+    "priority": 2,
+    "regions": ["us"],
+    "retries": 0,
+    "fallback": [],
+    "simulate_fail_count": 0
+  },
+  {
+    "id": "t_extract_eu",
+    "capabilities": ["extract"],
+    "input_schema": {
+      "url": {"type": "string", "required": true, "max_length": 200},
+      "format": {"type": "string", "default": "json", "enum": ["json", "csv"]}
+    },
+    "cost_cents": 5,
+    "timeout_ms": 600,
+    "rate_limit": 3,
+    "health": "healthy",
+    "priority": 1,
+    "regions": ["eu"],
+    "retries": 1,
+    "fallback": ["t_extract_flaky"],
+    "simulate_fail_count": 0
+  },
+  {
+    "id": "t_extract_flaky",
+    "capabilities": ["extract"],
+    "input_schema": {
+      "url": {"type": "string", "required": true, "max_length": 200},
+      "format": {"type": "string", "default": "json", "enum": ["json", "csv"]}
+    },
+    "cost_cents": 3,
+    "timeout_ms": 500,
+    "rate_limit": 3,
+    "health": "healthy",
+    "priority": 2,
+    "regions": ["eu", "us"],
+    "retries": 1,
+    "fallback": [],
+    "simulate_fail_count": 2
+  },
+  {
+    "id": "t_translate",
+    "capabilities": ["translate"],
+    "input_schema": {
+      "text": {"type": "string", "required": true},
+      "target_lang": {"type": "string", "required": true, "enum": ["zh", "en", "fr"]}
+    },
+    "cost_cents": 2,
+    "timeout_ms": 400,
+    "rate_limit": 4,
+    "health": "healthy",
+    "priority": 1,
+    "regions": ["global"],
+    "retries": 0,
+    "fallback": [],
+    "simulate_fail_count": 0
+  },
+  {
+    "id": "t_down",
+    "capabilities": ["translate"],
+    "input_schema": {
+      "text": {"type": "string", "required": true},
+      "target_lang": {"type": "string", "required": true}
+    },
+    "cost_cents": 1,
+    "timeout_ms": 100,
+    "rate_limit": 10,
+    "health": "down",
+    "priority": 0,
+    "regions": ["global"],
+    "retries": 0,
+    "fallback": [],
+    "simulate_fail_count": 0
+  }
+]

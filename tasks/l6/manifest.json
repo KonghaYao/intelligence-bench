@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "intelligence-bench",
+  "level": "L6",
+  "status": "formal",
+  "total": 30,
+  "tasks": [
+    {
+      "id": "L6-001",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "插件化数据同步平台的架构演进",
+      "path": "tasks/l6/L6-001",
+      "status": "formal"
+    },
+    {
+      "id": "L6-002",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "多租户计量计费引擎的模块边界与账本一致性",
+      "path": "tasks/l6/L6-002",
+      "status": "formal"
+    },
+    {
+      "id": "L6-003",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "本地优先协同文档内核的分层架构与离线恢复",
+      "path": "tasks/l6/L6-003",
+      "status": "formal"
+    },
+    {
+      "id": "L6-004",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "构建缓存控制平面的边界划分与故障恢复",
+      "path": "tasks/l6/L6-004",
+      "status": "formal"
+    },
+    {
+      "id": "L6-005",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "可热插拔遥测流水线的插件隔离与配置演进",
+      "path": "tasks/l6/L6-005",
+      "status": "formal"
+    },
+    {
+      "id": "L6-006",
+      "capabilities": [
+        "L6.1"
+      ],
+      "title": "策略规则引擎从单文件到可扩展内核准的长期演进",
+      "path": "tasks/l6/L6-006",
+      "status": "formal"
+    },
+    {
+      "id": "L6-007",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "配置中心跨版本演进规划器",
+      "path": "tasks/l6/L6-007",
+      "status": "formal"
+    },
+    {
+      "id": "L6-008",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "多版本协议共存演进与灰度计划",
+      "path": "tasks/l6/L6-008",
+      "status": "formal"
+    },
+    {
+      "id": "L6-009",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "单体拆分跨版本路线图与阶段门禁",
+      "path": "tasks/l6/L6-009",
+      "status": "formal"
+    },
+    {
+      "id": "L6-010",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "设备固件 OTA 版本列车规划与回滚仿真",
+      "path": "tasks/l6/L6-010",
+      "status": "formal"
+    },
+    {
+      "id": "L6-011",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "数据湖表结构跨版本演进与回填编排",
+      "path": "tasks/l6/L6-011",
+      "status": "formal"
+    },
+    {
+      "id": "L6-012",
+      "capabilities": [
+        "L6.2"
+      ],
+      "title": "SDK 主版本演进与弃用生命周期治理",
+      "path": "tasks/l6/L6-012",
+      "status": "formal"
+    },
+    {
+      "id": "L6-013",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "日志采集器的断点续传与崩溃恢复",
+      "path": "tasks/l6/L6-013",
+      "status": "formal"
+    },
+    {
+      "id": "L6-014",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "SQLite 任务租约框架与故障接管",
+      "path": "tasks/l6/L6-014",
+      "status": "formal"
+    },
+    {
+      "id": "L6-015",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "周期指标聚合的水位线与迟到恢复",
+      "path": "tasks/l6/L6-015",
+      "status": "formal"
+    },
+    {
+      "id": "L6-016",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "多版本数据迁移编排器的中断续跑与回滚",
+      "path": "tasks/l6/L6-016",
+      "status": "formal"
+    },
+    {
+      "id": "L6-017",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "长时仿真检查点链与确定性续算",
+      "path": "tasks/l6/L6-017",
+      "status": "formal"
+    },
+    {
+      "id": "L6-018",
+      "capabilities": [
+        "L6.3"
+      ],
+      "title": "长期巡检代理的事件状态机与中断恢复",
+      "path": "tasks/l6/L6-018",
+      "status": "formal"
+    },
+    {
+      "id": "L6-019",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "边缘配置代理的自愈回滚与漂移修复",
+      "path": "tasks/l6/L6-019",
+      "status": "formal"
+    },
+    {
+      "id": "L6-020",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "持久任务队列的毒消息隔离与幂等恢复",
+      "path": "tasks/l6/L6-020",
+      "status": "formal"
+    },
+    {
+      "id": "L6-021",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "日志段存储的损坏检测与副本修复",
+      "path": "tasks/l6/L6-021",
+      "status": "formal"
+    },
+    {
+      "id": "L6-022",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "备份编排器的失败快照修复与恢复演练",
+      "path": "tasks/l6/L6-022",
+      "status": "formal"
+    },
+    {
+      "id": "L6-023",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "数据库迁移守护器的漂移检测与失败回滚",
+      "path": "tasks/l6/L6-023",
+      "status": "formal"
+    },
+    {
+      "id": "L6-024",
+      "capabilities": [
+        "L6.4"
+      ],
+      "title": "对账补偿服务的异常修复与幂等重放",
+      "path": "tasks/l6/L6-024",
+      "status": "formal"
+    },
+    {
+      "id": "L6-025",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "订单履约引擎的分区租约与自适应重平衡演进",
+      "path": "tasks/l6/L6-025",
+      "status": "formal"
+    },
+    {
+      "id": "L6-026",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "文档同步引擎的因果操作日志与自适应压缩演进",
+      "path": "tasks/l6/L6-026",
+      "status": "formal"
+    },
+    {
+      "id": "L6-027",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "边缘遥测代理的分段存储与能耗感知策略演进",
+      "path": "tasks/l6/L6-027",
+      "status": "formal"
+    },
+    {
+      "id": "L6-028",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "本地搜索索引的不可变分段与压力感知合并演进",
+      "path": "tasks/l6/L6-028",
+      "status": "formal"
+    },
+    {
+      "id": "L6-029",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "特征计算平台的热温冷分层与在线版本演进",
+      "path": "tasks/l6/L6-029",
+      "status": "formal"
+    },
+    {
+      "id": "L6-030",
+      "capabilities": [
+        "L6.5"
+      ],
+      "title": "构建缓存协调器的分片路由与成本感知淘汰演进",
+      "path": "tasks/l6/L6-030",
+      "status": "formal"
+    }
+  ]
+}

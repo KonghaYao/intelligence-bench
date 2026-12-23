@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ann_en_1",
+    "languages": ["en"],
+    "domains": ["general", "medical"],
+    "quality_score": 0.9,
+    "cost_cents_per_task": 4,
+    "max_tasks": 5,
+    "open_tasks": 0,
+    "active": true
+  },
+  {
+    "id": "ann_en_2",
+    "languages": ["en"],
+    "domains": ["general"],
+    "quality_score": 0.85,
+    "cost_cents_per_task": 3,
+    "max_tasks": 3,
+    "open_tasks": 1,
+    "active": true
+  },
+  {
+    "id": "ann_fr_1",
+    "languages": ["fr"],
+    "domains": ["general"],
+    "quality_score": 0.8,
+    "cost_cents_per_task": 5,
+    "max_tasks": 4,
+    "open_tasks": 0,
+    "active": true
+  },
+  {
+    "id": "ann_multi",
+    "languages": ["en", "fr"],
+    "domains": ["general", "medical"],
+    "quality_score": 0.95,
+    "cost_cents_per_task": 6,
+    "max_tasks": 4,
+    "open_tasks": 0,
+    "active": true
+  },
+  {
+    "id": "ann_lowq",
+    "languages": ["en"],
+    "domains": ["general"],
+    "quality_score": 0.5,
+    "cost_cents_per_task": 2,
+    "max_tasks": 5,
+    "open_tasks": 0,
+    "active": true
+  },
+  {
+    "id": "ann_inactive",
+    "languages": ["en", "fr"],
+    "domains": ["general"],
+    "quality_score": 0.99,
+    "cost_cents_per_task": 1,
+    "max_tasks": 5,
+    "open_tasks": 0,
+    "active": false
+  },
+  {
+    "id": "ann_pt",
+    "languages": ["pt"],
+    "domains": ["general"],
+    "quality_score": 0.9,
+    "cost_cents_per_task": 2,
+    "max_tasks": 3,
+    "open_tasks": 0,
+    "active": true
+  }
+]

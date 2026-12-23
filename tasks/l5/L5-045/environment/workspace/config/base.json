@@ -1,0 +1,24 @@
+{
+  "service": {
+    "name": "billing-api",
+    "owner": "平台运维",
+    "replicas": 2
+  },
+  "db": {
+    "host": "base.db.internal",
+    "pool": 5,
+    "password": "vault://secret/billing/db"
+  },
+  "cache": {
+    "ttl": 300,
+    "token": "env:BILLING_CACHE_TOKEN"
+  },
+  "flags": {
+    "debug": false
+  },
+  "features": {
+    "allowed_origins": [
+      "https://app.example.com"
+    ]
+  }
+}

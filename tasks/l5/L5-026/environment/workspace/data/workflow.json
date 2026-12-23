@@ -1,0 +1,81 @@
+{
+  "max_parallel": 3,
+  "budget_cents": 200,
+  "documents": [
+    {"id": "doc_contract", "pages": 6, "language": "en"},
+    {"id": "doc_invoice", "pages": 3, "language": "fr"},
+    {"id": "doc_scan", "pages": 2, "language": "en"}
+  ],
+  "steps": [
+    {
+      "id": "s_ocr_contract",
+      "document": "doc_contract",
+      "capability": "ocr",
+      "priority": 1,
+      "depends_on": []
+    },
+    {
+      "id": "s_ocr_invoice",
+      "document": "doc_invoice",
+      "capability": "ocr",
+      "priority": 2,
+      "depends_on": []
+    },
+    {
+      "id": "s_translate_contract",
+      "document": "doc_contract",
+      "capability": "translate",
+      "priority": 1,
+      "depends_on": ["s_ocr_contract"]
+    },
+    {
+      "id": "s_translate_invoice",
+      "document": "doc_invoice",
+      "capability": "translate",
+      "priority": 2,
+      "depends_on": ["s_ocr_invoice"]
+    },
+    {
+      "id": "s_proof_contract",
+      "document": "doc_contract",
+      "capability": "proofread",
+      "priority": 3,
+      "depends_on": ["s_translate_contract"]
+    },
+    {
+      "id": "s_summarize_scan",
+      "document": "doc_scan",
+      "capability": "summarize",
+      "priority": 2,
+      "depends_on": []
+    },
+    {
+      "id": "s_caption_scan",
+      "document": "doc_scan",
+      "capability": "caption",
+      "priority": 4,
+      "depends_on": []
+    },
+    {
+      "id": "s_after_caption",
+      "document": "doc_scan",
+      "capability": "summarize",
+      "priority": 5,
+      "depends_on": ["s_caption_scan"]
+    },
+    {
+      "id": "s_cycle_a",
+      "document": "doc_scan",
+      "capability": "summarize",
+      "priority": 6,
+      "depends_on": ["s_cycle_b"]
+    },
+    {
+      "id": "s_cycle_b",
+      "document": "doc_scan",
+      "capability": "summarize",
+      "priority": 6,
+      "depends_on": ["s_cycle_a"]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "rule_version": "2024.1",
+  "modules": [
+    {
+      "name": "adult_ops_module",
+      "imports": [],
+      "exports": ["adult_ops"],
+      "rules": [
+        {
+          "id": "adult_ops",
+          "priority": 10,
+          "when": {
+            "op": "and",
+            "args": [
+              {
+                "op": "ge",
+                "args": [
+                  {"op": "field", "args": ["age"]},
+                  {"op": "const", "args": [18]}
+                ]
+              },
+              {
+                "op": "in",
+                "args": [
+                  {"op": "field", "args": ["role"]},
+                  {"op": "const", "args": [["admin", "ops"]]}
+                ]
+              }
+            ]
+          },
+          "then": {"decision": "allow"}
+        }
+      ]
+    }
+  ]
+}

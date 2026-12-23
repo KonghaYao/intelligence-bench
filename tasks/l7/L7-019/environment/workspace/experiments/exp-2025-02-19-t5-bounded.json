@@ -1,0 +1,24 @@
+{
+  "config": {
+    "max_entries": 64,
+    "prefetch": false,
+    "runs": 3,
+    "ttl_sec": 5,
+    "warmup": true
+  },
+  "date": "2025-02-19",
+  "error_rate": 0.0,
+  "hit_rate": 0.76,
+  "import_peak_memory_mb": 22.2,
+  "latency_ms": {
+    "p50": 0.6,
+    "p95": 0.93,
+    "p99": 1.35
+  },
+  "notes": "有界 LRU 内存最低，TTL=5 仍略超 2 秒上限。",
+  "peak_memory_mb": 31.5,
+  "profile": "fixed-mix-v1",
+  "run_id": "exp-2025-02-19-t5-bounded",
+  "stale_reads": 1,
+  "throughput_rps": 726.0
+}

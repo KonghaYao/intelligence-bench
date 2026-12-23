@@ -1,0 +1,40 @@
+[
+  {
+    "id": "req-1",
+    "capability": "summarize",
+    "input": {"text": "Quarterly revenue grew across every region.", "max_words": 60},
+    "constraints": {"max_cost_cents": 8, "max_timeout_ms": 1000, "max_retries": 1},
+    "preferred_tool": "t_summarize"
+  },
+  {
+    "id": "req-2",
+    "capability": "extract",
+    "input": {"url": "https://example.com/data", "format": "csv"},
+    "constraints": {"region": "eu", "max_cost_cents": 6, "max_retries": 1},
+    "preferred_tool": "t_extract_flaky"
+  },
+  {
+    "id": "req-3",
+    "capability": "translate",
+    "input": {"text": "hello", "target_lang": "zh"},
+    "constraints": {"max_cost_cents": 2, "max_retries": 0}
+  },
+  {
+    "id": "req-4",
+    "capability": "translate",
+    "input": {"text": "hi", "target_lang": "de"},
+    "constraints": {}
+  },
+  {
+    "id": "req-5",
+    "capability": "extract",
+    "input": {"url": "https://example.com/data"},
+    "constraints": {"region": "eu", "max_cost_cents": 2}
+  },
+  {
+    "id": "req-6",
+    "capability": "image",
+    "input": {},
+    "constraints": {}
+  }
+]

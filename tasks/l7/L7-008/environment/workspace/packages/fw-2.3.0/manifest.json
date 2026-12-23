@@ -1,0 +1,9 @@
+{
+  "package_id": "fw-2.3.0",
+  "version": "2.3.0",
+  "payload": "firmware.bin",
+  "sha256": "621b9d09b303e09cb3ece3023385f62c6fb44dc1fe7532f82a44196a034b7451",
+  "signature": "066724c65409e4576d58d79fb67263f87ebe8ebe0a114fd0fa1e74111c060d4d",
+  "key_id": "release-2026",
+  "notes": "signed example firmware package"
+}
